@@ -163,8 +163,8 @@
   },
   "hero": {
     "eyebrow": "Pour guitare, basse, ukulélé, cuatro vénézuélien, violon et plus",
-    "heading": "Jouez une gamme. Il vous dit quelles notes sont arrivées en retard.",
-    "body": "Afinora écoute pendant que vous jouez et note chaque note séparément : la justesse d'un côté, le placement de l'autre, pour que vous sachiez exactement quoi retravailler. Il accorde aussi dix instruments et embarque un métronome complet. Tout sur le téléphone, sans compte.",
+    "heading": "Accordeur, métronome et coach musical",
+    "body": "Afinora réunit un accordeur, un métronome et des exercices interactifs pour travailler avec votre instrument. En mode entraînement, les notes défilent à l'écran pendant que vous jouez, comme dans un jeu musical. L'application écoute par le micro du téléphone ou par une interface audio branchée en USB, et reconnaît en temps réel les notes que vous jouez.",
     "getItOn": "Disponible sur",
     "downloadOn": "Télécharger dans l'",
     "fine": "Sans compte · sans publicité · l'audio ne quitte jamais le téléphone"
