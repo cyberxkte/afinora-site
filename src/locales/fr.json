@@ -1,6 +1,6 @@
 {
   "index": {
-    "title": "Afinora — Accordeur de guitare, métronome et entraînement technique pour instruments à cordes",
+    "title": "Afinora — Accordeur de guitare, métronome et entraînement",
     "description": "Accordeur pour guitare, basse, ukulélé, cuatro vénézuélien, violon et plus. Métronome, gammes sur votre manche et entraînement qui note chaque note. Sans compte."
   },
   "support": {
@@ -235,6 +235,213 @@
       }
     ]
   },
+  "notFound": {
+    "title": "Page introuvable — Afinora",
+    "heading": "Cette page n'existe pas",
+    "body": "L'adresse est peut-être mal saisie, ou la page a été déplacée. La page d'accueil présente toute l'application.",
+    "home": "Aller à l'accueil"
+  },
+  "tuners": {
+    "shared": {
+      "tableString": "Corde",
+      "tableNote": "Note",
+      "tableFrequency": "Fréquence",
+      "tableCaption": "Fréquences avec le La4 à 440 Hz. Dans l'application, le La se règle sur 432, 436, 438, 440, 441 ou 442 Hz, et toutes les cordes suivent.",
+      "tuningsHeading": "Les accordages inclus dans Afinora",
+      "tuningsBody": "Sous le nom que leur donne l'application, de la dernière corde à la première. Vous pouvez aussi créer le vôtre, corde par corde.",
+      "howHeading": "Comment s'accorder avec Afinora",
+      "steps": [
+        "Ouvrez l'accordeur et choisissez l'instrument et l'accordage.",
+        "Jouez une corde à vide et laissez-la sonner. Inutile de préciser laquelle : Afinora la reconnaît à sa note.",
+        "L'aiguille indique l'écart en cents, et si la corde est trop basse ou trop haute.",
+        "Tendez ou détendez la corde jusqu'à lire « Juste », à moins de 4,5 cents de la note. Pour entendre la note visée, touchez le bouton de cette corde et l'application la joue."
+      ],
+      "listenHeading": "Micro ou interface USB",
+      "moreHeading": "Plus qu'un accordeur",
+      "moreBody": "La même application propose un métronome, des gammes et des accords dessinés sur votre manche, et un entraînement qui évalue chaque note que vous jouez, une par une.",
+      "othersHeading": "Accordeurs pour d'autres instruments"
+    },
+    "guitar": {
+      "label": "Accordeur guitare",
+      "title": "Accordeur guitare : standard, Drop D, DADGAD — Afinora",
+      "description": "Accordez votre guitare avec le téléphone : Mi La Ré Sol Si Mi, Drop D, DADGAD, accordages ouverts et les vôtres. Chaque corde au cent près. Sans compte ni pub.",
+      "lead": "Afinora écoute votre guitare par le micro du téléphone et vous indique, corde par corde, à combien de cents vous êtes de la note. Accordage standard, Drop D, DADGAD, les accordages ouverts ou celui que vous créez.",
+      "standardHeading": "Accordage standard de la guitare : Mi La Ré Sol Si Mi",
+      "notes": [
+        {
+          "heading": "Arrivez à la note en montant",
+          "body": "Si une corde est trop haute, détendez-la jusqu'à passer sous la note, puis remontez. Une corde amenée à sa note en la tendant tient mieux qu'une corde amenée en la détendant, parce que le jeu de la mécanique est déjà rattrapé."
+        },
+        {
+          "heading": "Les accordages graves demandent un second passage",
+          "body": "En descendant en Ré ou en Do standard, toutes les cordes se détendent et le manche suit. Accordez les six, puis repassez-les : les premières auront bougé."
+        }
+      ],
+      "listen": "Une guitare acoustique ou classique s'accorde et s'entraîne par le micro du téléphone. Une électrique s'accorde par le micro avec l'ampli allumé, ou directement par une interface audio USB ; pour l'entraînement note par note, une électrique non amplifiée a besoin de l'interface."
+    },
+    "bass": {
+      "label": "Accordeur basse",
+      "title": "Accordeur basse 4 et 5 cordes, jusqu'au Si grave — Afinora",
+      "description": "Accordez une basse 4 ou 5 cordes avec le téléphone : Mi La Ré Sol, Si grave, Drop D, Mi♭ et Ré standard. Afinora lit la fondamentale, pas un harmonique.",
+      "lead": "Le Mi grave d'une basse est à 41 Hz, et le Si grave d'une cinq cordes à 31 Hz. Afinora descend jusqu'à ces fondamentales au lieu de les déduire d'un harmonique, qui sur une corde aussi raide que celle d'une basse sort un peu trop haut.",
+      "standardHeading": "Accordage standard de la basse : Mi La Ré Sol",
+      "notes": [
+        {
+          "heading": "Cinq cordes : une de plus en dessous",
+          "body": "Une basse cinq cordes ajoute un Si grave sous le Mi : Si Mi La Ré Sol. Dans Afinora, c'est un accordage à part, et l'accordeur sait donc qu'il y a une cinquième corde et jusqu'où elle descend."
+        },
+        {
+          "heading": "Laissez sonner la corde",
+          "body": "Une note grave met plus de temps à se lire qu'une note aiguë : à 41 Hz, une seule vibration de la corde dure 24 millisecondes, et il en faut plusieurs à un accordeur. Pincez une fois, laissez sonner et attendez que l'aiguille se pose avant de tourner la mécanique."
+        }
+      ],
+      "listen": "Une basse électrique s'accorde mieux par une interface audio USB, qui donne à l'accordeur le signal direct du micro de l'instrument ; par le micro du téléphone, accordez-vous avec l'ampli allumé. L'entraînement note par note à la basse passe par l'interface, pas par le micro du téléphone."
+    },
+    "ukulele": {
+      "label": "Accordeur ukulélé",
+      "title": "Accordeur ukulélé : Sol Do Mi La et Sol grave — Afinora",
+      "description": "Accordez un ukulélé soprano, concert, ténor ou baryton avec le téléphone : Sol Do Mi La avec Sol aigu ou grave, baryton et accordage en Ré. Sans pub.",
+      "lead": "L'accordage standard du ukulélé est Sol Do Mi La, avec la corde de Sol plus aiguë que le Do d'à côté. Afinora le sait, et propose aussi le Sol grave, le baryton et l'accordage en Ré.",
+      "standardHeading": "Accordage standard du ukulélé : Sol Do Mi La",
+      "notes": [
+        {
+          "heading": "La quatrième corde n'est pas la plus grave",
+          "body": "Sur la plupart des ukulélés, le Sol est un Sol aigu, une quinte au-dessus du Do voisin : c'est de là que vient ce son clair et serré. Si votre quatrième corde est plus épaisse et filée, c'est un Sol grave, une octave plus bas. Choisissez l'accordage qui correspond, sinon l'accordeur vous enverra chercher la mauvaise octave."
+        },
+        {
+          "heading": "Les cordes neuves baissent pendant des jours",
+          "body": "Le nylon et le fluorocarbone s'étirent beaucoup quand ils sont neufs. Devoir se réaccorder plusieurs fois les premiers jours est normal ; cela ne veut pas dire que les mécaniques glissent."
+        }
+      ],
+      "listen": "Un ukulélé sonne bien assez fort pour le micro du téléphone, pour s'accorder comme pour s'entraîner note par note. Approchez le téléphone et jouez une corde à la fois."
+    },
+    "violin": {
+      "label": "Accordeur violon",
+      "title": "Accordeur violon : Sol Ré La Mi, La à 440-442 — Afinora",
+      "description": "Accordez votre violon avec le téléphone : Sol Ré La Mi en quintes, avec le La à 440, 441 ou 442 Hz selon votre orchestre. Aussi AEAE et GDGD pour le trad.",
+      "lead": "Le violon s'accorde en quintes, Sol Ré La Mi, et c'est le La qui donne le ton aux autres. Dans Afinora, vous placez ce La à 440, 441 ou 442 Hz, ou sur n'importe laquelle de ses six références, pour être au diapason de ceux avec qui vous jouez.",
+      "standardHeading": "Accordage standard du violon : Sol Ré La Mi",
+      "notes": [
+        {
+          "heading": "Commencez par le La",
+          "body": "Accordez d'abord le La, puis le Ré et le Sol, et le Mi en dernier. Servez-vous des tendeurs du cordier pour les petites corrections, et des chevilles seulement quand la corde est très loin : une cheville déplace beaucoup la note pour un tout petit tour."
+        },
+        {
+          "heading": "À quel La s'accorde votre orchestre ?",
+          "body": "440 Hz est la référence la plus courante, mais beaucoup d'orchestres s'accordent à 441 ou à 442. Demandez, réglez-le dans Afinora, et la cible de chaque corde suit."
+        }
+      ],
+      "listen": "Le violon s'accorde et s'entraîne par le micro du téléphone. Jouez une corde à vide d'un coup d'archet long et régulier, ou pincez-la : une note tenue se lit mieux qu'une note brève."
+    },
+    "cuatro": {
+      "label": "Accordeur cuatro vénézuélien",
+      "title": "Accordeur cuatro vénézuélien : La Ré Fa♯ Si — Afinora",
+      "description": "Accordez un cuatro vénézuélien avec le téléphone : La Ré Fa♯ Si, le « cam-bur-pin-tón », avec la première corde une octave plus bas. Au cent près.",
+      "lead": "Le cuatro vénézuélien s'accorde La Ré Fa♯ Si, les notes que tant de musiciens ont apprises en chantant « cam-bur-pin-tón ». La première corde, le Si, sonne plus grave que le Fa♯ voisin, et c'est là qu'Afinora l'attend.",
+      "standardHeading": "Accordage du cuatro vénézuélien : La Ré Fa♯ Si",
+      "notes": [
+        {
+          "heading": "La première corde est la grave",
+          "body": "Sur une guitare ou un ukulélé, la première corde est la plus aiguë. Sur le cuatro, le Si est une octave plus bas, sous le Ré et le Fa♯. Montez-la jusqu'au Si aigu et vous la casserez très probablement."
+        },
+        {
+          "heading": "Cam-bur-pin-tón",
+          "body": "Grattez les quatre cordes à vide, de la quatrième à la première, et vous entendez l'air de ces quatre syllabes : La, Ré, Fa♯, Si. C'est ainsi que l'accordage s'est transmis d'oreille, et c'est une bonne vérification une fois que l'accordeur a validé les quatre."
+        }
+      ],
+      "listen": "Le cuatro s'accorde et s'entraîne par le micro du téléphone. Jouez une corde à la fois et étouffez les autres de la main : quatre cordes aussi proches résonnent les unes dans les autres."
+    },
+    "sevenString": {
+      "label": "Accordeur guitare 7 cordes",
+      "title": "Accordeur guitare 7 cordes : Si standard et Drop A — Afinora",
+      "description": "Accordez une guitare sept cordes avec le téléphone : Si Mi La Ré Sol Si Mi, ou Drop A pour les riffs graves. Chaque corde au cent près. Sans compte ni pub.",
+      "lead": "Une sept cordes est une guitare standard à laquelle on a ajouté un Si grave en dessous, à 62 Hz. Afinora sait que cette septième corde est là et jusqu'où elle descend, en Si standard comme en Drop A.",
+      "standardHeading": "Accordage standard sept cordes : Si Mi La Ré Sol Si Mi",
+      "notes": [
+        {
+          "heading": "Six cordes que vous connaissez, et un Si en dessous",
+          "body": "À partir de la sixième corde, une sept cordes s'accorde exactement comme une six cordes : Mi La Ré Sol Si Mi. La septième est un Si, une quarte sous le Mi grave. Choisissez la guitare 7 cordes dans Afinora et non la guitare, sinon l'accordeur prendra votre Si grave pour un Mi beaucoup trop bas."
+        },
+        {
+          "heading": "Drop A, et pourquoi jouer doucement",
+          "body": "Le Drop A descend la septième corde d'un ton, jusqu'à un La une octave sous la cinquième corde. Une corde aussi détendue monte un instant quand on l'attaque fort, puis se stabilise. Jouez doucement, laissez sonner et accordez là où l'aiguille se pose."
+        }
+      ],
+      "listen": "La plupart des sept cordes sont électriques. Accordez-la par le micro du téléphone avec l'ampli allumé, ou directement par une interface audio USB. L'entraînement note par note à la sept cordes passe par l'interface, pas par le micro du téléphone."
+    },
+    "viola": {
+      "label": "Accordeur alto",
+      "title": "Accordeur alto : Do Sol Ré La, La à 440-442 Hz — Afinora",
+      "description": "Accordez votre alto avec le téléphone : Do Sol Ré La en quintes, La à 440, 441 ou 442 Hz selon votre orchestre, et un demi-ton plus bas pour le diapason baroque.",
+      "lead": "L'alto s'accorde en quintes, Do Sol Ré La : les trois cordes graves du violon, avec un Do ajouté en dessous. Dans Afinora, vous placez le La à 440, 441 ou 442 Hz, ou sur n'importe laquelle de ses six références, pour être au diapason de ceux avec qui vous jouez.",
+      "standardHeading": "Accordage standard de l'alto : Do Sol Ré La",
+      "notes": [
+        {
+          "heading": "Commencez par le La",
+          "body": "Accordez d'abord le La, puis le Ré, le Sol, et le Do en dernier, chacune une quinte sous la précédente. Servez-vous des tendeurs du cordier pour les petites corrections, et des chevilles seulement quand la corde est très loin : une cheville déplace beaucoup la note pour un tout petit tour."
+        },
+        {
+          "heading": "Un demi-ton plus bas, c'est le diapason baroque",
+          "body": "Le second accordage fourni par Afinora descend toutes les cordes d'un demi-ton. La corde de La se retrouve à 415 Hz, la hauteur à laquelle jouent la plupart des ensembles baroques, sans toucher à la référence."
+        }
+      ],
+      "listen": "L'alto s'accorde et s'entraîne par le micro du téléphone. Jouez une corde à vide d'un coup d'archet long et régulier, ou pincez-la : une note tenue se lit mieux qu'une note brève."
+    },
+    "cello": {
+      "label": "Accordeur violoncelle",
+      "title": "Accordeur violoncelle : Do Sol Ré La en quintes — Afinora",
+      "description": "Accordez votre violoncelle avec le téléphone : Do Sol Ré La en quintes, depuis le Do grave à 65 Hz, La à 440, 441 ou 442 Hz. Aussi un demi-ton plus bas.",
+      "lead": "Le violoncelle s'accorde Do Sol Ré La, les mêmes notes que l'alto une octave plus bas, avec le Do grave à 65 Hz. Afinora descend jusqu'à cette fondamentale, et vous laisse placer le La à 440, 441 ou 442 Hz selon votre orchestre.",
+      "standardHeading": "Accordage standard du violoncelle : Do Sol Ré La",
+      "notes": [
+        {
+          "heading": "Commencez par le La, puis descendez",
+          "body": "Accordez d'abord le La, puis le Ré, le Sol et le Do, chacune une quinte sous la précédente. La plupart des violoncelles ont un tendeur sur chaque corde : servez-vous-en, et gardez les chevilles pour une corde très éloignée de sa note."
+        },
+        {
+          "heading": "Laissez du temps au Do grave",
+          "body": "Une note grave met plus de temps à se lire qu'une note aiguë : à 65 Hz, une seule vibration de la corde dure 15 millisecondes, et il en faut plusieurs à un accordeur. Tirez un archet long et lent, et attendez que l'aiguille se pose avant de toucher au tendeur."
+        }
+      ],
+      "listen": "Le violoncelle s'accorde et s'entraîne par le micro du téléphone. Posez le téléphone sur le pupitre, devant vous, et jouez une corde à vide à la fois."
+    },
+    "mandolin": {
+      "label": "Accordeur mandoline",
+      "title": "Accordeur mandoline : Sol Ré La Mi par paires — Afinora",
+      "description": "Accordez une mandoline avec le téléphone : Sol Ré La Mi, quatre paires de cordes à l'unisson, plus l'Open G et l'accordage cajun, un ton plus bas. Au cent près.",
+      "lead": "Une mandoline a huit cordes et quatre notes : Sol Ré La Mi, celles du violon, chacune doublée par une seconde corde à l'unisson. Afinora lit une corde de la paire à la fois et vous indique à combien de cents elle est de la note.",
+      "standardHeading": "Accordage standard de la mandoline : Sol Ré La Mi",
+      "notes": [
+        {
+          "heading": "Accordez une corde de chaque paire",
+          "body": "Posez un doigt sur une corde de la paire et jouez l'autre, pour que l'accordeur n'en entende qu'une. Accordez-la, changez, puis accordez sa jumelle. Jouez ensuite les deux ensemble : si le son ondule, ce n'est pas encore la même note."
+        },
+        {
+          "heading": "Les mêmes notes que le violon",
+          "body": "Sol Ré La Mi en quintes, c'est l'accordage du violon, et c'est pourquoi les airs de violon tombent si bien sur la mandoline. Afinora propose aussi l'Open G, Sol Ré Sol Si, et l'accordage cajun, Fa Do Sol Ré, un ton sous le standard."
+        }
+      ],
+      "listen": "La mandoline s'accorde et s'entraîne par le micro du téléphone. Approchez le téléphone, jouez une corde et gardez sa jumelle étouffée pendant que l'aiguille se pose."
+    },
+    "banjo": {
+      "label": "Accordeur banjo",
+      "title": "Accordeur banjo 5 cordes : Open G et Double C — Afinora",
+      "description": "Accordez un banjo cinq cordes avec le téléphone : Open G, Sol Ré Sol Si Ré, avec la cinquième corde courte à l'aigu, et Double C. Chaque corde au cent près.",
+      "lead": "Un banjo cinq cordes en Open G s'accorde Sol Ré Sol Si Ré, et la cinquième corde, la courte, est la plus aiguë des cinq : un Sol au-dessus de toutes les autres. C'est là qu'Afinora l'attend, et il propose aussi le Double C.",
+      "standardHeading": "Accordage Open G du banjo : Sol Ré Sol Si Ré",
+      "notes": [
+        {
+          "heading": "La cinquième corde est l'aiguë",
+          "body": "La cinquième corde part de la cinquième case et s'accorde sur le Sol situé au-dessus de la première corde, pas en dessous de la quatrième. C'est la corde qui sonne à vide dans tout ce que vous jouez, une octave au-dessus de la troisième."
+        },
+        {
+          "heading": "Open G et Double C",
+          "body": "Grattez les cordes à vide en Open G et vous entendez un accord de Sol majeur : c'est pour cela que le bluegrass s'y est installé. Le Double C descend la quatrième corde en Do et monte la deuxième en Do, Sol Do Sol Do Ré ; c'est l'accordage d'une grande partie du clawhammer et de la musique old-time."
+        }
+      ],
+      "listen": "Un banjo sonne bien assez fort pour le micro du téléphone, pour s'accorder comme pour s'entraîner note par note. Jouez une corde à la fois et étouffez les autres de la main : la cinquième aime résonner avec les autres."
+    }
+  },
   "nav": {
     "skip": "Aller au contenu",
     "language": "Changer de langue",
@@ -406,14 +613,7 @@
     "appHeading": "L'application",
     "instrumentsHeading": "Instruments",
     "helpHeading": "Aide",
-    "made": "Faite pour ceux qui bossent leur instrument",
-    "seo": [
-      "Accordeur guitare",
-      "Accordeur basse",
-      "Accordeur ukulélé",
-      "Accordeur violon",
-      "Accordeur cuatro vénézuélien"
-    ]
+    "made": "Faite pour ceux qui bossent leur instrument"
   },
   "ui": {
     "tabTune": "Accorder",

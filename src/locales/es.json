@@ -1,6 +1,6 @@
 {
   "index": {
-    "title": "Afinora — Afinador de guitarra, metrónomo y entrenamiento técnico para instrumentos de cuerda",
+    "title": "Afinora — Afinador de guitarra, metrónomo y entrenamiento",
     "description": "Afinador de guitarra, bajo, ukelele, cuatro venezolano, violín y más. Metrónomo, escalas en tu mástil y entrenamiento que puntúa cada nota. Sin cuenta ni anuncios."
   },
   "support": {
@@ -235,6 +235,213 @@
       }
     ]
   },
+  "notFound": {
+    "title": "Página no encontrada — Afinora",
+    "heading": "Esta página no existe",
+    "body": "Puede que la dirección esté mal escrita o que la página se haya movido. En la portada está todo sobre la app.",
+    "home": "Ir a la portada"
+  },
+  "tuners": {
+    "shared": {
+      "tableString": "Cuerda",
+      "tableNote": "Nota",
+      "tableFrequency": "Frecuencia",
+      "tableCaption": "Frecuencias con el La4 en 440 Hz. En la app puedes poner el La en 432, 436, 438, 440, 441 o 442 Hz, y todas las cuerdas se mueven con él.",
+      "tuningsHeading": "Afinaciones que trae Afinora",
+      "tuningsBody": "Con el nombre que les da la app, de la última cuerda a la primera. También puedes montar la tuya, cuerda a cuerda.",
+      "howHeading": "Cómo afinar con Afinora",
+      "steps": [
+        "Abre el afinador y elige el instrumento y la afinación.",
+        "Toca una cuerda al aire y déjala sonar. No hace falta decirle cuál es: Afinora la reconoce por la nota.",
+        "La aguja te dice cuánto te falta o te sobra, en cents, y si la cuerda está baja o alta.",
+        "Gira la clavija hasta que marque «Afinada», a menos de 4,5 cents de la nota. Si quieres oír el objetivo, toca el botón de esa cuerda y la app lo reproduce."
+      ],
+      "listenHeading": "Micrófono o interfaz USB",
+      "moreHeading": "Además del afinador",
+      "moreBody": "La misma app trae metrónomo, escalas y acordes dibujados en tu mástil, y un entrenamiento que puntúa cada nota que tocas, una por una.",
+      "othersHeading": "Afinadores para otros instrumentos"
+    },
+    "guitar": {
+      "label": "Afinador de guitarra",
+      "title": "Afinador de guitarra: estándar, Drop D, DADGAD — Afinora",
+      "description": "Afina la guitarra con el teléfono: Mi La Re Sol Si Mi, Drop D, DADGAD, afinaciones abiertas y las tuyas. Lee cada cuerda al cent. Sin cuenta ni anuncios.",
+      "lead": "Afinora escucha tu guitarra por el micrófono del teléfono y te dice, cuerda a cuerda, a cuántos cents estás de la nota. Afinación estándar, Drop D, DADGAD, las abiertas o una que te montes tú.",
+      "standardHeading": "Afinación estándar de la guitarra: Mi La Re Sol Si Mi",
+      "notes": [
+        {
+          "heading": "Llega a la nota subiendo",
+          "body": "Si una cuerda está alta, aflójala hasta pasarte de la nota y vuelve a subir. Una cuerda que llega a su nota tensándose aguanta mejor que una que llega aflojándose, porque la holgura del clavijero ya quedó recogida."
+        },
+        {
+          "heading": "Las afinaciones bajas piden una segunda vuelta",
+          "body": "Al bajar a Re o a Do estándar se aflojan todas las cuerdas, y el mástil cede con ellas. Afina las seis y da otra pasada: las primeras que afinaste se habrán movido."
+        }
+      ],
+      "listen": "Una guitarra acústica o clásica afina y entrena por el micrófono del teléfono. Una eléctrica afina por el micrófono con el amplificador sonando, o directamente por una interfaz de audio USB; para el entrenamiento nota a nota, una eléctrica sin amplificar necesita la interfaz."
+    },
+    "bass": {
+      "label": "Afinador de bajo",
+      "title": "Afinador de bajo de 4 y 5 cuerdas, con Si grave — Afinora",
+      "description": "Afina un bajo de 4 o 5 cuerdas con el teléfono: Mi La Re Sol, Si grave, Drop D, Mi♭ y Re estándar. Afinora lee la fundamental, no un armónico.",
+      "lead": "El Mi grave de un bajo está en 41 Hz, y el Si grave de uno de cinco cuerdas, en 31 Hz. Afinora baja hasta esas fundamentales en vez de deducirlas de un armónico, que en una cuerda tan rígida como la de un bajo sale un poco alto.",
+      "standardHeading": "Afinación estándar del bajo: Mi La Re Sol",
+      "notes": [
+        {
+          "heading": "Cinco cuerdas: una más por abajo",
+          "body": "Un bajo de cinco cuerdas añade un Si grave por debajo del Mi: Si Mi La Re Sol. En Afinora es una afinación aparte, así que el afinador sabe que hay una quinta cuerda y hasta dónde baja."
+        },
+        {
+          "heading": "Deja sonar la cuerda",
+          "body": "Una nota grave tarda más en leerse que una aguda: a 41 Hz, una sola vibración de la cuerda dura 24 milisegundos, y un afinador necesita varias. Pulsa una vez, deja que suene y espera a que la aguja se asiente antes de girar la clavija."
+        }
+      ],
+      "listen": "Un bajo eléctrico afina mejor por una interfaz de audio USB, que le da al afinador la señal directa de la pastilla; por el micrófono, afina con el amplificador sonando. El entrenamiento nota a nota con el bajo va por la interfaz, no por el micrófono."
+    },
+    "ukulele": {
+      "label": "Afinador de ukelele",
+      "title": "Afinador de ukelele: Sol Do Mi La y Sol grave — Afinora",
+      "description": "Afina un ukelele soprano, concierto, tenor o barítono con el teléfono: Sol Do Mi La con Sol agudo o grave, barítono y afinación en Re. Sin anuncios.",
+      "lead": "La afinación estándar del ukelele es Sol Do Mi La, con la cuerda de Sol más aguda que la de Do que tiene al lado. Afinora lo sabe, y trae también el Sol grave, el barítono y la afinación en Re.",
+      "standardHeading": "Afinación estándar del ukelele: Sol Do Mi La",
+      "notes": [
+        {
+          "heading": "La cuarta cuerda no es la más grave",
+          "body": "En casi todos los ukeleles el Sol es un Sol agudo, una quinta por encima del Do de al lado: de ahí sale ese sonido brillante y apretado. Si tu cuarta cuerda es más gruesa y entorchada, es un Sol grave, una octava más abajo. Elige la afinación que te toca, o el afinador te mandará a buscar la octava equivocada."
+        },
+        {
+          "heading": "Las cuerdas nuevas se bajan durante días",
+          "body": "El nailon y el fluorocarbono ceden mucho al estrenarse. Es normal tener que afinar varias veces los primeros días; no quiere decir que las clavijas resbalen."
+        }
+      ],
+      "listen": "Un ukelele suena de sobra para el micrófono del teléfono, tanto para afinar como para entrenar nota a nota. Acerca el teléfono y toca una cuerda cada vez."
+    },
+    "violin": {
+      "label": "Afinador de violín",
+      "title": "Afinador de violín: Sol Re La Mi, con La a 440-442 — Afinora",
+      "description": "Afina el violín con el teléfono: Sol Re La Mi por quintas, con el La en 440, 441 o 442 Hz según tu orquesta. También AEAE y GDGD para música tradicional.",
+      "lead": "El violín se afina por quintas, Sol Re La Mi, y el La manda sobre las demás. En Afinora puedes poner ese La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas.",
+      "standardHeading": "Afinación estándar del violín: Sol Re La Mi",
+      "notes": [
+        {
+          "heading": "Empieza por el La",
+          "body": "Afina primero el La, después el Re y el Sol, y el Mi al final. Usa los microafinadores del cordal para los ajustes pequeños y las clavijas solo cuando la cuerda esté muy lejos: una clavija mueve mucho la nota con muy poco giro."
+        },
+        {
+          "heading": "¿A qué La afina tu orquesta?",
+          "body": "440 Hz es la referencia más común, pero muchas orquestas afinan a 441 o a 442. Pregunta, ponlo en Afinora y el objetivo de cada cuerda se mueve con él."
+        }
+      ],
+      "listen": "El violín afina y entrena por el micrófono del teléfono. Pasa el arco por una cuerda al aire, largo y parejo, o púlsala con el dedo: una nota sostenida se lee mejor que una corta."
+    },
+    "cuatro": {
+      "label": "Afinador de cuatro venezolano",
+      "title": "Afinador de cuatro venezolano: La Re Fa♯ Si — Afinora",
+      "description": "Afina el cuatro venezolano con el teléfono: La Re Fa♯ Si, el «cam-bur-pin-tón», con la primera cuerda una octava abajo. Afinora lee cada cuerda al cent.",
+      "lead": "El cuatro venezolano se afina La Re Fa♯ Si, las notas que tanta gente aprendió cantando «cam-bur-pin-tón». La primera cuerda, el Si, suena más grave que el Fa♯ que tiene al lado, y Afinora la espera ahí.",
+      "standardHeading": "Afinación del cuatro venezolano: La Re Fa♯ Si",
+      "notes": [
+        {
+          "heading": "La primera cuerda es la grave",
+          "body": "En una guitarra o un ukelele, la primera cuerda es la más aguda. En el cuatro, el Si va una octava abajo, por debajo del Re y del Fa♯. Si la subes hasta el Si agudo, lo más probable es que la rompas."
+        },
+        {
+          "heading": "Cam-bur-pin-tón",
+          "body": "Rasguea las cuatro cuerdas al aire, de la cuarta a la primera, y suena la melodía de esas cuatro sílabas: La, Re, Fa♯, Si. Así se ha pasado la afinación de oído, y es una buena comprobación cuando el afinador ya da por buenas las cuatro."
+        }
+      ],
+      "listen": "El cuatro afina y entrena por el micrófono del teléfono. Toca una cuerda cada vez y apaga las demás con la mano: cuatro cuerdas tan cercanas se contagian el sonido unas a otras."
+    },
+    "sevenString": {
+      "label": "Afinador de guitarra de 7 cuerdas",
+      "title": "Afinador de guitarra de 7 cuerdas: Si y Drop A — Afinora",
+      "description": "Afina una guitarra de siete cuerdas con el teléfono: Si Mi La Re Sol Si Mi, o Drop A para los riffs graves. Afinora lee cada cuerda al cent. Sin cuenta ni anuncios.",
+      "lead": "Una guitarra de siete cuerdas es una guitarra normal con un Si grave añadido por debajo, en 62 Hz. Afinora sabe que esa séptima cuerda está ahí y hasta dónde baja, en Si estándar y en Drop A.",
+      "standardHeading": "Afinación estándar de siete cuerdas: Si Mi La Re Sol Si Mi",
+      "notes": [
+        {
+          "heading": "Seis cuerdas que ya conoces y un Si por debajo",
+          "body": "De la sexta cuerda hacia arriba, una siete cuerdas se afina igual que una de seis: Mi La Re Sol Si Mi. La séptima es un Si, una cuarta por debajo del Mi grave. Elige la guitarra de 7 cuerdas en Afinora y no la guitarra, o el afinador tomará tu Si grave por un Mi muy bajo."
+        },
+        {
+          "heading": "Drop A, y por qué pulsar suave",
+          "body": "Drop A baja la séptima cuerda un tono, hasta un La una octava por debajo de la quinta cuerda. Una cuerda tan floja se va alta un instante cuando la atacas fuerte, y luego se asienta. Pulsa suave, déjala sonar y afina donde la aguja se queda quieta."
+        }
+      ],
+      "listen": "Casi todas las siete cuerdas son eléctricas. Afínala por el micrófono del teléfono con el amplificador sonando, o directamente por una interfaz de audio USB. El entrenamiento nota a nota con una siete cuerdas va por la interfaz, no por el micrófono."
+    },
+    "viola": {
+      "label": "Afinador de viola",
+      "title": "Afinador de viola: Do Sol Re La, con La a 440-442 — Afinora",
+      "description": "Afina la viola con el teléfono: Do Sol Re La por quintas, con el La en 440, 441 o 442 Hz según tu orquesta, y medio tono abajo para el diapasón barroco.",
+      "lead": "La viola se afina por quintas, Do Sol Re La: las tres cuerdas graves del violín con un Do añadido por debajo. En Afinora puedes poner el La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas.",
+      "standardHeading": "Afinación estándar de la viola: Do Sol Re La",
+      "notes": [
+        {
+          "heading": "Empieza por el La",
+          "body": "Afina primero el La, después el Re, el Sol y el Do al final, cada una una quinta por debajo de la anterior. Usa los microafinadores del cordal para los ajustes pequeños y las clavijas solo cuando la cuerda esté muy lejos: una clavija mueve mucho la nota con muy poco giro."
+        },
+        {
+          "heading": "Medio tono abajo es el diapasón barroco",
+          "body": "La segunda afinación que trae Afinora baja todas las cuerdas un semitono. Eso deja la cuerda de La en 415 Hz, la altura a la que tocan casi todos los grupos de música barroca, sin tocar la referencia."
+        }
+      ],
+      "listen": "La viola afina y entrena por el micrófono del teléfono. Pasa el arco por una cuerda al aire, largo y parejo, o púlsala con el dedo: una nota sostenida se lee mejor que una corta."
+    },
+    "cello": {
+      "label": "Afinador de violonchelo",
+      "title": "Afinador de violonchelo: Do Sol Re La por quintas — Afinora",
+      "description": "Afina el violonchelo con el teléfono: Do Sol Re La por quintas, desde el Do grave en 65 Hz, con el La en 440, 441 o 442 Hz. También medio tono abajo.",
+      "lead": "El violonchelo se afina Do Sol Re La, las mismas notas que la viola una octava más abajo, con el Do grave en 65 Hz. Afinora baja hasta esa fundamental, y te deja poner el La en 440, 441 o 442 Hz para ir con tu orquesta.",
+      "standardHeading": "Afinación estándar del violonchelo: Do Sol Re La",
+      "notes": [
+        {
+          "heading": "Empieza por el La y ve bajando",
+          "body": "Afina primero el La, después el Re, el Sol y el Do, cada una una quinta por debajo de la anterior. Casi todos los violonchelos llevan un microafinador en cada cuerda: úsalos, y deja las clavijas para cuando una cuerda esté muy lejos."
+        },
+        {
+          "heading": "Dale tiempo al Do grave",
+          "body": "Una nota grave tarda más en leerse que una aguda: a 65 Hz, una sola vibración de la cuerda dura 15 milisegundos, y un afinador necesita varias. Pasa un arco largo y lento, y espera a que la aguja se asiente antes de tocar el microafinador."
+        }
+      ],
+      "listen": "El violonchelo afina y entrena por el micrófono del teléfono. Deja el teléfono en el atril, delante de ti, y pasa el arco por una cuerda al aire cada vez."
+    },
+    "mandolin": {
+      "label": "Afinador de mandolina",
+      "title": "Afinador de mandolina: Sol Re La Mi por pares — Afinora",
+      "description": "Afina una mandolina con el teléfono: Sol Re La Mi, cuatro pares de cuerdas al unísono, además de Open G y la afinación cajún, un tono abajo. Cada cuerda, al cent.",
+      "lead": "Una mandolina tiene ocho cuerdas y cuatro notas: Sol Re La Mi, las del violín, cada una doblada por una segunda cuerda al unísono. Afinora lee una cuerda del par cada vez y te dice a cuántos cents está de la nota.",
+      "standardHeading": "Afinación estándar de la mandolina: Sol Re La Mi",
+      "notes": [
+        {
+          "heading": "Afina una cuerda de cada par",
+          "body": "Apoya un dedo en una cuerda del par y pulsa la otra, para que el afinador oiga una sola. Afínala, cambia y afina su gemela. Después toca las dos juntas: si el sonido ondula, todavía no son la misma nota."
+        },
+        {
+          "heading": "Las mismas notas que el violín",
+          "body": "Sol Re La Mi por quintas es la afinación del violín, y por eso las melodías de violín caen tan bien en la mandolina. Afinora trae también Open G, Sol Re Sol Si, y la afinación cajún, Fa Do Sol Re, un tono por debajo de la estándar."
+        }
+      ],
+      "listen": "La mandolina afina y entrena por el micrófono del teléfono. Acerca el teléfono, pulsa una cuerda y mantén apagada su gemela mientras la aguja se asienta."
+    },
+    "banjo": {
+      "label": "Afinador de banjo",
+      "title": "Afinador de banjo de 5 cuerdas: Open G y Double C — Afinora",
+      "description": "Afina un banjo de cinco cuerdas con el teléfono: Open G, Sol Re Sol Si Re, con la quinta cuerda corta arriba, y Double C. Afinora lee cada cuerda al cent.",
+      "lead": "Un banjo de cinco cuerdas en Open G se afina Sol Re Sol Si Re, y la quinta cuerda, la corta, es la más aguda de las cinco: un Sol por encima de todas las demás. Afinora la espera ahí, y trae también Double C.",
+      "standardHeading": "Afinación Open G del banjo: Sol Re Sol Si Re",
+      "notes": [
+        {
+          "heading": "La quinta cuerda es la aguda",
+          "body": "La quinta cuerda nace en el quinto traste y se afina al Sol que queda por encima de la primera cuerda, no por debajo de la cuarta. Es la cuerda que suena al aire en todo lo que tocas, una octava por encima de la tercera."
+        },
+        {
+          "heading": "Open G y Double C",
+          "body": "Rasguea las cuerdas al aire en Open G y suena un acorde de Sol mayor; por eso el bluegrass vive ahí. Double C baja la cuarta cuerda a Do y sube la segunda a Do, Sol Do Sol Do Re, y es la afinación de buena parte del clawhammer y de la música old-time."
+        }
+      ],
+      "listen": "Un banjo suena de sobra para el micrófono del teléfono, tanto para afinar como para entrenar nota a nota. Toca una cuerda cada vez y apaga las demás con la mano: a la quinta le gusta sonar con las otras."
+    }
+  },
   "nav": {
     "skip": "Saltar al contenido",
     "language": "Cambiar idioma",
@@ -406,14 +613,7 @@
     "appHeading": "La aplicación",
     "instrumentsHeading": "Instrumentos",
     "helpHeading": "Ayuda",
-    "made": "Hecha para quien se sienta a practicar",
-    "seo": [
-      "Afinador de guitarra",
-      "Afinador de bajo",
-      "Afinador de ukelele",
-      "Afinador de violín",
-      "Afinador de cuatro venezolano"
-    ]
+    "made": "Hecha para quien se sienta a practicar"
   },
   "ui": {
     "tabTune": "Afinar",

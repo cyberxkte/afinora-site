@@ -62,6 +62,156 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://afinora.app/guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/bass-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ukulele-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/violin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/venezuelan-cuatro-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/seven-string-guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/viola-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/cello-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/mandolin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/banjo-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://afinora.app/es/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/"/>
@@ -120,6 +270,156 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/terms.html"/>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-guitarra.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-bajo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-ukelele.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-violin.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-cuatro-venezolano.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-viola.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-violonchelo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-mandolina.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/es/afinador-de-banjo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://afinora.app/it/</loc>
@@ -182,6 +482,156 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://afinora.app/it/accordatore-chitarra.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-basso.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-ukulele.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-violino.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-cuatro-venezuelano.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-chitarra-7-corde.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-viola.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-violoncello.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-mandolino.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/it/accordatore-banjo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://afinora.app/fr/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/"/>
@@ -240,6 +690,156 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/terms.html"/>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-guitare.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-basse.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-ukulele.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-violon.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-cuatro-venezuelien.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-guitare-7-cordes.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-alto.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-violoncelle.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-mandoline.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/fr/accordeur-banjo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://afinora.app/pt/</loc>
@@ -302,6 +902,156 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://afinora.app/pt/afinador-de-guitarra.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-baixo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-ukulele.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-violino.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-cuatro-venezuelano.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-viola-de-arco.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-violoncelo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-bandolim.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/pt/afinador-de-banjo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://afinora.app/de/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/"/>
@@ -360,6 +1110,156 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/terms.html"/>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-gitarre.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-bass.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-ukulele.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-violine.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-cuatro.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-bratsche.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-cello.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-mandoline.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/de/stimmgeraet-banjo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://afinora.app/ja/</loc>
@@ -422,6 +1322,156 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://afinora.app/ja/guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/bass-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/ukulele-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/violin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/venezuelan-cuatro-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/seven-string-guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/viola-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/cello-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/mandolin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ja/banjo-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://afinora.app/zh/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/"/>
@@ -482,6 +1532,156 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://afinora.app/zh/guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/bass-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/ukulele-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/violin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/venezuelan-cuatro-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/seven-string-guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/viola-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/cello-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/mandolin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/zh/banjo-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://afinora.app/ru/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/"/>
@@ -540,5 +1740,155 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/terms.html"/>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/bass-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-bajo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-basso.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-basse.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-baixo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bass.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/bass-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/bass-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/ukulele-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-ukelele.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-ukulele.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/ukulele-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/ukulele-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/violin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violin.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violon.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violino.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-violine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/violin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/violin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/venezuelan-cuatro-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-cuatro-venezolano.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-cuatro-venezuelien.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-cuatro-venezuelano.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cuatro.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/venezuelan-cuatro-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/venezuelan-cuatro-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/seven-string-guitar-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-guitarra-de-7-cuerdas.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-chitarra-7-corde.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-guitare-7-cordes.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-guitarra-de-7-cordas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/seven-string-guitar-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/seven-string-guitar-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/viola-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-viola.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-alto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-viola-de-arco.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-bratsche.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/viola-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/viola-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/cello-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-violonchelo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-violoncello.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-violoncelle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-violoncelo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-cello.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/cello-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/cello-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/mandolin-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-mandolina.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-mandolino.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-bandolim.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-mandoline.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/mandolin-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/mandolin-tuner.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://afinora.app/ru/banjo-tuner.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://afinora.app/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://afinora.app/es/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://afinora.app/it/accordatore-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://afinora.app/fr/accordeur-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://afinora.app/pt/afinador-de-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://afinora.app/de/stimmgeraet-banjo.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://afinora.app/ja/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://afinora.app/zh/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://afinora.app/ru/banjo-tuner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://afinora.app/banjo-tuner.html"/>
+    <priority>0.7</priority>
   </url>
 </urlset>

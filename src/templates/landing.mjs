@@ -7,6 +7,7 @@
  */
 
 import { esc, page, rel, PLAY_URL, APPLE_URL, MARK } from '../layout.mjs';
+import { TUNERS } from '../tuners.mjs';
 
 /*
  * The two store glyphs.
@@ -77,7 +78,7 @@ const INSTRUMENT_SHAPES = [
   `<circle cx="24.5" cy="33" r="7.4"/><circle cx="24.5" cy="33" r="5"/><path d="M24.5 25.6V11"/><path d="M22.8 11h3.4V9h-3.4z"/>`,
 ];
 
-function storeButtons(t, className = '') {
+export function storeButtons(t, className = '') {
   return `<div class="store-row${className ? ' ' + className : ''}">
       <a class="store-btn play" href="${PLAY_URL}" rel="noopener noreferrer">
         ${PLAY_GLYPH}
@@ -129,8 +130,7 @@ export default function landing(ctx) {
   <div class="wrap">
     <div class="hero-split">
       <div class="hero-claim">
-        <p class="eyebrow">${esc(t('hero.eyebrow'))}</p>
-        <h1>${esc(t('hero.heading'))}</h1>
+        <h1><span class="eyebrow">${esc(t('hero.eyebrow'))}</span> <span class="hero-title">${esc(t('hero.heading'))}</span></h1>
       </div>
       <div class="hero-detail">
         <p class="lead">${esc(t('hero.body'))}</p>
@@ -287,11 +287,18 @@ export default function landing(ctx) {
   <div class="wrap">
     <h2 class="sub-h2">${esc(t('instruments.heading'))}</h2>
     <div class="inst-frieze">
-      ${t('instruments.list').map((name, i) => `<div class="inst">
+      ${t('instruments.list').map((name, i) => {
+        // An instrument with a tuner page of its own is a link to it.
+        const tuner = TUNERS.find((candidate) => candidate.friezeIndex === i);
+        const [open, close] = tuner
+          ? [`<a class="inst" href="${rel(lang, 'index', tuner.page)}">`, '</a>']
+          : ['<div class="inst">', '</div>'];
+        return `${open}
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"
              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${INSTRUMENT_SHAPES[i]}</svg>
         <span>${esc(name)}</span>
-      </div>`).join('\n      ')}
+      ${close}`;
+      }).join('\n      ')}
     </div>
   </div>
 </section>

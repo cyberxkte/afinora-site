@@ -147,6 +147,67 @@
           { name: 'G', hz: 196.0, oct: 3 }, { name: 'D', hz: 293.66, oct: 4 },
           { name: 'A', hz: 440.0, oct: 4 }, { name: 'E', hz: 659.25, oct: 5 }
         ]
+      },
+      // The rest are for the instrument pages. Same numbers as the tables on
+      // those pages (src/tuners.mjs), in the order the app lists the strings.
+      'seven-string': {
+        label: t('instSevenString', '7-string guitar'), tuning: 'BEADGBE',
+        strings: [
+          { name: 'B', hz: 61.74, oct: 1 }, { name: 'E', hz: 82.41, oct: 2 },
+          { name: 'A', hz: 110.0, oct: 2 }, { name: 'D', hz: 146.83, oct: 3 },
+          { name: 'G', hz: 196.0, oct: 3 }, { name: 'B', hz: 246.94, oct: 3 },
+          { name: 'E', hz: 329.63, oct: 4 }
+        ]
+      },
+      viola: {
+        label: t('instViola', 'Viola'), tuning: 'CGDA',
+        strings: [
+          { name: 'C', hz: 130.81, oct: 3 }, { name: 'G', hz: 196.0, oct: 3 },
+          { name: 'D', hz: 293.66, oct: 4 }, { name: 'A', hz: 440.0, oct: 4 }
+        ]
+      },
+      cello: {
+        label: t('instCello', 'Cello'), tuning: 'CGDA',
+        strings: [
+          { name: 'C', hz: 65.41, oct: 2 }, { name: 'G', hz: 98.0, oct: 2 },
+          { name: 'D', hz: 146.83, oct: 3 }, { name: 'A', hz: 220.0, oct: 3 }
+        ]
+      },
+      mandolin: {
+        label: t('instMandolin', 'Mandolin'), tuning: 'GDAE',
+        strings: [
+          { name: 'G', hz: 196.0, oct: 3 }, { name: 'D', hz: 293.66, oct: 4 },
+          { name: 'A', hz: 440.0, oct: 4 }, { name: 'E', hz: 659.25, oct: 5 }
+        ]
+      },
+      banjo: {
+        label: t('instBanjo', 'Banjo'), tuning: 'GDGBD',
+        strings: [
+          { name: 'G', hz: 392.0, oct: 4 }, { name: 'D', hz: 146.83, oct: 3 },
+          { name: 'G', hz: 196.0, oct: 3 }, { name: 'B', hz: 246.94, oct: 3 },
+          { name: 'D', hz: 293.66, oct: 4 }
+        ]
+      },
+      bass: {
+        label: t('instBass', 'Bass'), tuning: 'EADG',
+        strings: [
+          { name: 'E', hz: 41.2, oct: 1 }, { name: 'A', hz: 55.0, oct: 1 },
+          { name: 'D', hz: 73.42, oct: 2 }, { name: 'G', hz: 98.0, oct: 2 }
+        ]
+      },
+      ukulele: {
+        label: t('instUkulele', 'Ukulele'), tuning: 'GCEA',
+        strings: [
+          { name: 'G', hz: 392.0, oct: 4 }, { name: 'C', hz: 261.63, oct: 4 },
+          { name: 'E', hz: 329.63, oct: 4 }, { name: 'A', hz: 440.0, oct: 4 }
+        ]
+      },
+      cuatro: {
+        label: t('instCuatro', 'Venezuelan cuatro'), tuning: 'ADF♯B',
+        strings: [
+          { name: 'A', hz: 220.0, oct: 3 }, { name: 'D', hz: 293.66, oct: 4 },
+          { name: 'F♯', hz: 369.99, oct: 4 }, { name: 'B', hz: 246.94, oct: 3 }
+        ]
       }
     };
     var inst = INSTRUMENTS[kind] || INSTRUMENTS.guitar;
@@ -1100,6 +1161,14 @@
   var BUILDERS = {
     tuner: function () { return buildTuner('guitar'); },
     'tuner-violin': function () { return buildTuner('violin'); },
+    'tuner-bass': function () { return buildTuner('bass'); },
+    'tuner-ukulele': function () { return buildTuner('ukulele'); },
+    'tuner-cuatro': function () { return buildTuner('cuatro'); },
+    'tuner-seven-string': function () { return buildTuner('seven-string'); },
+    'tuner-viola': function () { return buildTuner('viola'); },
+    'tuner-cello': function () { return buildTuner('cello'); },
+    'tuner-mandolin': function () { return buildTuner('mandolin'); },
+    'tuner-banjo': function () { return buildTuner('banjo'); },
     metronome: buildMetronome,
     fretboard: buildFretboard,
     studio: buildStudio,

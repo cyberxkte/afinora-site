@@ -6,6 +6,8 @@
  * the language menu happens once.
  */
 
+import { TUNERS, tunerForPage, tunerSlug } from './tuners.mjs';
+
 export const SITE = 'https://afinora.app';
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.afinora.app';
 /*
@@ -16,7 +18,31 @@ export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.afino
  * name changes — which it already did, from "Afinora" to "Afinora: Tuner &
  * Training". The bare id lets Apple send each visitor to their own storefront.
  */
-export const APPLE_URL = 'https://apps.apple.com/app/id6771803917';
+export const APPLE_APP_ID = '6771803917';
+export const APPLE_URL = `https://apps.apple.com/app/id${APPLE_APP_ID}`;
+
+/*
+ * Open Graph wants language_TERRITORY, not the bare code hreflang takes.
+ *
+ * The territory is the one each translation is actually written in: the
+ * Portuguese says "telemóvel", so it is pt_PT, and the Chinese is simplified.
+ * A language missing from this list falls back to its bare code, so adding one
+ * still builds; add it here too so that a shared link is labelled properly.
+ */
+const OG_LOCALES = {
+  en: 'en_US',
+  es: 'es_ES',
+  it: 'it_IT',
+  fr: 'fr_FR',
+  pt: 'pt_PT',
+  de: 'de_DE',
+  ja: 'ja_JP',
+  zh: 'zh_CN',
+  ru: 'ru_RU',
+};
+
+/** brand/play-feature-graphic.png, the picture a shared link shows. */
+const SHARE_IMAGE = { path: '/brand/play-feature-graphic.png', width: 1024, height: 500 };
 
 /**
  * The contact address.
@@ -81,24 +107,29 @@ const FONT_PRELOADS = [
   'ibm-plex-sans-400-latin.woff2',
 ];
 
+/**
+ * A page's file name within its language's directory.
+ *
+ * privacy.html and support.html are called that in every language, because
+ * those are the names the stores have on file. An instrument page is named in
+ * the reader's language instead (src/tuners.mjs says why, and holds the names).
+ */
+function fileName(lang, page) {
+  return `${tunerForPage(page) ? tunerSlug(lang, page) : page}.html`;
+}
+
 /** Where a page lives for a given language. English sits at the root. */
 export function pageUrl(lang, page) {
   const dir = lang === 'en' ? '' : `${lang}/`;
-  return page === 'index' ? `/${dir}` : `/${dir}${page}.html`;
+  return page === 'index' ? `/${dir}` : `/${dir}${fileName(lang, page)}`;
 }
 
-/**
- * The same URL, but marked as a deliberate choice of language.
- *
- * The root page sends a visitor to their own language on a first visit, so a
- * plain link back to English would bounce straight back here. `?hl=` says "the
- * reader picked this", which the redirect script records and then obeys
- * forever. It rides on the URL rather than on a click handler so that it still
- * works with no JavaScript, and every page carries a query-free canonical so
- * the parameter never reaches an index.
- */
-export function chosenLangUrl(lang, page) {
-  return `${pageUrl(lang, page)}?hl=${lang}`;
+/** The stylesheet for the typefaces, and the two files worth fetching early. */
+export function fontLinks(assets) {
+  return FONT_PRELOADS
+    .map((f) => `<link rel="preload" href="/assets/fonts/${f}" as="font" type="font/woff2" crossorigin>`)
+    .concat(`<link rel="stylesheet" href="/assets/css/fonts.css?v=${assets.fonts}">`)
+    .join('\n  ');
 }
 
 /**
@@ -112,23 +143,45 @@ export function chosenLangUrl(lang, page) {
  *  - privacy.html and support.html are the URLs both stores have on file, and
  *    a reviewer opening one must land on exactly it, in the language they
  *    asked for. Those pages record a choice and redirect no one.
- *  - A reader who picks a language is obeyed from then on, via ?hl= and a
- *    remembered flag. Without that, the English link would bounce a Spanish
- *    browser straight back to /es/.
+ *  - A reader who picks a language is obeyed from then on, via a remembered
+ *    flag. Without that, the English link would bounce a Spanish browser
+ *    straight back to /es/.
  *  - Crawlers are left alone. Google asks for hreflang rather than redirects,
  *    and hreflang is what tells it the other eight versions exist.
  *  - replace(), not assign(), so Back leaves the site instead of ping-ponging.
+ *
+ * How a choice is noticed. The language links used to carry `?hl=xx`, which
+ * put 36 parameterised duplicates of the site in front of every crawler and
+ * left the canonical tag to clean up after them. The links are now the plain
+ * canonical URLs, and the choice is caught three ways:
+ *
+ *  - a click (or a middle click) on any link that carries hreflang, which is
+ *    only ever a language link;
+ *  - arriving at the root from another language's page of this site. That
+ *    covers "open in new tab" from the context menu, which fires no click. The
+ *    only links from /es/… to / are the English entries of the language menu,
+ *    so the referrer alone says the reader asked for English;
+ *  - `?hl=xx`, still honoured, because links of that shape are already out in
+ *    the world.
+ *
+ * None of it matters with JavaScript off: nothing redirects then either.
  */
 export function redirectScript(langs) {
   const others = langs.filter((l) => l !== 'en');
   return `<script>(function(){try{
-var K='afinora.lang',u=new URL(location.href),q=u.searchParams.get('hl');
-if(q){try{localStorage.setItem(K,q);}catch(e){}
+var K='afinora.lang',S=${JSON.stringify(others)},u=new URL(location.href),q=u.searchParams.get('hl');
+function keep(l){try{localStorage.setItem(K,l);}catch(e){}}
+function pick(e){var a=e.target&&e.target.closest&&e.target.closest('a[hreflang]');
+if(a)keep(a.getAttribute('hreflang'));}
+document.addEventListener('click',pick,true);document.addEventListener('auxclick',pick,true);
+if(q){keep(q);
 u.searchParams.delete('hl');history.replaceState(null,'',u.pathname+u.search+u.hash);return;}
 if(u.pathname!=='/'&&u.pathname!=='/index.html')return;
 try{if(localStorage.getItem(K))return;}catch(e){}
+try{var r=new URL(document.referrer);
+if(r.origin===location.origin&&S.indexOf(r.pathname.split('/')[1])>-1){keep('en');return;}}catch(e){}
 if(/bot|crawl|spider|slurp|bingpreview|duckduckgo|baidu|yandex|lighthouse/i.test(navigator.userAgent))return;
-var S=${JSON.stringify(others)},L=navigator.languages||[navigator.language||'en'];
+var L=navigator.languages||[navigator.language||'en'];
 for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().split('-')[0];
 if(c==='en')return;
 if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
@@ -164,7 +217,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
 export function rel(lang, from, to) {
   // Every page of a language lives in the same directory, so a bare filename
   // is enough and keeps the built pages portable.
-  return to === 'index' ? (from === 'index' ? '#top' : './') : `${to}.html`;
+  return to === 'index' ? (from === 'index' ? '#top' : './') : fileName(lang, to);
 }
 
 /**
@@ -178,14 +231,27 @@ export function anchor(lang, from, id) {
   return from === 'index' ? `#${id}` : `./#${id}`;
 }
 
-function head({ lang, page, t, langs, strings, assets }) {
-  const FONTS = FONT_PRELOADS
-    .map((f) => `<link rel="preload" href="/assets/fonts/${f}" as="font" type="font/woff2" crossorigin>`)
-    .concat(`<link rel="stylesheet" href="/assets/css/fonts.css?v=${assets.fonts}">`)
-    .join('\n  ');
+function head({ lang, page, t, langs, strings, assets, title: givenTitle, description: givenDescription, jsonLd: givenJsonLd }) {
+  const FONTS = fontLinks(assets);
   const url = SITE + pageUrl(lang, page);
-  const title = t(`${page}.title`);
-  const description = t(`${page}.description`);
+  const ogLocale = (l) => OG_LOCALES[l] || l;
+  const ogAlternates = langs
+    .filter((l) => l !== lang)
+    .map((l) => `<meta property="og:locale:alternate" content="${ogLocale(l)}">`)
+    .join('\n  ');
+  /*
+    Safari on iPhone turns this into its own install banner (or "Open", for
+    someone who already has the app). The landing page and the instrument
+    pages, which are where someone looking for the app arrives. Not privacy or
+    support: those are what a store reviewer opens, and they should see just
+    the page.
+  */
+  const smartBanner = page === 'index' || tunerForPage(page)
+    ? `\n  <meta name="apple-itunes-app" content="app-id=${APPLE_APP_ID}">`
+    : '';
+  // A template whose words do not live under its page name hands them over.
+  const title = givenTitle ?? t(`${page}.title`);
+  const description = givenDescription ?? t(`${page}.description`);
 
   const alternates = langs
     .map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE}${pageUrl(l, page)}">`)
@@ -213,7 +279,8 @@ function head({ lang, page, t, langs, strings, assets }) {
       description: t('pricing.freeItems').map((i) => `${i.n} ${i.label}`).join(', '),
     },
     author: { '@type': 'Organization', name: 'Afinora', url: SITE + '/' },
-  })}</script>` : '';
+  })}</script>` : givenJsonLd ? `
+  <script type="application/ld+json">${JSON.stringify(givenJsonLd).replace(/</g, '\\u003c')}</script>` : '';
 
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -226,18 +293,21 @@ function head({ lang, page, t, langs, strings, assets }) {
   ${alternates}
   <link rel="icon" href="/brand/play-icon-512.png" type="image/png">
   <link rel="apple-touch-icon" href="/brand/play-icon-512.png">
-  <meta name="theme-color" content="#050505">
+  <meta name="theme-color" content="#050505">${smartBanner}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Afinora">
-  <meta property="og:locale" content="${lang}">
+  <meta property="og:locale" content="${ogLocale(lang)}">
+  ${ogAlternates}
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="${SITE}/brand/play-feature-graphic.png">
+  <meta property="og:image" content="${SITE}${SHARE_IMAGE.path}">
+  <meta property="og:image:width" content="${SHARE_IMAGE.width}">
+  <meta property="og:image:height" content="${SHARE_IMAGE.height}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
-  <meta name="twitter:image" content="${SITE}/brand/play-feature-graphic.png">
+  <meta name="twitter:image" content="${SITE}${SHARE_IMAGE.path}">
   ${FONTS}
   <link rel="stylesheet" href="/assets/css/site.css?v=${assets.css}">${jsonLd}
   <script>window.AFINORA_I18N=${JSON.stringify(strings)};</script>
@@ -250,7 +320,7 @@ function header({ lang, page, t, langs, langNames }) {
   const others = langs
     .map((l) => (l === lang
       ? `<span class="current">${esc(langNames[l])}</span>`
-      : `<a href="${chosenLangUrl(l, page)}" hreflang="${l}" lang="${l}">${esc(langNames[l])}</a>`))
+      : `<a href="${pageUrl(l, page)}" hreflang="${l}" lang="${l}">${esc(langNames[l])}</a>`))
     .join('\n        ');
 
   return `<header class="site-header">
@@ -273,15 +343,17 @@ function header({ lang, page, t, langs, langNames }) {
 }
 
 function footer({ lang, page, t, langs, langNames }) {
-  const instruments = t('footer.seo');
+  const instruments = TUNERS
+    .map((tuner) => `<li><a href="${rel(lang, page, tuner.page)}">${esc(t(`tuners.${tuner.id}.label`))}</a></li>`)
+    .join('\n          ');
   const otherLangs = langs
     .filter((l) => l !== lang)
-    .map((l) => `<li><a href="${chosenLangUrl(l, page)}" hreflang="${l}" lang="${l}">${esc(langNames[l])}</a></li>`)
+    .map((l) => `<li><a href="${pageUrl(l, page)}" hreflang="${l}" lang="${l}">${esc(langNames[l])}</a></li>`)
     .join('\n          ');
 
   return `<footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <nav class="footer-grid">
       <div class="footer-brand">
         <div class="name">Afinora</div>
         <p>${esc(t('footer.tagline'))}</p>
@@ -300,7 +372,7 @@ function footer({ lang, page, t, langs, langNames }) {
       <div>
         <h4>${esc(t('footer.instrumentsHeading'))}</h4>
         <ul>
-          ${instruments.map((s) => `<li><a href="${anchor(lang, page, 'tuner')}">${esc(s)}</a></li>`).join('\n          ')}
+          ${instruments}
         </ul>
       </div>
       <div>
@@ -312,7 +384,7 @@ function footer({ lang, page, t, langs, langNames }) {
           ${otherLangs}
         </ul>
       </div>
-    </div>
+    </nav>
     <div class="footer-bottom">
       <span>© 2026 Afinora · afinora.app</span>
       <span>${esc(t('footer.made'))}</span>

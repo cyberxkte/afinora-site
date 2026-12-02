@@ -23,6 +23,9 @@ import landing from './src/templates/landing.mjs';
 import support from './src/templates/support.mjs';
 import privacy from './src/templates/privacy.mjs';
 import terms from './src/templates/terms.mjs';
+import notFound from './src/templates/notfound.mjs';
+import tuner from './src/templates/tuner.mjs';
+import { TUNERS, tunerForPage } from './src/tuners.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = ROOT;
@@ -50,7 +53,14 @@ const LANG_NAMES = {
   ru: 'Русский',
 };
 
-const TEMPLATES = { index: landing, support, privacy, terms };
+/** Every page of a language: the four fixed ones, then one per instrument. */
+const TEMPLATES = {
+  index: landing,
+  support,
+  privacy,
+  terms,
+  ...Object.fromEntries(TUNERS.map((instrument) => [instrument.page, (ctx) => tuner(ctx, instrument)])),
+};
 
 /**
  * Look a key up by dotted path.
@@ -69,7 +79,24 @@ function lookup(strings, key, lang) {
 
 /** The subset of strings the mockups need at runtime, handed to the page. */
 function runtimeStrings(strings) {
-  return strings.ui || {};
+  /*
+    The tuner mockup names the instrument it is tuning. Guitar and violin have
+    had their own entries in "ui" since the landing page used them; the ones
+    the instrument pages added take theirs from instruments.list, so that an
+    instrument has one name on the site and not two that can drift.
+  */
+  const [, sevenString, bass, ukulele, cuatro, , viola, cello, mandolin, banjo] = strings.instruments.list;
+  return {
+    ...(strings.ui || {}),
+    instSevenString: sevenString,
+    instBass: bass,
+    instUkulele: ukulele,
+    instCuatro: cuatro,
+    instViola: viola,
+    instCello: cello,
+    instMandolin: mandolin,
+    instBanjo: banjo,
+  };
 }
 
 async function loadLocale(lang) {
@@ -93,8 +120,42 @@ function checkComplete(reference, candidate, lang, path = '') {
   }
 }
 
-function sitemap() {
-  const now = new Date().toISOString().slice(0, 10);
+/**
+ * Where each page's last real change is remembered between builds.
+ *
+ * The sitemap used to stamp every URL with the day of the build, so all 36
+ * pages claimed to have changed whenever one comma did. Google stops trusting
+ * <lastmod> from a site that does that, and then it is worth nothing on the
+ * day a page really is new.
+ *
+ * So the date moves only when the page does. Each page's HTML is hashed, and
+ * the hash sits here next to the date it was first seen. Same hash, same date.
+ * The file is committed with the pages, which is what lets the workflow's
+ * runner, starting from a fresh checkout, agree with the build before it.
+ */
+const LASTMOD_FILE = 'lastmod.json';
+
+async function loadLastmod() {
+  try {
+    return JSON.parse(await readFile(join(ROOT, LASTMOD_FILE), 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * A hash of what the page says, not of what it links to.
+ *
+ * The ?v= on the stylesheet and the script changes on every page at once when
+ * either file is touched. That is a new coat of paint, not new content, and it
+ * must not make 36 pages look freshly written.
+ */
+function contentHash(html) {
+  const content = html.replace(/\r\n/g, '\n').replace(/\?v=[0-9a-f]{10}/g, '');
+  return createHash('sha256').update(content, 'utf8').digest('hex').slice(0, 16);
+}
+
+function sitemap(lastmod) {
   const urls = [];
   for (const lang of LANGS) {
     for (const pageName of Object.keys(TEMPLATES)) {
@@ -104,10 +165,10 @@ function sitemap() {
         .join('\n');
       urls.push(`  <url>
     <loc>${loc}</loc>
-    <lastmod>${now}</lastmod>
+    <lastmod>${lastmod[pageUrl(lang, pageName)].date}</lastmod>
 ${alternates}
     <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${pageUrl('en', pageName)}"/>
-    <priority>${pageName === 'index' ? (lang === 'en' ? '1.0' : '0.8') : '0.5'}</priority>
+    <priority>${pageName === 'index' ? (lang === 'en' ? '1.0' : '0.8') : tunerForPage(pageName) ? '0.7' : '0.5'}</priority>
   </url>`);
     }
   }
@@ -148,10 +209,14 @@ async function main() {
     fonts: await assetVersion('assets/css/fonts.css'),
   };
   let written = 0;
+  const today = new Date().toISOString().slice(0, 10);
+  const lastmod = await loadLastmod();
+  const notFoundWords = {};
 
   for (const lang of LANGS) {
     const strings = lang === 'en' ? reference : await loadLocale(lang);
     if (lang !== 'en') checkComplete(reference, strings, lang);
+    notFoundWords[lang] = strings.notFound;
 
     const t = (key) => lookup(strings, key, lang);
 
@@ -167,18 +232,37 @@ async function main() {
       };
       const html = template(ctx);
 
-      const dir = lang === 'en' ? OUT : join(OUT, lang);
-      await mkdir(dir, { recursive: true });
-      await writeFile(join(dir, `${pageName}.html`), html, 'utf8');
+      // The file sits where its URL says: a page can be named per language.
+      const url = pageUrl(lang, pageName);
+      const file = join(OUT, url.endsWith('/') ? `${url}index.html` : url);
+      await mkdir(dirname(file), { recursive: true });
+      await writeFile(file, html, 'utf8');
       written++;
+
+      const hash = contentHash(html);
+      if (lastmod[url]?.hash !== hash) lastmod[url] = { hash, date: today };
     }
   }
 
-  await writeFile(join(OUT, 'sitemap.xml'), sitemap(), 'utf8');
+  /*
+    One 404 for the whole site, at the root, which is the only place GitHub
+    Pages looks for it. English is the fallback its script swaps away from, so
+    a build narrowed to languages without English leaves the old one alone.
+  */
+  if (notFoundWords.en) {
+    const html = notFound({ words: notFoundWords, langs: LANGS, langNames: LANG_NAMES, assets });
+    await writeFile(join(OUT, '404.html'), html, 'utf8');
+  }
+
+  // Sorted, so that the file reads the same whatever order the pages were built in.
+  const sortedLastmod = Object.fromEntries(Object.entries(lastmod).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+  await writeFile(join(OUT, LASTMOD_FILE), `${JSON.stringify(sortedLastmod, null, 2)}\n`, 'utf8');
+
+  await writeFile(join(OUT, 'sitemap.xml'), sitemap(lastmod), 'utf8');
   await writeFile(join(OUT, 'robots.txt'),
     `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`, 'utf8');
 
-  console.log(`Built ${written} pages in ${LANGS.length} languages, plus sitemap.xml and robots.txt.`);
+  console.log(`Built ${written} pages in ${LANGS.length} languages, plus 404.html, sitemap.xml and robots.txt.`);
 }
 
 main().catch((error) => {

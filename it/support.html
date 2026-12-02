@@ -21,11 +21,21 @@
   <meta name="theme-color" content="#050505">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Afinora">
-  <meta property="og:locale" content="it">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Assistenza — Afinora">
   <meta property="og:description" content="Aiuto con Afinora: non rileva suono, la nota salta, il tono di riferimento non è quello atteso, l'allenamento tecnico non sente la chitarra elettrica, ripristinare l'acquisto Pro e dove finiscono le registrazioni di Studio.">
   <meta property="og:url" content="https://afinora.app/it/support.html">
   <meta property="og:image" content="https://afinora.app/brand/play-feature-graphic.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Assistenza — Afinora">
   <meta name="twitter:description" content="Aiuto con Afinora: non rileva suono, la nota salta, il tono di riferimento non è quello atteso, l'allenamento tecnico non sente la chitarra elettrica, ripristinare l'acquisto Pro e dove finiscono le registrazioni di Studio.">
@@ -33,16 +43,22 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=8e5244749e">
-  <script>window.AFINORA_I18N={"tabTune":"Accorda","tabMetronome":"Metronomo","tabScales":"Scale","tabTraining":"Allena","tabStudio":"Studio","instGuitar":"Chitarra","instViolin":"Violino","tunerStandard":"Standard","tunerInTune":"Intonata","tunerFlat":"Bassa","tunerSharp":"Alta","tunerCentered":"Centrata","tunerDetected":"Rilevata","tunerTarget":"Obiettivo","tunerCents":"Cent","screenMetronome":"Metronomo","metroHint":"Tocca un battito per accentarlo o silenziarlo","metroSubdivision":"Suddivisione","metroSound":"Suono","screenScales":"Accordi e scale","scalesTab":"Scale","chordsTab":"Accordi","scaleDegrees":"7 note","fretboard":"Manico","frets":"tasti","notesTab":"Note","degreesTab":"Gradi","tonic":"Tonica","colourIsString":"Colore = corda","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Livello d'ingresso","backingTrack":"Base musicale","loopChip":"Loop","autosaveChip":"Autosalvataggio","speedUpChip":"+5% / giro","shoutPerfect":"PERFETTO!","shoutGood":"BENE!","shoutMiss":"MANCATA!","highwayAlt":"L'autostrada di note di Afinora: le note viaggiano lungo il manico e ognuna viene valutata quando attraversa il cursore","miniTempoLabel":"Tempo della sessione","miniHistoryNotes":"Note","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nuovo record","miniHistoryCaption":"Ultima sessione","miniTempoNext":"Prova a 100"};</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
+  <script>window.AFINORA_I18N={"tabTune":"Accorda","tabMetronome":"Metronomo","tabScales":"Scale","tabTraining":"Allena","tabStudio":"Studio","instGuitar":"Chitarra","instViolin":"Violino","tunerStandard":"Standard","tunerInTune":"Intonata","tunerFlat":"Bassa","tunerSharp":"Alta","tunerCentered":"Centrata","tunerDetected":"Rilevata","tunerTarget":"Obiettivo","tunerCents":"Cent","screenMetronome":"Metronomo","metroHint":"Tocca un battito per accentarlo o silenziarlo","metroSubdivision":"Suddivisione","metroSound":"Suono","screenScales":"Accordi e scale","scalesTab":"Scale","chordsTab":"Accordi","scaleDegrees":"7 note","fretboard":"Manico","frets":"tasti","notesTab":"Note","degreesTab":"Gradi","tonic":"Tonica","colourIsString":"Colore = corda","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Livello d'ingresso","backingTrack":"Base musicale","loopChip":"Loop","autosaveChip":"Autosalvataggio","speedUpChip":"+5% / giro","shoutPerfect":"PERFETTO!","shoutGood":"BENE!","shoutMiss":"MANCATA!","highwayAlt":"L'autostrada di note di Afinora: le note viaggiano lungo il manico e ognuna viene valutata quando attraversa il cursore","miniTempoLabel":"Tempo della sessione","miniHistoryNotes":"Note","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nuovo record","miniHistoryCaption":"Ultima sessione","miniTempoNext":"Prova a 100","instSevenString":"Chitarra a 7 corde","instBass":"Basso","instUkulele":"Ukulele","instCuatro":"Cuatro venezuelano","instViola":"Viola","instCello":"Violoncello","instMandolin":"Mandolino","instBanjo":"Banjo"};</script>
   <script>(function(){try{
-var K='afinora.lang',u=new URL(location.href),q=u.searchParams.get('hl');
-if(q){try{localStorage.setItem(K,q);}catch(e){}
+var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
+function keep(l){try{localStorage.setItem(K,l);}catch(e){}}
+function pick(e){var a=e.target&&e.target.closest&&e.target.closest('a[hreflang]');
+if(a)keep(a.getAttribute('hreflang'));}
+document.addEventListener('click',pick,true);document.addEventListener('auxclick',pick,true);
+if(q){keep(q);
 u.searchParams.delete('hl');history.replaceState(null,'',u.pathname+u.search+u.hash);return;}
 if(u.pathname!=='/'&&u.pathname!=='/index.html')return;
 try{if(localStorage.getItem(K))return;}catch(e){}
+try{var r=new URL(document.referrer);
+if(r.origin===location.origin&&S.indexOf(r.pathname.split('/')[1])>-1){keep('en');return;}}catch(e){}
 if(/bot|crawl|spider|slurp|bingpreview|duckduckgo|baidu|yandex|lighthouse/i.test(navigator.userAgent))return;
-var S=["es","it","fr","pt","de","ja","zh","ru"],L=navigator.languages||[navigator.language||'en'];
+var L=navigator.languages||[navigator.language||'en'];
 for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().split('-')[0];
 if(c==='en')return;
 if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
@@ -77,15 +93,15 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <details class="lang">
         <summary aria-label="Cambia lingua">IT <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
-        <a href="/support.html?hl=en" hreflang="en" lang="en">English</a>
-        <a href="/es/support.html?hl=es" hreflang="es" lang="es">Español</a>
+        <a href="/support.html" hreflang="en" lang="en">English</a>
+        <a href="/es/support.html" hreflang="es" lang="es">Español</a>
         <span class="current">Italiano</span>
-        <a href="/fr/support.html?hl=fr" hreflang="fr" lang="fr">Français</a>
-        <a href="/pt/support.html?hl=pt" hreflang="pt" lang="pt">Português</a>
-        <a href="/de/support.html?hl=de" hreflang="de" lang="de">Deutsch</a>
-        <a href="/ja/support.html?hl=ja" hreflang="ja" lang="ja">日本語</a>
-        <a href="/zh/support.html?hl=zh" hreflang="zh" lang="zh">中文</a>
-        <a href="/ru/support.html?hl=ru" hreflang="ru" lang="ru">Русский</a>
+        <a href="/fr/support.html" hreflang="fr" lang="fr">Français</a>
+        <a href="/pt/support.html" hreflang="pt" lang="pt">Português</a>
+        <a href="/de/support.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="/ja/support.html" hreflang="ja" lang="ja">日本語</a>
+        <a href="/zh/support.html" hreflang="zh" lang="zh">中文</a>
+        <a href="/ru/support.html" hreflang="ru" lang="ru">Русский</a>
         </div>
       </details>
       <a class="btn" href="./#download">Scarica</a>
@@ -157,7 +173,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <nav class="footer-grid">
       <div class="footer-brand">
         <div class="name">Afinora</div>
         <p>Accordatore, metronomo e allenamento per strumenti a corda.</p>
@@ -176,11 +192,16 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <div>
         <h4>Strumenti</h4>
         <ul>
-          <li><a href="./#tuner">Accordatore chitarra</a></li>
-          <li><a href="./#tuner">Accordatore basso</a></li>
-          <li><a href="./#tuner">Accordatore ukulele</a></li>
-          <li><a href="./#tuner">Accordatore violino</a></li>
-          <li><a href="./#tuner">Accordatore cuatro venezuelano</a></li>
+          <li><a href="accordatore-chitarra.html">Accordatore chitarra</a></li>
+          <li><a href="accordatore-basso.html">Accordatore basso</a></li>
+          <li><a href="accordatore-ukulele.html">Accordatore ukulele</a></li>
+          <li><a href="accordatore-violino.html">Accordatore violino</a></li>
+          <li><a href="accordatore-cuatro-venezuelano.html">Accordatore cuatro venezuelano</a></li>
+          <li><a href="accordatore-chitarra-7-corde.html">Accordatore chitarra 7 corde</a></li>
+          <li><a href="accordatore-viola.html">Accordatore viola</a></li>
+          <li><a href="accordatore-violoncello.html">Accordatore violoncello</a></li>
+          <li><a href="accordatore-mandolino.html">Accordatore mandolino</a></li>
+          <li><a href="accordatore-banjo.html">Accordatore banjo</a></li>
         </ul>
       </div>
       <div>
@@ -189,23 +210,23 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
           <li><a href="support.html">Assistenza</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Termini</a></li>
-          <li><a href="/support.html?hl=en" hreflang="en" lang="en">English</a></li>
-          <li><a href="/es/support.html?hl=es" hreflang="es" lang="es">Español</a></li>
-          <li><a href="/fr/support.html?hl=fr" hreflang="fr" lang="fr">Français</a></li>
-          <li><a href="/pt/support.html?hl=pt" hreflang="pt" lang="pt">Português</a></li>
-          <li><a href="/de/support.html?hl=de" hreflang="de" lang="de">Deutsch</a></li>
-          <li><a href="/ja/support.html?hl=ja" hreflang="ja" lang="ja">日本語</a></li>
-          <li><a href="/zh/support.html?hl=zh" hreflang="zh" lang="zh">中文</a></li>
-          <li><a href="/ru/support.html?hl=ru" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="/support.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="/es/support.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="/fr/support.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="/pt/support.html" hreflang="pt" lang="pt">Português</a></li>
+          <li><a href="/de/support.html" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="/ja/support.html" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="/zh/support.html" hreflang="zh" lang="zh">中文</a></li>
+          <li><a href="/ru/support.html" hreflang="ru" lang="ru">Русский</a></li>
         </ul>
       </div>
-    </div>
+    </nav>
     <div class="footer-bottom">
       <span>© 2026 Afinora · afinora.app</span>
       <span>Fatta per chi si mette lì a studiare</span>
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=e0f2d4b594" defer></script>
+<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
 </body>
 </html>
