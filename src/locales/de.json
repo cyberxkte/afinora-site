@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Stimmgerät Gitarre",
-      "title": "Gitarre stimmen: Stimmgerät für Standard, Drop D — Afinora",
-      "description": "Gitarre stimmen mit dem Telefon: E A D G H E, Drop D, DADGAD, offene Stimmungen und deine eigenen. Jede Saite auf den Cent genau. Ohne Konto, ohne Werbung.",
+      "heading": "Stimmgerät Gitarre online",
+      "title": "Gitarre stimmen online: Stimmgerät, Standard, Drop D — Afinora",
+      "description": "Gitarre online stimmen, kostenlos im Browser mit dem Mikrofon: E A D G H E. In der App auch Drop D, DADGAD und deine eigenen. Ohne Konto, ohne Werbung.",
       "lead": "Afinora hört deine Gitarre über das Mikrofon des Telefons und zeigt dir Saite für Saite, wie viele Cent du vom Ton entfernt bist. Standardstimmung, Drop D, DADGAD, die offenen Stimmungen oder eine, die du selbst anlegst.",
       "standardHeading": "Standardstimmung der Gitarre: E A D G H E",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "Eine Akustik- oder Konzertgitarre stimmst und trainierst du über das Mikrofon des Telefons. Eine E-Gitarre stimmst du über das Mikrofon bei laufendem Verstärker oder direkt über ein USB-Audio-Interface; für das Training Ton für Ton braucht eine unverstärkte E-Gitarre das Interface.",
       "faq": [
+        {
+          "q": "Kann ich meine Gitarre online stimmen, ohne etwas zu installieren?",
+          "a": "Ja. Auf dieser Seite öffnet Jetzt stimmen das Stimmgerät von Afinora im Browser: Du erlaubst das Mikrofon, spielst eine Saite, und die Nadel zeigt, wie viele Cent sie daneben liegt. Es funktioniert in der Standardstimmung E A D G H E, ist kostenlos, und nichts wird aufgenommen oder verschickt. Drop D, DADGAD und die anderen Stimmungen gibt es in der App."
+        },
         {
           "q": "Wie heißen die Saiten der Gitarre, der Reihe nach?",
           "a": "Von der sechsten, der dicksten Saite, bis zur ersten: E A D G H E. Das tiefe E liegt bei 82 Hz, das hohe zwei Oktaven darüber, bei 330 Hz."

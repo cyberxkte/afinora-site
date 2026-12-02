@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Accordeur guitare",
-      "title": "Accordeur guitare : standard, Drop D, DADGAD — Afinora",
-      "description": "Accordez votre guitare avec le téléphone : Mi La Ré Sol Si Mi, Drop D, DADGAD, accordages ouverts et les vôtres. Chaque corde au cent près. Sans compte ni pub.",
+      "heading": "Accordeur guitare en ligne",
+      "title": "Accordeur guitare en ligne : standard, Drop D — Afinora",
+      "description": "Accordez votre guitare en ligne et gratuitement, dans le navigateur avec le micro : Mi La Ré Sol Si Mi. Dans l'app, Drop D, DADGAD et les vôtres. Sans compte ni pub.",
       "lead": "Afinora écoute votre guitare par le micro du téléphone et vous indique, corde par corde, à combien de cents vous êtes de la note. Accordage standard, Drop D, DADGAD, les accordages ouverts ou celui que vous créez.",
       "standardHeading": "Accordage standard de la guitare : Mi La Ré Sol Si Mi",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "Une guitare acoustique ou classique s'accorde et s'entraîne par le micro du téléphone. Une électrique s'accorde par le micro avec l'ampli allumé, ou directement par une interface audio USB ; pour l'entraînement note par note, une électrique non amplifiée a besoin de l'interface.",
       "faq": [
+        {
+          "q": "Puis-je accorder ma guitare en ligne sans rien installer ?",
+          "a": "Oui. Sur cette page, Accorder maintenant ouvre l'accordeur d'Afinora dans le navigateur : vous autorisez le micro, vous jouez une corde et l'aiguille indique de combien de cents elle s'écarte. Il fonctionne en accordage standard Mi La Ré Sol Si Mi, il est gratuit, et rien n'est enregistré ni envoyé. Drop D, DADGAD et les autres accordages sont dans l'app."
+        },
         {
           "q": "Quelles sont les notes des cordes de la guitare, dans l'ordre ?",
           "a": "De la sixième corde, la plus grosse, à la première : Mi La Ré Sol Si Mi. Le Mi grave est à 82 Hz et le Mi aigu deux octaves au-dessus, à 330 Hz."

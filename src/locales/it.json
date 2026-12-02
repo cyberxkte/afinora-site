@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Accordatore chitarra",
-      "title": "Accordatore chitarra: standard, Drop D, DADGAD — Afinora",
-      "description": "Accorda la chitarra con il telefono: Mi La Re Sol Si Mi, Drop D, DADGAD, accordature aperte e le tue. Legge ogni corda al cent. Senza account né pubblicità.",
+      "heading": "Accordatore chitarra online",
+      "title": "Accordatore chitarra online: standard, Drop D — Afinora",
+      "description": "Accorda la chitarra online e gratis, nel browser con il microfono: Mi La Re Sol Si Mi. Nell'app, Drop D, DADGAD e le tue accordature. Senza account né pubblicità.",
       "lead": "Afinora ascolta la tua chitarra dal microfono del telefono e ti dice, corda per corda, a quanti cent sei dalla nota. Accordatura standard, Drop D, DADGAD, le aperte o una creata da te.",
       "standardHeading": "Accordatura standard della chitarra: Mi La Re Sol Si Mi",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "Una chitarra acustica o classica si accorda e si allena dal microfono del telefono. Un'elettrica si accorda dal microfono con l'amplificatore acceso, oppure direttamente da un'interfaccia audio USB; per l'allenamento nota per nota, un'elettrica non amplificata ha bisogno dell'interfaccia.",
       "faq": [
+        {
+          "q": "Posso accordare la chitarra online senza installare nulla?",
+          "a": "Sì. In questa pagina, Accorda ora apre l'accordatore di Afinora nel browser: consenti il microfono, suoni una corda e l'ago ti dice di quanti cent è fuori. Funziona con l'accordatura standard Mi La Re Sol Si Mi, è gratis e niente viene registrato o inviato. Drop D, DADGAD e le altre accordature sono nell'app."
+        },
         {
           "q": "Quali sono le note delle corde della chitarra, in ordine?",
           "a": "Dalla sesta corda, la più grossa, alla prima: Mi La Re Sol Si Mi. Il Mi basso è a 82 Hz e quello acuto due ottave sopra, a 330 Hz."

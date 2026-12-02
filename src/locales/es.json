@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Afinador de guitarra",
-      "title": "Afinador de guitarra: estándar, Drop D, DADGAD — Afinora",
-      "description": "Afina la guitarra española, acústica o eléctrica con el teléfono: Mi La Re Sol Si Mi, Drop D, DADGAD y las tuyas, al cent. Sin cuenta ni anuncios.",
+      "heading": "Afinador de guitarra online",
+      "title": "Afinador de guitarra online: estándar, Drop D — Afinora",
+      "description": "Afina online y gratis tu guitarra española, acústica o eléctrica, en el navegador y con el micrófono. Con la app, Drop D, DADGAD y las tuyas. Sin anuncios.",
       "lead": "Afinora escucha tu guitarra por el micrófono del teléfono y te dice, cuerda a cuerda, a cuántos cents estás de la nota. Afinación estándar, Drop D, DADGAD, las abiertas o una que te montes tú.",
       "standardHeading": "Afinación estándar de la guitarra: Mi La Re Sol Si Mi",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "Una guitarra española o acústica afina y entrena por el micrófono del teléfono. Una eléctrica afina por el micrófono con el amplificador sonando, o directamente por una interfaz de audio USB; para el entrenamiento nota a nota, una eléctrica sin amplificar necesita la interfaz.",
       "faq": [
+        {
+          "q": "¿Puedo afinar la guitarra online sin instalar nada?",
+          "a": "Sí. En esta página, Afinar ahora abre el afinador de Afinora en el navegador: permites el micrófono, tocas una cuerda y la aguja te dice a cuántos cents está. Funciona con la afinación estándar Mi La Re Sol Si Mi, es gratis y no se graba ni se envía nada. Drop D, DADGAD y las demás afinaciones están en la app."
+        },
         {
           "q": "¿Cuáles son las notas de las cuerdas de la guitarra, en orden?",
           "a": "De la sexta cuerda, la más gruesa, a la primera: Mi La Re Sol Si Mi. El Mi grave está en 82 Hz y el agudo dos octavas más arriba, en 330 Hz."

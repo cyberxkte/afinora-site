@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Guitar tuner",
-      "title": "Guitar tuner: standard, Drop D, DADGAD and more — Afinora",
-      "description": "Tune your guitar with your phone: E A D G B E, Drop D, DADGAD, open tunings and your own. Reads every string to the cent. No account, no ads.",
+      "heading": "Online guitar tuner",
+      "title": "Online guitar tuner: standard, Drop D, DADGAD — Afinora",
+      "description": "Tune your guitar online for free, right in your browser with the microphone: E A D G B E. In the app, Drop D, DADGAD and your own. No account, no ads.",
       "lead": "Afinora listens to your guitar through the phone's microphone and shows, string by string, how many cents you are from the note. Standard tuning, Drop D, DADGAD, the open tunings, or one you build yourself.",
       "standardHeading": "Standard guitar tuning: E A D G B E",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "An acoustic or classical guitar tunes and trains through the phone's microphone. An electric tunes through the microphone with the amp on, or directly through a USB audio interface; for note-by-note training, an unamplified electric needs the interface.",
       "faq": [
+        {
+          "q": "Can I tune my guitar online without installing anything?",
+          "a": "Yes. On this page, Tune now opens Afinora's tuner in your browser: allow the microphone, play a string and the needle shows how many cents it is off. It works in standard tuning E A D G B E, it is free, and nothing is recorded or sent anywhere. Drop D, DADGAD and the other tunings are in the app."
+        },
         {
           "q": "What are the notes of the guitar strings, in order?",
           "a": "From the sixth string, the thickest, to the first: E A D G B E. The low E sits at 82 Hz and the high E two octaves above it, at 330 Hz."

@@ -13,7 +13,9 @@
  *
  * The guitar page also carries the tuner itself: "Tune now" opens the app's
  * web build (/app/, built from the app's repository) in a phone frame beside
- * the copy, or full screen on a phone. The other nine pages link to it.
+ * the copy, or full screen on a phone. The other nine pages link to it. So
+ * its headline says "online" (tuners.guitar.heading), while the shorter
+ * label still names it in breadcrumbs and in the other pages' lists.
  */
 
 import { esc, page, rel, anchor, pageUrl, SITE, MARK } from '../layout.mjs';
@@ -101,7 +103,7 @@ export default function tuner(ctx, instrument) {
     <div class="block">
       <div class="block-copy">
         <p class="eyebrow">Afinora · ${esc(t('nav.tuner'))}</p>
-        <h1>${esc(own('label'))}</h1>
+        <h1>${esc(isGuitar ? own('heading') : own('label'))}</h1>
         <p class="lead">${esc(own('lead'))}</p>
         ${isGuitar ? live : ''}
         ${storeButtons(t)}

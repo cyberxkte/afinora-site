@@ -269,8 +269,9 @@
     },
     "guitar": {
       "label": "Afinador de violão e guitarra",
-      "title": "Afinador de violão e guitarra: padrão e Drop D — Afinora",
-      "description": "Afina o violão ou a guitarra com o telemóvel: Mi Lá Ré Sol Si Mi, Drop D, DADGAD, afinações abertas e as tuas. Lê cada corda ao cent. Sem conta nem anúncios.",
+      "heading": "Afinador de violão e guitarra online",
+      "title": "Afinador de violão e guitarra online: padrão e Drop D — Afinora",
+      "description": "Afina o violão ou a guitarra online e grátis, no navegador com o microfone: Mi Lá Ré Sol Si Mi. Na app, Drop D, DADGAD e as tuas. Sem conta nem anúncios.",
       "lead": "O Afinora ouve o teu violão ou a tua guitarra pelo microfone do telemóvel e mostra, corda a corda, a quantos cents estás da nota. Afinação padrão, Drop D, DADGAD, as abertas ou uma criada por ti.",
       "standardHeading": "Afinação padrão do violão e da guitarra: Mi Lá Ré Sol Si Mi",
       "notes": [
@@ -285,6 +286,10 @@
       ],
       "listen": "Um violão ou uma guitarra acústica afina e treina pelo microfone do telemóvel. Uma elétrica afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB; para o treino nota a nota, uma elétrica sem amplificação precisa da interface.",
       "faq": [
+        {
+          "q": "Posso afinar o violão ou a guitarra online sem instalar nada?",
+          "a": "Sim. Nesta página, Afinar agora abre o afinador do Afinora no navegador: permites o microfone, tocas uma corda e o ponteiro mostra quantos cents está fora. Funciona na afinação padrão Mi Lá Ré Sol Si Mi, é grátis e nada é gravado nem enviado. Drop D, DADGAD e as outras afinações estão na app."
+        },
         {
           "q": "Quais são as notas das cordas do violão e da guitarra, por ordem?",
           "a": "Da sexta corda, a mais grossa, para a primeira: Mi Lá Ré Sol Si Mi. O Mi grave está nos 82 Hz e o agudo duas oitavas acima, nos 330 Hz."
