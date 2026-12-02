@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/de/"},{"@type":"ListItem","position":2,"name":"Stimmgerät 7-Saiter-Gitarre","item":"https://afinora.app/de/stimmgeraet-7-saiter-gitarre.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie ist die Standardstimmung der 7-saitigen Gitarre?","acceptedAnswer":{"@type":"Answer","text":"H E A D G H E: das E A D G H E der sechssaitigen Gitarre mit einem tiefen H darunter, eine Quarte unter dem tiefen E, bei 62 Hz."}},{"@type":"Question","name":"Wie stimme ich auf Drop A?","acceptedAnswer":{"@type":"Answer","text":"Stimm die siebte Saite einen Ganzton tiefer, von H auf A, bei 55 Hz, und lass die anderen sechs, wie sie sind. Schlag sie beim Stimmen sanft an: Eine so lockere Saite klingt bei hartem Anschlag kurz zu hoch."}},{"@type":"Question","name":"Kann ich Drop G oder eine eigene Stimmung nutzen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Neben B Standard und Drop A kannst du deine eigene Stimmung Saite für Saite anlegen, über alle sieben Saiten, und sie bei den anderen speichern."}},{"@type":"Question","name":"Ist Afinora kostenlos?","acceptedAnswer":{"@type":"Answer","text":"In den ersten fünf Tagen ist alles offen, ohne Zahlungsdaten. Danach behält die kostenlose Version ein Instrument deiner Wahl in seiner Standardstimmung, mit dem A auf 440 Hz, und das ganze Metronom. Die anderen Stimmungen, Instrumente und Referenzen und deine eigenen Stimmungen gibt es mit Pro, einem einmaligen Kauf und keinem Abo."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Stimmen","tabMetronome":"Metronom","tabScales":"Skalen","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Gitarre","instViolin":"Geige","tunerStandard":"Standard","tunerInTune":"Sauber","tunerFlat":"Zu tief","tunerSharp":"Zu hoch","tunerCentered":"Mittig","tunerDetected":"Erkannt","tunerTarget":"Ziel","tunerCents":"Cent","screenMetronome":"Metronom","metroHint":"Tippe auf einen Schlag, um ihn zu betonen oder stummzuschalten","metroSubdivision":"Unterteilung","metroSound":"Klang","screenScales":"Akkorde und Skalen","scalesTab":"Skalen","chordsTab":"Akkorde","scaleDegrees":"7 Töne","fretboard":"Griffbrett","frets":"Bünde","notesTab":"Töne","degreesTab":"Stufen","tonic":"Grundton","colourIsString":"Farbe = Saite","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Eingangspegel","backingTrack":"Backing-Track","loopChip":"Loop","autosaveChip":"Auto-Speichern","speedUpChip":"+5% / Runde","shoutPerfect":"PERFEKT!","shoutGood":"GUT!","shoutMiss":"DANEBEN!","highwayAlt":"Afinoras Notenautobahn: die Töne wandern über das Griffbrett und jeder wird bewertet, wenn er den Cursor kreuzt","miniTempoLabel":"Tempo der Sitzung","miniHistoryNotes":"Töne","miniHistoryTiming":"Timing","miniHistoryBest":"Neue Bestmarke","miniHistoryCaption":"Letzte Sitzung","miniTempoNext":"Versuch 100","instSevenString":"7-saitige Gitarre","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezolanischer Cuatro","instViola":"Bratsche","instCello":"Cello","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="stimmgeraet-gitarre.html#online">Online-Stimmgerät</a>
       <details class="lang">
         <summary aria-label="Sprache wechseln">DE <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -119,6 +120,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Stimmgerät</p>
         <h1>Stimmgerät 7-Saiter-Gitarre</h1>
         <p class="lead">Ein Siebensaiter ist eine normale Gitarre mit einem tiefen H darunter, bei 62 Hz. Afinora weiß, dass es diese siebte Saite gibt und wie tief sie reicht, in H-Standard und in Drop A.</p>
+        
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,6 +145,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">Kein Konto · keine Werbung · das Audio verlässt das Telefon nie</p>
+        <p class="live-link"><a href="stimmgeraet-gitarre.html#online">Du spielst Gitarre? Stimm sie jetzt im Browser →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -357,6 +360,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Techniktraining</a></li>
           <li><a href="./#tuner">Stimmgerät</a></li>
+          <li><a href="stimmgeraet-gitarre.html#online">Online-Stimmgerät</a></li>
           <li><a href="./#metronome">Metronom</a></li>
           <li><a href="./#scales">Akkorde und Skalen</a></li>
           <li><a href="./#studio">Studio</a></li>
@@ -401,6 +405,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

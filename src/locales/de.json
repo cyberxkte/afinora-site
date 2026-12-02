@@ -66,7 +66,8 @@
         "heading": "Mikrofon",
         "paragraphs": [
           "Afinora fordert den Mikrofonzugriff für zwei Zwecke an:",
-          "Das Techniktraining kann auch über ein am Gerät angeschlossenes USB-Audiointerface hören. Audio von einem Interface wird genau wie Mikrofonaudio behandelt."
+          "Das Techniktraining kann auch über ein am Gerät angeschlossenes USB-Audiointerface hören. Audio von einem Interface wird genau wie Mikrofonaudio behandelt.",
+          "Das Online-Stimmgerät für Gitarre auf afinora.app arbeitet genauso: Der Browser fragt nach dem Mikrofon, der Klang wird im Browser ausgewertet, während er ankommt, und nichts wird aufgenommen, gespeichert oder verschickt."
         ],
         "ordered": true,
         "list": [
@@ -597,10 +598,18 @@
     "terms": "Nutzungsbedingungen",
     "technique": "Techniktraining",
     "tuner": "Stimmgerät",
+    "online": "Online-Stimmgerät",
     "metronome": "Metronom",
     "scales": "Akkorde und Skalen",
     "studio": "Studio",
     "howItListens": "Wie es zuhört"
+  },
+  "live": {
+    "start": "Jetzt stimmen",
+    "note": "Kostenlos, im Browser, mit dem Mikrofon. Standardstimmung E A D G H E.",
+    "close": "Stimmgerät schließen",
+    "crossLink": "Du spielst Gitarre? Stimm sie jetzt im Browser",
+    "homeLink": "Jetzt im Browser ausprobieren: das Online-Stimmgerät für Gitarre"
   },
   "hero": {
     "eyebrow": "Für Gitarre, Bass, Ukulele, venezolanischen Cuatro, Geige und mehr",

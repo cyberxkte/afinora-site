@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Afinora","applicationCategory":"MusicApplication","operatingSystem":"Android, iOS","description":"ギター、ベース、ウクレレ、クアトロ、バイオリンなどに対応したチューナー。メトロノーム、自分の指板に描かれるスケール、一音ずつ採点する練習。アカウント不要、広告なし。","url":"https://afinora.app/","inLanguage":["en","es","it","fr","pt","de","ja","zh","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"1 楽器, 2 スケール（長調と短調）, 1 メトロノーム（全機能）, 5 スタジオ録音"},"author":{"@type":"Organization","name":"Afinora","url":"https://afinora.app/"}}</script>
   <script>window.AFINORA_I18N={"tabTune":"チューン","tabMetronome":"メトロノーム","tabScales":"スケール","tabTraining":"練習","tabStudio":"スタジオ","instGuitar":"ギター","instViolin":"バイオリン","tunerStandard":"標準","tunerInTune":"合っています","tunerFlat":"低い","tunerSharp":"高い","tunerCentered":"中央","tunerDetected":"検出","tunerTarget":"目標","tunerCents":"セント","screenMetronome":"メトロノーム","metroHint":"拍をタップしてアクセントまたはミュート","metroSubdivision":"分割","metroSound":"音色","screenScales":"コードとスケール","scalesTab":"スケール","chordsTab":"コード","scaleDegrees":"7音","fretboard":"指板","frets":"フレット","notesTab":"音名","degreesTab":"度数","tonic":"主音","colourIsString":"色 = 弦","screenStudio":"スタジオ","audioChip":"音声","videoChip":"ビデオ","inputLevel":"入力レベル","backingTrack":"バッキングトラック","loopChip":"ループ","autosaveChip":"自動保存","speedUpChip":"+5% / 周","shoutPerfect":"パーフェクト!","shoutGood":"グッド!","shoutMiss":"ミス!","highwayAlt":"Afinoraのノートハイウェイ：音符が指板を流れ、カーソルを横切るたびに採点されます","miniTempoLabel":"セッションのテンポ","miniHistoryNotes":"音程","miniHistoryTiming":"タイミング","miniHistoryBest":"自己ベスト","miniHistoryCaption":"直近のセッション","miniTempoNext":"次は100で","instSevenString":"7弦ギター","instBass":"ベース","instUkulele":"ウクレレ","instCuatro":"ベネズエラ・クアトロ","instViola":"ビオラ","instCello":"チェロ","instMandolin":"マンドリン","instBanjo":"バンジョー"};</script>
   <script>(function(){try{
@@ -103,6 +103,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">オンラインチューナー</a>
       <details class="lang">
         <summary aria-label="言語を変更">JA <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,10 +130,30 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">ギター、ベース、ウクレレ、ベネズエラ・クアトロ、バイオリンなどに</span> <span class="hero-title">チューナー、メトロノーム、音楽トレーナー</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">Afinoraは、チューナーとメトロノーム、そして楽器で練習するためのインタラクティブな練習メニューを一つにまとめたアプリです。トレーニングモードでは、音ゲーのように画面を音符が流れていき、それに合わせて演奏します。スマートフォンのマイク、またはUSBで接続したオーディオインターフェースから音を聴き取り、弾いた音をリアルタイムで認識します。</p>
-        <div class="store-row">
+      </div>
+      <div class="hero-actions">
+        <a class="live-card" href="/app/?lang=ja" data-live-start data-live-card data-live-close="チューナーを閉じる">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">合っています</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings"><span class="lc-string">E</span><span class="lc-string">A</span><span class="lc-string">D</span><span class="lc-string">G</span><span class="lc-string">B</span><span class="lc-string">E</span></span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">今すぐチューニング</span>
+              <span class="lc-sub">ブラウザとマイクで、無料で使えます。スタンダードチューニング E A D G B E。</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="hero-download">
+          <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <path fill="#00C3FF" d="M47.6 1.2C41.7 7.4 38.2 17.1 38.2 29.6v452.8c0 12.5 3.5 22.2 9.4 28.4l1.5 1.5 253.7-253.7v-6L49.1-.3z"/>
@@ -155,7 +176,8 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         </span>
       </a>
     </div>
-        <p class="fine">アカウント不要 · 広告なし · 音声は端末から出ません</p>
+          <p class="fine">アカウント不要 · 広告なし · 音声は端末から出ません</p>
+        </div>
       </div>
     </div>
 
@@ -231,6 +253,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <p class="eyebrow">01 · チューナー</p>
         <h2 class="block-h2">どの音も正確に読み取ります</h2>
         <p class="lead">リアルタイムの音程検出を端末上で処理します。標準と変則を合わせて三十以上の調弦、それに自分で作ったものも。どの弦でも基準音を鳴らせ、A4の基準は432から442 Hzまで六種類。</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">ブラウザで今すぐ試す：オンライン ギターチューナー →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -524,6 +547,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <ul>
           <li><a href="#features">テクニック練習</a></li>
           <li><a href="#tuner">チューナー</a></li>
+          <li><a href="guitar-tuner.html#online">オンラインチューナー</a></li>
           <li><a href="#metronome">メトロノーム</a></li>
           <li><a href="#scales">コードとスケール</a></li>
           <li><a href="#studio">スタジオ</a></li>
@@ -568,6 +592,6 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ru/"},{"@type":"ListItem","position":2,"name":"Тюнер для 7-струнной гитары","item":"https://afinora.app/ru/seven-string-guitar-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какой стандартный строй у 7-струнной гитары?","acceptedAnswer":{"@type":"Answer","text":"B E A D G B E: строй шестиструнной E A D G B E с добавленной снизу низкой си, на кварту ниже нижней ми, на 62 Гц."}},{"@type":"Question","name":"Как настроить Drop A?","acceptedAnswer":{"@type":"Answer","text":"Опустите седьмую струну на тон, с си до ля, на 55 Гц, а остальные шесть оставьте как есть. Пока настраиваете, играйте мягко: такая слабая струна при сильной атаке на мгновение звучит выше."}},{"@type":"Question","name":"Можно ли использовать Drop G или свой строй?","acceptedAnswer":{"@type":"Answer","text":"Да. Кроме B Standard и Drop A, можно собрать свой строй струна за струной, на всех семи струнах, и сохранить его рядом с остальными."}},{"@type":"Question","name":"Afinora бесплатная?","acceptedAnswer":{"@type":"Answer","text":"Первые пять дней открыто всё, без платёжных данных. Потом в бесплатной версии остаётся один инструмент на ваш выбор в стандартном строе, с ля 440 Гц, и весь метроном. Остальные строи, инструменты и опорные частоты, а также ваши собственные строи открываются с Pro. Это разовая покупка, а не подписка."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Строй","tabMetronome":"Метроном","tabScales":"Гаммы","tabTraining":"Тренировка","tabStudio":"Студия","instGuitar":"Гитара","instViolin":"Скрипка","tunerStandard":"Стандарт","tunerInTune":"Чисто","tunerFlat":"Низко","tunerSharp":"Высоко","tunerCentered":"По центру","tunerDetected":"Определено","tunerTarget":"Цель","tunerCents":"Центы","screenMetronome":"Метроном","metroHint":"Коснитесь доли, чтобы акцентировать или заглушить","metroSubdivision":"Дробление","metroSound":"Звук","screenScales":"Аккорды и гаммы","scalesTab":"Гаммы","chordsTab":"Аккорды","scaleDegrees":"7 нот","fretboard":"Гриф","frets":"ладов","notesTab":"Ноты","degreesTab":"Ступени","tonic":"Тоника","colourIsString":"Цвет = струна","screenStudio":"Студия","audioChip":"АУДИО","videoChip":"ВИДЕО","inputLevel":"Уровень входа","backingTrack":"Минусовка","loopChip":"Луп","autosaveChip":"Автосохранение","speedUpChip":"+5% / круг","shoutPerfect":"ИДЕАЛЬНО!","shoutGood":"ХОРОШО!","shoutMiss":"МИМО!","highwayAlt":"Нотная дорожка Afinora: ноты движутся вдоль грифа, и каждая оценивается при пересечении курсора","miniTempoLabel":"Темп сессии","miniHistoryNotes":"Ноты","miniHistoryTiming":"Ритм","miniHistoryBest":"Новый рекорд","miniHistoryCaption":"Последняя сессия","miniTempoNext":"Дальше 100","instSevenString":"7-струнная гитара","instBass":"Бас","instUkulele":"Укулеле","instCuatro":"Венесуэльское куатро","instViola":"Альт","instCello":"Виолончель","instMandolin":"Мандолина","instBanjo":"Банджо"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Онлайн-тюнер</a>
       <details class="lang">
         <summary aria-label="Сменить язык">RU <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -119,6 +120,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Тюнер</p>
         <h1>Тюнер для 7-струнной гитары</h1>
         <p class="lead">Современная семиструнная гитара — это обычная гитара, к которой снизу добавлена низкая си на 62 Гц. Afinora знает, что седьмая струна есть и как низко она звучит, в B Standard и в Drop A.</p>
+        
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,6 +145,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">Без аккаунта · без рекламы · звук никогда не покидает телефон</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">Играете на гитаре? Настройте её прямо в браузере →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -357,6 +360,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Тренировка техники</a></li>
           <li><a href="./#tuner">Тюнер</a></li>
+          <li><a href="guitar-tuner.html#online">Онлайн-тюнер</a></li>
           <li><a href="./#metronome">Метроном</a></li>
           <li><a href="./#scales">Аккорды и гаммы</a></li>
           <li><a href="./#studio">Студия</a></li>
@@ -401,6 +405,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

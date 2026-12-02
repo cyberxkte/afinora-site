@@ -66,7 +66,8 @@
         "heading": "Microfono",
         "paragraphs": [
           "Afinora richiede l'accesso al microfono per due scopi:",
-          "L'allenamento tecnico può anche ascoltare attraverso un'interfaccia audio USB collegata al dispositivo. L'audio di un'interfaccia è trattato esattamente come quello del microfono."
+          "L'allenamento tecnico può anche ascoltare attraverso un'interfaccia audio USB collegata al dispositivo. L'audio di un'interfaccia è trattato esattamente come quello del microfono.",
+          "L'accordatore per chitarra online di afinora.app funziona allo stesso modo: il browser chiede il microfono, il suono viene analizzato nel browser man mano che arriva e niente viene registrato, conservato o inviato."
         ],
         "ordered": true,
         "list": [
@@ -597,10 +598,18 @@
     "terms": "Termini",
     "technique": "Allenamento tecnico",
     "tuner": "Accordatore",
+    "online": "Accordatore online",
     "metronome": "Metronomo",
     "scales": "Accordi e scale",
     "studio": "Studio",
     "howItListens": "Come ascolta"
+  },
+  "live": {
+    "start": "Accorda ora",
+    "note": "Gratis, nel browser, con il microfono. Accordatura standard Mi La Re Sol Si Mi.",
+    "close": "Chiudi l'accordatore",
+    "crossLink": "Suoni la chitarra? Accordala ora nel browser",
+    "homeLink": "Provalo ora nel browser: l'accordatore per chitarra online"
   },
   "hero": {
     "eyebrow": "Per chitarra, basso, ukulele, cuatro venezuelano, violino e altro",

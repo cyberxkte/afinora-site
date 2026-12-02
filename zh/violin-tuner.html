@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/zh/"},{"@type":"ListItem","position":2,"name":"小提琴调音器","item":"https://afinora.app/zh/violin-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"小提琴该用 440 还是 442 Hz？","acceptedAnswer":{"@type":"Answer","text":"跟一起演奏的人保持一致。440 Hz 是标准基准音，很多乐团用 441 或 442。在 Afinora 里设一次 A，所有弦都会跟着变。"}},{"@type":"Question","name":"3/4、1/2 小提琴和 4/4 定弦一样吗？","acceptedAnswer":{"@type":"Answer","text":"一样。从最小的尺寸到 4/4，都定弦为 G D A E。变的是弦长，不是音。"}},{"@type":"Question","name":"支持 fiddle 的交叉定弦吗？","acceptedAnswer":{"@type":"Answer","text":"支持。除了标准定弦，Afinora 还有 AEAE 和 GDGD，是 fiddle 演奏者最常用的两种交叉定弦。"}},{"@type":"Question","name":"Afinora 免费吗？","acceptedAnswer":{"@type":"Answer","text":"前五天所有功能都开放，无需填写付款信息。之后，免费版保留一件你选择的乐器，使用它的标准调弦，A 设为 440 Hz，节拍器则完整可用。其他调弦、乐器和基准音，以及你自己的调弦，都包含在 Pro 中。Pro 是一次性购买，不是订阅。"}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"调音","tabMetronome":"节拍器","tabScales":"音阶","tabTraining":"训练","tabStudio":"录音室","instGuitar":"吉他","instViolin":"小提琴","tunerStandard":"标准","tunerInTune":"准了","tunerFlat":"偏低","tunerSharp":"偏高","tunerCentered":"居中","tunerDetected":"检测到","tunerTarget":"目标","tunerCents":"音分","screenMetronome":"节拍器","metroHint":"点击某一拍以加重或静音","metroSubdivision":"细分","metroSound":"音色","screenScales":"和弦与音阶","scalesTab":"音阶","chordsTab":"和弦","scaleDegrees":"7 个音","fretboard":"指板","frets":"品","notesTab":"音名","degreesTab":"级数","tonic":"主音","colourIsString":"颜色 = 弦","screenStudio":"录音室","audioChip":"音频","videoChip":"视频","inputLevel":"输入电平","backingTrack":"伴奏","loopChip":"循环","autosaveChip":"自动保存","speedUpChip":"+5% / 圈","shoutPerfect":"完美!","shoutGood":"不错!","shoutMiss":"没中!","highwayAlt":"Afinora 的音符轨道：音符沿指板移动，每一个在越过光标时被评分","miniTempoLabel":"本次速度","miniHistoryNotes":"音准","miniHistoryTiming":"节奏","miniHistoryBest":"新纪录","miniHistoryCaption":"最近一次","miniTempoNext":"下次试试 100","instSevenString":"七弦吉他","instBass":"贝斯","instUkulele":"尤克里里","instCuatro":"委内瑞拉四弦琴","instViola":"中提琴","instCello":"大提琴","instMandolin":"曼陀林","instBanjo":"班卓琴"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">在线调音器</a>
       <details class="lang">
         <summary aria-label="切换语言">ZH <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -119,6 +120,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · 调音器</p>
         <h1>小提琴调音器</h1>
         <p class="lead">小提琴按五度定弦，G D A E，其余各弦都以 A 为准。在 Afinora 里，你可以把这个 A 设为 440、441 或 442 Hz，或者六个基准音高中的任意一个，好与一起演奏的人保持一致。4/4 的小提琴和 3/4、1/2 等小尺寸的琴，调弦方法都一样。</p>
+        
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,6 +145,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">无需账号 · 没有广告 · 音频绝不离开手机</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">弹吉他吗？现在就在浏览器里调音 →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -346,6 +349,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">技巧训练</a></li>
           <li><a href="./#tuner">调音器</a></li>
+          <li><a href="guitar-tuner.html#online">在线调音器</a></li>
           <li><a href="./#metronome">节拍器</a></li>
           <li><a href="./#scales">和弦与音阶</a></li>
           <li><a href="./#studio">录音室</a></li>
@@ -390,6 +394,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

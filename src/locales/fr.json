@@ -66,7 +66,8 @@
         "heading": "Microphone",
         "paragraphs": [
           "Afinora demande l'accès au microphone pour deux usages :",
-          "L'entraînement technique peut aussi écouter via une interface audio USB reliée à votre appareil. L'audio d'une interface est traité exactement comme celui du microphone."
+          "L'entraînement technique peut aussi écouter via une interface audio USB reliée à votre appareil. L'audio d'une interface est traité exactement comme celui du microphone.",
+          "L'accordeur de guitare en ligne d'afinora.app fonctionne de la même façon : le navigateur demande le micro, le son est analysé dans le navigateur au fur et à mesure, et rien n'est enregistré, conservé ni envoyé."
         ],
         "ordered": true,
         "list": [
@@ -597,10 +598,18 @@
     "terms": "Conditions",
     "technique": "Entraînement technique",
     "tuner": "Accordeur",
+    "online": "Accordeur en ligne",
     "metronome": "Métronome",
     "scales": "Accords et gammes",
     "studio": "Studio",
     "howItListens": "Comment il écoute"
+  },
+  "live": {
+    "start": "Accorder maintenant",
+    "note": "Gratuit, dans le navigateur, avec le micro. Accordage standard Mi La Ré Sol Si Mi.",
+    "close": "Fermer l'accordeur",
+    "crossLink": "Vous jouez de la guitare ? Accordez-la maintenant dans le navigateur",
+    "homeLink": "Essayez-le maintenant dans le navigateur : l'accordeur de guitare en ligne"
   },
   "hero": {
     "eyebrow": "Pour guitare, basse, ukulélé, cuatro vénézuélien, violon et plus",

@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Afinora","applicationCategory":"MusicApplication","operatingSystem":"Android, iOS","description":"Tuner for guitar, bass, ukulele, Venezuelan cuatro, violin and more. Metronome, scales on your own neck, and training that grades every note. No account, no ads.","url":"https://afinora.app/","inLanguage":["en","es","it","fr","pt","de","ja","zh","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"1 instrument, 2 scales, major and minor, 1 metronome, complete, 5 Studio recordings"},"author":{"@type":"Organization","name":"Afinora","url":"https://afinora.app/"}}</script>
   <script>window.AFINORA_I18N={"tabTune":"Tune","tabMetronome":"Metronome","tabScales":"Scales","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Guitar","instViolin":"Violin","tunerStandard":"Standard","tunerInTune":"In tune","tunerFlat":"Flat","tunerSharp":"Sharp","tunerCentered":"Centered","tunerDetected":"Detected","tunerTarget":"Target","tunerCents":"Cents","screenMetronome":"Metronome","metroHint":"Tap a beat to accent or silence it","metroSubdivision":"Subdivision","metroSound":"Sound","screenScales":"Chords & Scales","scalesTab":"Scales","chordsTab":"Chords","scaleDegrees":"7 notes","fretboard":"Fretboard","frets":"frets","notesTab":"Notes","degreesTab":"Degrees","tonic":"Tonic","colourIsString":"Colour = string","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Input level","backingTrack":"Backing track","loopChip":"Loop","autosaveChip":"Auto-save","speedUpChip":"+5% / lap","shoutPerfect":"PERFECT!","shoutGood":"GOOD!","shoutMiss":"MISS!","highwayAlt":"Afinora's note highway: notes travel along the neck and each one is graded as it crosses the cursor","miniTempoLabel":"Session tempo","miniHistoryNotes":"Notes","miniHistoryTiming":"Timing","miniHistoryBest":"New best","miniHistoryCaption":"Latest session","miniTempoNext":"Try 100 next","instSevenString":"7-string guitar","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezuelan cuatro","instViola":"Viola","instCello":"Cello","instMandolin":"Mandolin","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -103,6 +103,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Online tuner</a>
       <details class="lang">
         <summary aria-label="Change language">EN <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,10 +130,30 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">For guitar, bass, ukulele, Venezuelan cuatro, violin and more</span> <span class="hero-title">Tuner, metronome and music trainer</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">Afinora brings together a tuner, a metronome and interactive exercises to practice with your instrument. In training mode, the notes move across the screen as you play, like in a music game. The app listens through the phone's microphone or an audio interface connected over USB, and recognizes the notes you play in real time.</p>
-        <div class="store-row">
+      </div>
+      <div class="hero-actions">
+        <a class="live-card" href="/app/?lang=en" data-live-start data-live-card data-live-close="Close the tuner">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">In tune</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings"><span class="lc-string">E</span><span class="lc-string">A</span><span class="lc-string">D</span><span class="lc-string">G</span><span class="lc-string">B</span><span class="lc-string">E</span></span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">Tune now</span>
+              <span class="lc-sub">Free, in your browser, with the microphone. Standard tuning E A D G B E.</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="hero-download">
+          <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <path fill="#00C3FF" d="M47.6 1.2C41.7 7.4 38.2 17.1 38.2 29.6v452.8c0 12.5 3.5 22.2 9.4 28.4l1.5 1.5 253.7-253.7v-6L49.1-.3z"/>
@@ -155,7 +176,8 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         </span>
       </a>
     </div>
-        <p class="fine">No account · no ads · audio never leaves the phone</p>
+          <p class="fine">No account · no ads · audio never leaves the phone</p>
+        </div>
       </div>
     </div>
 
@@ -231,6 +253,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <p class="eyebrow">01 · Tuner</p>
         <h2 class="block-h2">Reads every note exactly</h2>
         <p class="lead">Real-time pitch detection, processed on the device itself. Over thirty standard and alternate tunings, plus the ones you build yourself. A reference tone on any string and six A4 references, from 432 to 442 Hz.</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">Try it now in your browser: the online guitar tuner →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -524,6 +547,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <ul>
           <li><a href="#features">Technique training</a></li>
           <li><a href="#tuner">Tuner</a></li>
+          <li><a href="guitar-tuner.html#online">Online tuner</a></li>
           <li><a href="#metronome">Metronome</a></li>
           <li><a href="#scales">Chords and scales</a></li>
           <li><a href="#studio">Studio</a></li>
@@ -568,6 +592,6 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

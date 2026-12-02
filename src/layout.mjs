@@ -316,6 +316,11 @@ function head({ lang, page, t, langs, strings, assets, title: givenTitle, descri
 </head>`;
 }
 
+/** The page that carries the online tuner, linked from the header and the footer of every page. */
+function guitarPage() {
+  return TUNERS.find((tuner) => tuner.id === 'guitar').page;
+}
+
 function header({ lang, page, t, langs, langNames }) {
   const others = langs
     .map((l) => (l === lang
@@ -330,6 +335,7 @@ function header({ lang, page, t, langs, langNames }) {
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="${rel(lang, page, guitarPage())}#online">${esc(t('nav.online'))}</a>
       <details class="lang">
         <summary aria-label="${esc(t('nav.language'))}">${lang.toUpperCase()} <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -363,6 +369,7 @@ function footer({ lang, page, t, langs, langNames }) {
         <ul>
           <li><a href="${anchor(lang, page, 'features')}">${esc(t('nav.technique'))}</a></li>
           <li><a href="${anchor(lang, page, 'tuner')}">${esc(t('nav.tuner'))}</a></li>
+          <li><a href="${rel(lang, page, guitarPage())}#online">${esc(t('nav.online'))}</a></li>
           <li><a href="${anchor(lang, page, 'metronome')}">${esc(t('nav.metronome'))}</a></li>
           <li><a href="${anchor(lang, page, 'scales')}">${esc(t('nav.scales'))}</a></li>
           <li><a href="${anchor(lang, page, 'studio')}">${esc(t('nav.studio'))}</a></li>

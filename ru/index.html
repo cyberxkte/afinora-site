@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Afinora","applicationCategory":"MusicApplication","operatingSystem":"Android, iOS","description":"Тюнер для гитары, баса, укулеле, венесуэльского куатро, скрипки и других. Метроном, гаммы на вашем грифе и тренировка с оценкой каждой ноты. Без аккаунта и рекламы.","url":"https://afinora.app/","inLanguage":["en","es","it","fr","pt","de","ja","zh","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"1 инструмент, 2 гаммы, мажор и минор, 1 метроном, полностью, 5 записей в Студии"},"author":{"@type":"Organization","name":"Afinora","url":"https://afinora.app/"}}</script>
   <script>window.AFINORA_I18N={"tabTune":"Строй","tabMetronome":"Метроном","tabScales":"Гаммы","tabTraining":"Тренировка","tabStudio":"Студия","instGuitar":"Гитара","instViolin":"Скрипка","tunerStandard":"Стандарт","tunerInTune":"Чисто","tunerFlat":"Низко","tunerSharp":"Высоко","tunerCentered":"По центру","tunerDetected":"Определено","tunerTarget":"Цель","tunerCents":"Центы","screenMetronome":"Метроном","metroHint":"Коснитесь доли, чтобы акцентировать или заглушить","metroSubdivision":"Дробление","metroSound":"Звук","screenScales":"Аккорды и гаммы","scalesTab":"Гаммы","chordsTab":"Аккорды","scaleDegrees":"7 нот","fretboard":"Гриф","frets":"ладов","notesTab":"Ноты","degreesTab":"Ступени","tonic":"Тоника","colourIsString":"Цвет = струна","screenStudio":"Студия","audioChip":"АУДИО","videoChip":"ВИДЕО","inputLevel":"Уровень входа","backingTrack":"Минусовка","loopChip":"Луп","autosaveChip":"Автосохранение","speedUpChip":"+5% / круг","shoutPerfect":"ИДЕАЛЬНО!","shoutGood":"ХОРОШО!","shoutMiss":"МИМО!","highwayAlt":"Нотная дорожка Afinora: ноты движутся вдоль грифа, и каждая оценивается при пересечении курсора","miniTempoLabel":"Темп сессии","miniHistoryNotes":"Ноты","miniHistoryTiming":"Ритм","miniHistoryBest":"Новый рекорд","miniHistoryCaption":"Последняя сессия","miniTempoNext":"Дальше 100","instSevenString":"7-струнная гитара","instBass":"Бас","instUkulele":"Укулеле","instCuatro":"Венесуэльское куатро","instViola":"Альт","instCello":"Виолончель","instMandolin":"Мандолина","instBanjo":"Банджо"};</script>
   <script>(function(){try{
@@ -103,6 +103,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Онлайн-тюнер</a>
       <details class="lang">
         <summary aria-label="Сменить язык">RU <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,10 +130,30 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">Для гитары, баса, укулеле, венесуэльского куатро, скрипки и других</span> <span class="hero-title">Тюнер, метроном и музыкальный тренажёр</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">Afinora объединяет тюнер, метроном и интерактивные упражнения для занятий с вашим инструментом. В режиме тренировки ноты движутся по экрану, пока вы играете, как в музыкальной игре. Приложение слушает через микрофон телефона или через аудиоинтерфейс, подключённый по USB, и распознаёт сыгранные ноты в реальном времени.</p>
-        <div class="store-row">
+      </div>
+      <div class="hero-actions">
+        <a class="live-card" href="/app/?lang=ru" data-live-start data-live-card data-live-close="Закрыть тюнер">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">Чисто</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings"><span class="lc-string">E</span><span class="lc-string">A</span><span class="lc-string">D</span><span class="lc-string">G</span><span class="lc-string">B</span><span class="lc-string">E</span></span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">Настроить сейчас</span>
+              <span class="lc-sub">Бесплатно, в браузере, через микрофон. Стандартный строй E A D G B E.</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="hero-download">
+          <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <path fill="#00C3FF" d="M47.6 1.2C41.7 7.4 38.2 17.1 38.2 29.6v452.8c0 12.5 3.5 22.2 9.4 28.4l1.5 1.5 253.7-253.7v-6L49.1-.3z"/>
@@ -155,7 +176,8 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         </span>
       </a>
     </div>
-        <p class="fine">Без аккаунта · без рекламы · звук никогда не покидает телефон</p>
+          <p class="fine">Без аккаунта · без рекламы · звук никогда не покидает телефон</p>
+        </div>
       </div>
     </div>
 
@@ -231,6 +253,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <p class="eyebrow">01 · Тюнер</p>
         <h2 class="block-h2">Читает каждую ноту точно</h2>
         <p class="lead">Определение высоты в реальном времени, обрабатывается на самом устройстве. Более тридцати стандартных и альтернативных строёв, плюс те, что вы соберёте сами. Эталонный тон на любой струне и шесть эталонов A4, от 432 до 442 Гц.</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">Попробуйте прямо в браузере: онлайн-тюнер для гитары →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -524,6 +547,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <ul>
           <li><a href="#features">Тренировка техники</a></li>
           <li><a href="#tuner">Тюнер</a></li>
+          <li><a href="guitar-tuner.html#online">Онлайн-тюнер</a></li>
           <li><a href="#metronome">Метроном</a></li>
           <li><a href="#scales">Аккорды и гаммы</a></li>
           <li><a href="#studio">Студия</a></li>
@@ -568,6 +592,6 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

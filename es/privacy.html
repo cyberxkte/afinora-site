@@ -43,7 +43,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script>window.AFINORA_I18N={"tabTune":"Afinar","tabMetronome":"Metrónomo","tabScales":"Escalas","tabTraining":"Entrenar","tabStudio":"Estudio","instGuitar":"Guitarra","instViolin":"Violín","tunerStandard":"Estándar","tunerInTune":"Afinada","tunerFlat":"Baja","tunerSharp":"Alta","tunerCentered":"Centrada","tunerDetected":"Detectada","tunerTarget":"Objetivo","tunerCents":"Cents","screenMetronome":"Metrónomo","metroHint":"Toca un pulso para acentuarlo o silenciarlo","metroSubdivision":"Subdivisión","metroSound":"Sonido","screenScales":"Acordes y escalas","scalesTab":"Escalas","chordsTab":"Acordes","scaleDegrees":"7 notas","fretboard":"Mástil","frets":"trastes","notesTab":"Notas","degreesTab":"Grados","tonic":"Tónica","colourIsString":"Color = cuerda","screenStudio":"Estudio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Nivel de entrada","backingTrack":"Pista de fondo","loopChip":"Loop","autosaveChip":"Autoguardado","speedUpChip":"+5% / vuelta","shoutPerfect":"¡PERFECTO!","shoutGood":"¡BIEN!","shoutMiss":"¡FALLO!","highwayAlt":"La autopista de notas de Afinora: las notas viajan por el mástil y cada una se califica al cruzar el cursor","miniTempoLabel":"Tempo de la sesión","miniHistoryNotes":"Notas","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nueva marca","miniHistoryCaption":"Última sesión","miniTempoNext":"Prueba a 100","instSevenString":"Guitarra de 7 cuerdas","instBass":"Bajo","instUkulele":"Ukelele","instCuatro":"Cuatro venezolano","instViola":"Viola","instCello":"Violonchelo","instMandolin":"Mandolina","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -90,6 +90,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="afinador-de-guitarra.html#online">Afinador online</a>
       <details class="lang">
         <summary aria-label="Cambiar idioma">ES <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,6 +130,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <h2>Micrófono</h2>
       <p>Afinora solicita acceso al micrófono con dos finalidades:</p>
       <p>El entrenamiento técnico también puede escuchar a través de una interfaz de audio USB conectada a tu dispositivo. El audio de una interfaz se trata exactamente igual que el del micrófono.</p>
+      <p>El afinador de guitarra online de afinora.app funciona igual: el navegador pide el micrófono, el sonido se analiza dentro del navegador según llega, y nada se graba, se guarda ni se envía a ningún sitio.</p>
       <ol><li><strong>Detección de afinación y de tiempo</strong>, en el afinador y en el entrenamiento auditivo y técnico. Este audio se analiza en el dispositivo según llega y nunca se escribe en un archivo, ni se conserva, sube, vende o comparte. No sobrevive nada de él al momento en que se analiza.</li><li><strong>Grabación en Estudio</strong>, cuando pulsas grabar. Este audio sí se escribe en un archivo de tu dispositivo, porque una grabación es justamente el propósito. No se sube.</li></ol>
       <h2>Cámara</h2>
       <p>Afinora solicita acceso a la cámara solo para Estudio, y solo mientras una toma está configurada como video. La cámara se usa para grabar la toma que has pedido. No se sube ningún fotograma, y Afinora nunca usa la cámara fuera de Estudio.</p>
@@ -193,6 +195,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Entrenamiento técnico</a></li>
           <li><a href="./#tuner">Afinador</a></li>
+          <li><a href="afinador-de-guitarra.html#online">Afinador online</a></li>
           <li><a href="./#metronome">Metrónomo</a></li>
           <li><a href="./#scales">Acordes y escalas</a></li>
           <li><a href="./#studio">Estudio</a></li>
@@ -237,6 +240,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

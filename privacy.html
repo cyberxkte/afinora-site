@@ -43,7 +43,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script>window.AFINORA_I18N={"tabTune":"Tune","tabMetronome":"Metronome","tabScales":"Scales","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Guitar","instViolin":"Violin","tunerStandard":"Standard","tunerInTune":"In tune","tunerFlat":"Flat","tunerSharp":"Sharp","tunerCentered":"Centered","tunerDetected":"Detected","tunerTarget":"Target","tunerCents":"Cents","screenMetronome":"Metronome","metroHint":"Tap a beat to accent or silence it","metroSubdivision":"Subdivision","metroSound":"Sound","screenScales":"Chords & Scales","scalesTab":"Scales","chordsTab":"Chords","scaleDegrees":"7 notes","fretboard":"Fretboard","frets":"frets","notesTab":"Notes","degreesTab":"Degrees","tonic":"Tonic","colourIsString":"Colour = string","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Input level","backingTrack":"Backing track","loopChip":"Loop","autosaveChip":"Auto-save","speedUpChip":"+5% / lap","shoutPerfect":"PERFECT!","shoutGood":"GOOD!","shoutMiss":"MISS!","highwayAlt":"Afinora's note highway: notes travel along the neck and each one is graded as it crosses the cursor","miniTempoLabel":"Session tempo","miniHistoryNotes":"Notes","miniHistoryTiming":"Timing","miniHistoryBest":"New best","miniHistoryCaption":"Latest session","miniTempoNext":"Try 100 next","instSevenString":"7-string guitar","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezuelan cuatro","instViola":"Viola","instCello":"Cello","instMandolin":"Mandolin","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -90,6 +90,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Online tuner</a>
       <details class="lang">
         <summary aria-label="Change language">EN <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,6 +130,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <h2>Microphone</h2>
       <p>Afinora requests microphone access for two purposes:</p>
       <p>Technique training can also listen through a USB audio interface connected to your device. Audio from an interface is treated exactly like microphone audio.</p>
+      <p>The online guitar tuner on afinora.app works the same way: the browser asks for the microphone, the sound is analysed inside the browser as it arrives, and nothing is recorded, kept or sent anywhere.</p>
       <ol><li><strong>Pitch and timing detection</strong>, in the tuner and in ear and technique training. This audio is analysed on the device as it arrives and is never written to a file, kept, uploaded, sold or shared. Nothing of it survives the moment it is analysed.</li><li><strong>Recording in Studio</strong>, when you press record. This audio is written to a file on your device because a recording is the point of it. It is not uploaded.</li></ol>
       <h2>Camera</h2>
       <p>Afinora requests camera access only for Studio, and only while a take is set to video. The camera is used to record the take you asked for. No frame is uploaded, and Afinora never uses the camera outside Studio.</p>
@@ -192,6 +194,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Technique training</a></li>
           <li><a href="./#tuner">Tuner</a></li>
+          <li><a href="guitar-tuner.html#online">Online tuner</a></li>
           <li><a href="./#metronome">Metronome</a></li>
           <li><a href="./#scales">Chords and scales</a></li>
           <li><a href="./#studio">Studio</a></li>
@@ -236,6 +239,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

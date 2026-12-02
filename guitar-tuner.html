@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/"},{"@type":"ListItem","position":2,"name":"Guitar tuner","item":"https://afinora.app/guitar-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the notes of the guitar strings, in order?","acceptedAnswer":{"@type":"Answer","text":"From the sixth string, the thickest, to the first: E A D G B E. The low E sits at 82 Hz and the high E two octaves above it, at 330 Hz."}},{"@type":"Question","name":"Can I tune an acoustic, classical or electric guitar with my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. An acoustic or classical guitar tunes straight through the phone's microphone. An electric tunes through the microphone with the amp on, or plugged into a USB audio interface."}},{"@type":"Question","name":"How do I tune half a step down?","acceptedAnswer":{"@type":"Answer","text":"Pick the Eb Standard tuning, E♭ A♭ D♭ G♭ B♭ E♭, and bring every string down a semitone to its new note. Then go round a second time: as the strings slacken the neck relaxes, and the first ones you tuned will have moved."}},{"@type":"Question","name":"Is Afinora free?","acceptedAnswer":{"@type":"Answer","text":"Every feature is open for the first five days, with no payment details. After that, the free version keeps one instrument of your choice in its standard tuning, with A at 440 Hz, along with the whole metronome. The other tunings, instruments and references, and your own tunings, come with Pro, a one-time purchase rather than a subscription."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Tune","tabMetronome":"Metronome","tabScales":"Scales","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Guitar","instViolin":"Violin","tunerStandard":"Standard","tunerInTune":"In tune","tunerFlat":"Flat","tunerSharp":"Sharp","tunerCentered":"Centered","tunerDetected":"Detected","tunerTarget":"Target","tunerCents":"Cents","screenMetronome":"Metronome","metroHint":"Tap a beat to accent or silence it","metroSubdivision":"Subdivision","metroSound":"Sound","screenScales":"Chords & Scales","scalesTab":"Scales","chordsTab":"Chords","scaleDegrees":"7 notes","fretboard":"Fretboard","frets":"frets","notesTab":"Notes","degreesTab":"Degrees","tonic":"Tonic","colourIsString":"Colour = string","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Input level","backingTrack":"Backing track","loopChip":"Loop","autosaveChip":"Auto-save","speedUpChip":"+5% / lap","shoutPerfect":"PERFECT!","shoutGood":"GOOD!","shoutMiss":"MISS!","highwayAlt":"Afinora's note highway: notes travel along the neck and each one is graded as it crosses the cursor","miniTempoLabel":"Session tempo","miniHistoryNotes":"Notes","miniHistoryTiming":"Timing","miniHistoryBest":"New best","miniHistoryCaption":"Latest session","miniTempoNext":"Try 100 next","instSevenString":"7-string guitar","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezuelan cuatro","instViola":"Viola","instCello":"Cello","instMandolin":"Mandolin","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Online tuner</a>
       <details class="lang">
         <summary aria-label="Change language">EN <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -112,13 +113,17 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
 </header>
 <main id="main">
 
-<section class="tuner-hero">
+<section class="tuner-hero" id="online">
   <div class="wrap">
     <div class="block">
       <div class="block-copy">
         <p class="eyebrow">Afinora · Tuner</p>
         <h1>Guitar tuner</h1>
         <p class="lead">Afinora listens to your guitar through the phone's microphone and shows, string by string, how many cents you are from the note. Standard tuning, Drop D, DADGAD, the open tunings, or one you build yourself.</p>
+        <div class="live-cta">
+          <a class="btn btn-live" href="/app/?lang=en" data-live-start data-live-close="Close the tuner">Tune now</a>
+          <p class="fine">Free, in your browser, with the microphone. Standard tuning E A D G B E.</p>
+        </div>
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,8 +148,9 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">No account · no ads · audio never leaves the phone</p>
+        
       </div>
-      <div>
+      <div data-live-slot>
         <div class="phone phone-sm phone-violin">
           <div class="screen" data-mock="tuner"></div>
         </div>
@@ -384,6 +390,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Technique training</a></li>
           <li><a href="./#tuner">Tuner</a></li>
+          <li><a href="guitar-tuner.html#online">Online tuner</a></li>
           <li><a href="./#metronome">Metronome</a></li>
           <li><a href="./#scales">Chords and scales</a></li>
           <li><a href="./#studio">Studio</a></li>
@@ -428,6 +435,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

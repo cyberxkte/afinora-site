@@ -10,11 +10,15 @@
  * this instrument in particular, will it hear mine, and then the questions
  * people type into a search box about it, answered on the page and again as
  * FAQPage data for search engines.
+ *
+ * The guitar page also carries the tuner itself: "Tune now" opens the app's
+ * web build (/app/, built from the app's repository) in a phone frame beside
+ * the copy, or full screen on a phone. The other nine pages link to it.
  */
 
 import { esc, page, rel, anchor, pageUrl, SITE, MARK } from '../layout.mjs';
 import { TUNERS, frequency, prettyNote, localNoteName } from '../tuners.mjs';
-import { storeButtons } from './landing.mjs';
+import { storeButtons, liveButton } from './landing.mjs';
 
 /** The unit, where a language does not write it "Hz". */
 const HERTZ_UNITS = { ru: 'Гц' };
@@ -60,6 +64,13 @@ export default function tuner(ctx, instrument) {
       <p>${esc(entry.a)}</p>
     </div>`).join('\n    ');
 
+  // The guitar page carries the tuner itself; every other page points to it.
+  const guitar = TUNERS.find((other) => other.id === 'guitar');
+  const isGuitar = instrument.id === guitar.id;
+  const live = isGuitar
+    ? liveButton(t, lang)
+    :`<p class="live-link"><a href="${rel(lang, instrument.page, guitar.page)}#online">${esc(t('live.crossLink'))} →</a></p>`;
+
   const others = TUNERS
     .filter((other) => other.id !== instrument.id)
     .map((other) => `<a href="${rel(lang, instrument.page, other.page)}">${esc(t(`tuners.${other.id}.label`))}</a>`)
@@ -85,17 +96,19 @@ export default function tuner(ctx, instrument) {
   };
 
   const main = `
-<section class="tuner-hero">
+<section class="tuner-hero"${isGuitar ? ' id="online"' : ''}>
   <div class="wrap">
     <div class="block">
       <div class="block-copy">
         <p class="eyebrow">Afinora · ${esc(t('nav.tuner'))}</p>
         <h1>${esc(own('label'))}</h1>
         <p class="lead">${esc(own('lead'))}</p>
+        ${isGuitar ? live : ''}
         ${storeButtons(t)}
         <p class="fine">${esc(t('hero.fine'))}</p>
+        ${isGuitar ? '' : live}
       </div>
-      <div>
+      <div${isGuitar ? ' data-live-slot' : ''}>
         <div class="phone phone-sm phone-violin">
           <div class="screen" data-mock="${instrument.mock}"></div>
         </div>

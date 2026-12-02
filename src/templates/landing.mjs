@@ -98,18 +98,67 @@ export function storeButtons(t, className = '') {
 }
 
 /**
+ * "Tune now": a link to the app's web build (/app/), which a phone simply
+ * follows. On a wide screen assets/js/afinora.js catches it and opens the app
+ * in a phone frame, beside the copy where the page has room for one
+ * ([data-live-slot]) and over the page where it has not.
+ */
+export function liveButton(t, lang) {
+  return `<div class="live-cta">
+          <a class="btn btn-live" href="/app/?lang=${lang}" data-live-start data-live-close="${esc(t('live.close'))}">${esc(t('live.start'))}</a>
+          <p class="fine">${esc(t('live.note'))}</p>
+        </div>`;
+}
+
+/** A microphone, the one thing the online tuner asks for. */
+const MIC_GLYPH = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">'
+  + '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>';
+
+/**
+ * "Tune now" on the home page: the same link as liveButton, drawn as a small
+ * tuner that tunes a guitar by itself, string by string, so what the link
+ * opens is visible before it is pressed. The page is full of animated
+ * mockups that are only pictures; the microphone and the words underneath
+ * are what tell this one apart as something to press. assets/js/afinora.js
+ * moves the needle ([data-live-card]); without it the card is a still tuner,
+ * in tune, and still a link.
+ */
+export function liveCard(t, lang) {
+  const strings = ['E', 'A', 'D', 'G', 'B', 'E'].map((note) => `<span class="lc-string">${note}</span>`).join('');
+  return `<a class="live-card" href="/app/?lang=${lang}" data-live-start data-live-card data-live-close="${esc(t('live.close'))}">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">${esc(t('ui.tunerInTune'))}</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings">${strings}</span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic">${MIC_GLYPH}</span>
+            <span class="lc-words">
+              <span class="lc-title">${esc(t('live.start'))}</span>
+              <span class="lc-sub">${esc(t('live.note'))}</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>`;
+}
+
+/**
  * A feature block: copy on one side, a live mockup on the other.
  *
  * `mirrored` puts the phone on the left on a wide screen. It is done with
  * direction in CSS rather than order, so the text still comes first once the
  * grid collapses to a single column.
  */
-function block({ id, eyebrow, heading, body, mock, mirrored, phoneClass = '' }) {
+function block({ id, eyebrow, heading, body, mock, mirrored, phoneClass = '', extra = '' }) {
   return `<div class="block${mirrored ? ' mirrored' : ''}" id="${id}">
       <div class="block-copy">
         <p class="eyebrow">${esc(eyebrow)}</p>
         <h2 class="block-h2">${esc(heading)}</h2>
-        <p class="lead">${esc(body)}</p>
+        <p class="lead">${esc(body)}</p>${extra}
       </div>
       <div>
         <div class="phone phone-sm${phoneClass ? ' ' + phoneClass : ''}">
@@ -122,6 +171,7 @@ function block({ id, eyebrow, heading, body, mock, mirrored, phoneClass = '' }) 
 export default function landing(ctx) {
   const { t, lang } = ctx;
   const supportHref = rel(lang, 'index', 'support');
+  const guitarPage = TUNERS.find((tuner) => tuner.id === 'guitar').page;
   const privacyHref = rel(lang, 'index', 'privacy');
 
   const main = `
@@ -131,11 +181,14 @@ export default function landing(ctx) {
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">${esc(t('hero.eyebrow'))}</span> <span class="hero-title">${esc(t('hero.heading'))}</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">${esc(t('hero.body'))}</p>
-        ${storeButtons(t)}
-        <p class="fine">${esc(t('hero.fine'))}</p>
+      </div>
+      <div class="hero-actions">
+        ${liveCard(t, lang)}
+        <div class="hero-download">
+          ${storeButtons(t)}
+          <p class="fine">${esc(t('hero.fine'))}</p>
+        </div>
       </div>
     </div>
 
@@ -194,6 +247,8 @@ export default function landing(ctx) {
         // bowed-string tunings this block's copy promises.
         mock: 'tuner-violin',
         phoneClass: 'phone-violin',
+        // The one feature that can be tried without installing anything.
+        extra: `\n        <p class="live-link"><a href="${rel(lang, 'index', guitarPage)}#online">${esc(t('live.homeLink'))} →</a></p>`,
       })}
       ${block({
         id: 'scales',

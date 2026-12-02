@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Afinora","applicationCategory":"MusicApplication","operatingSystem":"Android, iOS","description":"适用于吉他、贝斯、尤克里里、委内瑞拉四弦琴、小提琴等的调音器。节拍器、画在你指板上的音阶，以及为每个音评分的训练。无需账号，没有广告。","url":"https://afinora.app/","inLanguage":["en","es","it","fr","pt","de","ja","zh","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"1 种乐器, 2 条音阶（大调与小调）, 1 个完整的节拍器, 5 段录音室录音"},"author":{"@type":"Organization","name":"Afinora","url":"https://afinora.app/"}}</script>
   <script>window.AFINORA_I18N={"tabTune":"调音","tabMetronome":"节拍器","tabScales":"音阶","tabTraining":"训练","tabStudio":"录音室","instGuitar":"吉他","instViolin":"小提琴","tunerStandard":"标准","tunerInTune":"准了","tunerFlat":"偏低","tunerSharp":"偏高","tunerCentered":"居中","tunerDetected":"检测到","tunerTarget":"目标","tunerCents":"音分","screenMetronome":"节拍器","metroHint":"点击某一拍以加重或静音","metroSubdivision":"细分","metroSound":"音色","screenScales":"和弦与音阶","scalesTab":"音阶","chordsTab":"和弦","scaleDegrees":"7 个音","fretboard":"指板","frets":"品","notesTab":"音名","degreesTab":"级数","tonic":"主音","colourIsString":"颜色 = 弦","screenStudio":"录音室","audioChip":"音频","videoChip":"视频","inputLevel":"输入电平","backingTrack":"伴奏","loopChip":"循环","autosaveChip":"自动保存","speedUpChip":"+5% / 圈","shoutPerfect":"完美!","shoutGood":"不错!","shoutMiss":"没中!","highwayAlt":"Afinora 的音符轨道：音符沿指板移动，每一个在越过光标时被评分","miniTempoLabel":"本次速度","miniHistoryNotes":"音准","miniHistoryTiming":"节奏","miniHistoryBest":"新纪录","miniHistoryCaption":"最近一次","miniTempoNext":"下次试试 100","instSevenString":"七弦吉他","instBass":"贝斯","instUkulele":"尤克里里","instCuatro":"委内瑞拉四弦琴","instViola":"中提琴","instCello":"大提琴","instMandolin":"曼陀林","instBanjo":"班卓琴"};</script>
   <script>(function(){try{
@@ -103,6 +103,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">在线调音器</a>
       <details class="lang">
         <summary aria-label="切换语言">ZH <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,10 +130,30 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">适用于吉他、贝斯、尤克里里、委内瑞拉四弦琴、小提琴等</span> <span class="hero-title">调音器、节拍器与音乐陪练</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">Afinora 把调音器、节拍器和互动练习集成在一起，让你拿起乐器就能练。在训练模式下，音符会随着你的演奏在屏幕上向前推进，就像音乐游戏一样。应用通过手机麦克风或 USB 连接的音频接口收音，实时识别你弹出的每个音。</p>
-        <div class="store-row">
+      </div>
+      <div class="hero-actions">
+        <a class="live-card" href="/app/?lang=zh" data-live-start data-live-card data-live-close="关闭调音器">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">准了</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings"><span class="lc-string">E</span><span class="lc-string">A</span><span class="lc-string">D</span><span class="lc-string">G</span><span class="lc-string">B</span><span class="lc-string">E</span></span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">立即调音</span>
+              <span class="lc-sub">免费，在浏览器里用麦克风。标准调弦 E A D G B E。</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="hero-download">
+          <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <path fill="#00C3FF" d="M47.6 1.2C41.7 7.4 38.2 17.1 38.2 29.6v452.8c0 12.5 3.5 22.2 9.4 28.4l1.5 1.5 253.7-253.7v-6L49.1-.3z"/>
@@ -155,7 +176,8 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         </span>
       </a>
     </div>
-        <p class="fine">无需账号 · 没有广告 · 音频绝不离开手机</p>
+          <p class="fine">无需账号 · 没有广告 · 音频绝不离开手机</p>
+        </div>
       </div>
     </div>
 
@@ -231,6 +253,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <p class="eyebrow">01 · 调音器</p>
         <h2 class="block-h2">每个音都读得准确</h2>
         <p class="lead">实时音高检测，在设备本机处理。三十多种标准与变则调弦，加上你自己建立的。任意弦上的参考音，以及从 432 到 442 Hz 的六个 A4 参考。</p>
+        <p class="live-link"><a href="guitar-tuner.html#online">现在就在浏览器里试试：在线吉他调音器 →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -524,6 +547,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <ul>
           <li><a href="#features">技巧训练</a></li>
           <li><a href="#tuner">调音器</a></li>
+          <li><a href="guitar-tuner.html#online">在线调音器</a></li>
           <li><a href="#metronome">节拍器</a></li>
           <li><a href="#scales">和弦与音阶</a></li>
           <li><a href="#studio">录音室</a></li>
@@ -568,6 +592,6 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

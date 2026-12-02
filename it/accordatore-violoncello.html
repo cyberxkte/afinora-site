@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/it/"},{"@type":"ListItem","position":2,"name":"Accordatore violoncello","item":"https://afinora.app/it/accordatore-violoncello.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come si accorda il violoncello?","acceptedAnswer":{"@type":"Answer","text":"Do Sol Re La, per quinte: le stesse note della viola, un'ottava sotto. La corda più grave, il Do, è a 65 Hz."}},{"@type":"Question","name":"Il telefono sente il Do grave del violoncello?","acceptedAnswer":{"@type":"Answer","text":"Sì. Afinora legge direttamente la fondamentale a 65 Hz. Una nota grave richiede solo un attimo in più: tira un'arcata lunga e lenta e aspetta che l'ago si fermi."}},{"@type":"Question","name":"Accordo a 440 o a 442 Hz?","acceptedAnswer":{"@type":"Answer","text":"A quello che usa la tua orchestra. 440 Hz è il riferimento standard e molte orchestre accordano a 441 o 442. Impostalo una volta in Afinora e tutte le corde lo seguono."}},{"@type":"Question","name":"Afinora è gratis?","acceptedAnswer":{"@type":"Answer","text":"Per i primi cinque giorni è tutto aperto, senza dati di pagamento. Dopo, la versione gratuita tiene uno strumento a tua scelta nella sua accordatura standard, con il La a 440 Hz, e tutto il metronomo. Le altre accordature, gli altri strumenti e riferimenti, e le tue accordature personali, arrivano con Pro, un acquisto unico e non un abbonamento."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Accorda","tabMetronome":"Metronomo","tabScales":"Scale","tabTraining":"Allena","tabStudio":"Studio","instGuitar":"Chitarra","instViolin":"Violino","tunerStandard":"Standard","tunerInTune":"Intonata","tunerFlat":"Bassa","tunerSharp":"Alta","tunerCentered":"Centrata","tunerDetected":"Rilevata","tunerTarget":"Obiettivo","tunerCents":"Cent","screenMetronome":"Metronomo","metroHint":"Tocca un battito per accentarlo o silenziarlo","metroSubdivision":"Suddivisione","metroSound":"Suono","screenScales":"Accordi e scale","scalesTab":"Scale","chordsTab":"Accordi","scaleDegrees":"7 note","fretboard":"Manico","frets":"tasti","notesTab":"Note","degreesTab":"Gradi","tonic":"Tonica","colourIsString":"Colore = corda","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Livello d'ingresso","backingTrack":"Base musicale","loopChip":"Loop","autosaveChip":"Autosalvataggio","speedUpChip":"+5% / giro","shoutPerfect":"PERFETTO!","shoutGood":"BENE!","shoutMiss":"MANCATA!","highwayAlt":"L'autostrada di note di Afinora: le note viaggiano lungo il manico e ognuna viene valutata quando attraversa il cursore","miniTempoLabel":"Tempo della sessione","miniHistoryNotes":"Note","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nuovo record","miniHistoryCaption":"Ultima sessione","miniTempoNext":"Prova a 100","instSevenString":"Chitarra a 7 corde","instBass":"Basso","instUkulele":"Ukulele","instCuatro":"Cuatro venezuelano","instViola":"Viola","instCello":"Violoncello","instMandolin":"Mandolino","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="accordatore-chitarra.html#online">Accordatore online</a>
       <details class="lang">
         <summary aria-label="Cambia lingua">IT <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -119,6 +120,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Accordatore</p>
         <h1>Accordatore violoncello</h1>
         <p class="lead">Il violoncello si accorda Do Sol Re La, le stesse note della viola un'ottava sotto, con il Do grave a 65 Hz. Afinora scende fino a quella fondamentale e ti lascia mettere il La a 440, 441 o 442 Hz, come la tua orchestra.</p>
+        
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,6 +145,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">Senza account · senza pubblicità · l'audio non lascia mai il telefono</p>
+        <p class="live-link"><a href="accordatore-chitarra.html#online">Suoni la chitarra? Accordala ora nel browser →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -342,6 +345,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Allenamento tecnico</a></li>
           <li><a href="./#tuner">Accordatore</a></li>
+          <li><a href="accordatore-chitarra.html#online">Accordatore online</a></li>
           <li><a href="./#metronome">Metronomo</a></li>
           <li><a href="./#scales">Accordi e scale</a></li>
           <li><a href="./#studio">Studio</a></li>
@@ -386,6 +390,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

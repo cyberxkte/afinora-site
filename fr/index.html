@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Afinora","applicationCategory":"MusicApplication","operatingSystem":"Android, iOS","description":"Accordeur pour guitare, basse, ukulélé, cuatro vénézuélien, violon et plus. Métronome, gammes sur votre manche et entraînement qui note chaque note. Sans compte.","url":"https://afinora.app/","inLanguage":["en","es","it","fr","pt","de","ja","zh","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"1 instrument, 2 gammes, majeure et mineure, 1 métronome, complet, 5 enregistrements Studio"},"author":{"@type":"Organization","name":"Afinora","url":"https://afinora.app/"}}</script>
   <script>window.AFINORA_I18N={"tabTune":"Accorder","tabMetronome":"Métronome","tabScales":"Gammes","tabTraining":"Entraîner","tabStudio":"Studio","instGuitar":"Guitare","instViolin":"Violon","tunerStandard":"Standard","tunerInTune":"Juste","tunerFlat":"Bas","tunerSharp":"Haut","tunerCentered":"Centré","tunerDetected":"Détecté","tunerTarget":"Cible","tunerCents":"Cents","screenMetronome":"Métronome","metroHint":"Touchez un temps pour l'accentuer ou le muter","metroSubdivision":"Subdivision","metroSound":"Son","screenScales":"Accords et gammes","scalesTab":"Gammes","chordsTab":"Accords","scaleDegrees":"7 notes","fretboard":"Manche","frets":"frettes","notesTab":"Notes","degreesTab":"Degrés","tonic":"Tonique","colourIsString":"Couleur = corde","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDÉO","inputLevel":"Niveau d'entrée","backingTrack":"Piste d'accompagnement","loopChip":"Boucle","autosaveChip":"Sauvegarde auto","speedUpChip":"+5% / tour","shoutPerfect":"PARFAIT !","shoutGood":"BIEN !","shoutMiss":"RATÉ !","highwayAlt":"L'autoroute de notes d'Afinora : les notes défilent le long du manche et chacune est notée quand elle franchit le curseur","miniTempoLabel":"Tempo de la session","miniHistoryNotes":"Notes","miniHistoryTiming":"Placement","miniHistoryBest":"Nouveau record","miniHistoryCaption":"Dernière session","miniTempoNext":"Essayez à 100","instSevenString":"Guitare 7 cordes","instBass":"Basse","instUkulele":"Ukulélé","instCuatro":"Cuatro vénézuélien","instViola":"Alto","instCello":"Violoncelle","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -103,6 +103,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="accordeur-guitare.html#online">Accordeur en ligne</a>
       <details class="lang">
         <summary aria-label="Changer de langue">FR <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,10 +130,30 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     <div class="hero-split">
       <div class="hero-claim">
         <h1><span class="eyebrow">Pour guitare, basse, ukulélé, cuatro vénézuélien, violon et plus</span> <span class="hero-title">Accordeur, métronome et coach musical</span></h1>
-      </div>
-      <div class="hero-detail">
         <p class="lead">Afinora réunit un accordeur, un métronome et des exercices interactifs pour travailler avec votre instrument. En mode entraînement, les notes défilent à l'écran pendant que vous jouez, comme dans un jeu musical. L'application écoute par le micro du téléphone ou par une interface audio branchée en USB, et reconnaît en temps réel les notes que vous jouez.</p>
-        <div class="store-row">
+      </div>
+      <div class="hero-actions">
+        <a class="live-card" href="/app/?lang=fr" data-live-start data-live-card data-live-close="Fermer l'accordeur">
+          <span class="lc-gauge" aria-hidden="true">
+            <span class="lc-head">
+              <span class="lc-note">E</span>
+              <span class="lc-state">Juste</span>
+              <span class="lc-cents">0</span>
+            </span>
+            <span class="lc-meter"><span class="lc-needle"></span></span>
+            <span class="lc-strings"><span class="lc-string">E</span><span class="lc-string">A</span><span class="lc-string">D</span><span class="lc-string">G</span><span class="lc-string">B</span><span class="lc-string">E</span></span>
+          </span>
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">Accorder maintenant</span>
+              <span class="lc-sub">Gratuit, dans le navigateur, avec le micro. Accordage standard Mi La Ré Sol Si Mi.</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
+        <div class="hero-download">
+          <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
       <path fill="#00C3FF" d="M47.6 1.2C41.7 7.4 38.2 17.1 38.2 29.6v452.8c0 12.5 3.5 22.2 9.4 28.4l1.5 1.5 253.7-253.7v-6L49.1-.3z"/>
@@ -155,7 +176,8 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         </span>
       </a>
     </div>
-        <p class="fine">Sans compte · sans publicité · l'audio ne quitte jamais le téléphone</p>
+          <p class="fine">Sans compte · sans publicité · l'audio ne quitte jamais le téléphone</p>
+        </div>
       </div>
     </div>
 
@@ -231,6 +253,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <p class="eyebrow">01 · Accordeur</p>
         <h2 class="block-h2">Lit chaque note avec précision</h2>
         <p class="lead">Détection de la justesse en temps réel, traitée sur le téléphone lui-même. Plus de trente accordages standard et alternatifs, plus ceux que vous construisez. Une note de référence sur n'importe quelle corde et six références de La, de 432 à 442 Hz.</p>
+        <p class="live-link"><a href="accordeur-guitare.html#online">Essayez-le maintenant dans le navigateur : l'accordeur de guitare en ligne →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -524,6 +547,7 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
         <ul>
           <li><a href="#features">Entraînement technique</a></li>
           <li><a href="#tuner">Accordeur</a></li>
+          <li><a href="accordeur-guitare.html#online">Accordeur en ligne</a></li>
           <li><a href="#metronome">Métronome</a></li>
           <li><a href="#scales">Accords et gammes</a></li>
           <li><a href="#studio">Studio</a></li>
@@ -568,6 +592,6 @@ if(n&&n.dataset.eur)n.textContent=n.dataset.eur;});
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

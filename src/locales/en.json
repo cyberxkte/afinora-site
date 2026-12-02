@@ -66,7 +66,8 @@
         "heading": "Microphone",
         "paragraphs": [
           "Afinora requests microphone access for two purposes:",
-          "Technique training can also listen through a USB audio interface connected to your device. Audio from an interface is treated exactly like microphone audio."
+          "Technique training can also listen through a USB audio interface connected to your device. Audio from an interface is treated exactly like microphone audio.",
+          "The online guitar tuner on afinora.app works the same way: the browser asks for the microphone, the sound is analysed inside the browser as it arrives, and nothing is recorded, kept or sent anywhere."
         ],
         "ordered": true,
         "list": [
@@ -597,10 +598,18 @@
     "terms": "Terms",
     "technique": "Technique training",
     "tuner": "Tuner",
+    "online": "Online tuner",
     "metronome": "Metronome",
     "scales": "Chords and scales",
     "studio": "Studio",
     "howItListens": "How it listens"
+  },
+  "live": {
+    "start": "Tune now",
+    "note": "Free, in your browser, with the microphone. Standard tuning E A D G B E.",
+    "close": "Close the tuner",
+    "crossLink": "Playing guitar? Tune it now in your browser",
+    "homeLink": "Try it now in your browser: the online guitar tuner"
   },
   "hero": {
     "eyebrow": "For guitar, bass, ukulele, Venezuelan cuatro, violin and more",

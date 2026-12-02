@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ru/"},{"@type":"ListItem","position":2,"name":"Тюнер для гитары","item":"https://afinora.app/ru/guitar-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какие ноты у струн гитары по порядку?","acceptedAnswer":{"@type":"Answer","text":"От шестой, самой толстой, до первой: E A D G B E. Нижняя ми звучит на 82 Гц, верхняя на две октавы выше, на 330 Гц."}},{"@type":"Question","name":"Можно ли настроить акустическую, классическую или электрогитару телефоном?","acceptedAnswer":{"@type":"Answer","text":"Да. Акустика и классика настраиваются прямо через микрофон телефона. Электрогитара настраивается через микрофон с включённым усилителем или через USB-аудиоинтерфейс."}},{"@type":"Question","name":"Как настроить гитару на полтона ниже?","acceptedAnswer":{"@type":"Answer","text":"Выберите строй Eb Standard, E♭ A♭ D♭ G♭ B♭ E♭, и опустите каждую струну на полтона до новой ноты. Потом пройдитесь ещё раз: когда струны ослабевают, гриф отпускает, и первые струны успевают уйти."}},{"@type":"Question","name":"Afinora бесплатная?","acceptedAnswer":{"@type":"Answer","text":"Первые пять дней открыто всё, без платёжных данных. Потом в бесплатной версии остаётся один инструмент на ваш выбор в стандартном строе, с ля 440 Гц, и весь метроном. Остальные строи, инструменты и опорные частоты, а также ваши собственные строи открываются с Pro. Это разовая покупка, а не подписка."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Строй","tabMetronome":"Метроном","tabScales":"Гаммы","tabTraining":"Тренировка","tabStudio":"Студия","instGuitar":"Гитара","instViolin":"Скрипка","tunerStandard":"Стандарт","tunerInTune":"Чисто","tunerFlat":"Низко","tunerSharp":"Высоко","tunerCentered":"По центру","tunerDetected":"Определено","tunerTarget":"Цель","tunerCents":"Центы","screenMetronome":"Метроном","metroHint":"Коснитесь доли, чтобы акцентировать или заглушить","metroSubdivision":"Дробление","metroSound":"Звук","screenScales":"Аккорды и гаммы","scalesTab":"Гаммы","chordsTab":"Аккорды","scaleDegrees":"7 нот","fretboard":"Гриф","frets":"ладов","notesTab":"Ноты","degreesTab":"Ступени","tonic":"Тоника","colourIsString":"Цвет = струна","screenStudio":"Студия","audioChip":"АУДИО","videoChip":"ВИДЕО","inputLevel":"Уровень входа","backingTrack":"Минусовка","loopChip":"Луп","autosaveChip":"Автосохранение","speedUpChip":"+5% / круг","shoutPerfect":"ИДЕАЛЬНО!","shoutGood":"ХОРОШО!","shoutMiss":"МИМО!","highwayAlt":"Нотная дорожка Afinora: ноты движутся вдоль грифа, и каждая оценивается при пересечении курсора","miniTempoLabel":"Темп сессии","miniHistoryNotes":"Ноты","miniHistoryTiming":"Ритм","miniHistoryBest":"Новый рекорд","miniHistoryCaption":"Последняя сессия","miniTempoNext":"Дальше 100","instSevenString":"7-струнная гитара","instBass":"Бас","instUkulele":"Укулеле","instCuatro":"Венесуэльское куатро","instViola":"Альт","instCello":"Виолончель","instMandolin":"Мандолина","instBanjo":"Банджо"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="guitar-tuner.html#online">Онлайн-тюнер</a>
       <details class="lang">
         <summary aria-label="Сменить язык">RU <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -112,13 +113,17 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
 </header>
 <main id="main">
 
-<section class="tuner-hero">
+<section class="tuner-hero" id="online">
   <div class="wrap">
     <div class="block">
       <div class="block-copy">
         <p class="eyebrow">Afinora · Тюнер</p>
         <h1>Тюнер для гитары</h1>
         <p class="lead">Afinora слушает гитару через микрофон телефона и показывает для каждой струны, на сколько центов вы отклонились от ноты. Стандартный строй, Drop D, DADGAD, открытые строи или тот, что вы создадите сами.</p>
+        <div class="live-cta">
+          <a class="btn btn-live" href="/app/?lang=ru" data-live-start data-live-close="Закрыть тюнер">Настроить сейчас</a>
+          <p class="fine">Бесплатно, в браузере, через микрофон. Стандартный строй E A D G B E.</p>
+        </div>
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,8 +148,9 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">Без аккаунта · без рекламы · звук никогда не покидает телефон</p>
+        
       </div>
-      <div>
+      <div data-live-slot>
         <div class="phone phone-sm phone-violin">
           <div class="screen" data-mock="tuner"></div>
         </div>
@@ -384,6 +390,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Тренировка техники</a></li>
           <li><a href="./#tuner">Тюнер</a></li>
+          <li><a href="guitar-tuner.html#online">Онлайн-тюнер</a></li>
           <li><a href="./#metronome">Метроном</a></li>
           <li><a href="./#scales">Аккорды и гаммы</a></li>
           <li><a href="./#studio">Студия</a></li>
@@ -428,6 +435,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

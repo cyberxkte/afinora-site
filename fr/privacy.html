@@ -43,7 +43,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script>window.AFINORA_I18N={"tabTune":"Accorder","tabMetronome":"Métronome","tabScales":"Gammes","tabTraining":"Entraîner","tabStudio":"Studio","instGuitar":"Guitare","instViolin":"Violon","tunerStandard":"Standard","tunerInTune":"Juste","tunerFlat":"Bas","tunerSharp":"Haut","tunerCentered":"Centré","tunerDetected":"Détecté","tunerTarget":"Cible","tunerCents":"Cents","screenMetronome":"Métronome","metroHint":"Touchez un temps pour l'accentuer ou le muter","metroSubdivision":"Subdivision","metroSound":"Son","screenScales":"Accords et gammes","scalesTab":"Gammes","chordsTab":"Accords","scaleDegrees":"7 notes","fretboard":"Manche","frets":"frettes","notesTab":"Notes","degreesTab":"Degrés","tonic":"Tonique","colourIsString":"Couleur = corde","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDÉO","inputLevel":"Niveau d'entrée","backingTrack":"Piste d'accompagnement","loopChip":"Boucle","autosaveChip":"Sauvegarde auto","speedUpChip":"+5% / tour","shoutPerfect":"PARFAIT !","shoutGood":"BIEN !","shoutMiss":"RATÉ !","highwayAlt":"L'autoroute de notes d'Afinora : les notes défilent le long du manche et chacune est notée quand elle franchit le curseur","miniTempoLabel":"Tempo de la session","miniHistoryNotes":"Notes","miniHistoryTiming":"Placement","miniHistoryBest":"Nouveau record","miniHistoryCaption":"Dernière session","miniTempoNext":"Essayez à 100","instSevenString":"Guitare 7 cordes","instBass":"Basse","instUkulele":"Ukulélé","instCuatro":"Cuatro vénézuélien","instViola":"Alto","instCello":"Violoncelle","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -90,6 +90,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="accordeur-guitare.html#online">Accordeur en ligne</a>
       <details class="lang">
         <summary aria-label="Changer de langue">FR <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -129,6 +130,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <h2>Microphone</h2>
       <p>Afinora demande l'accès au microphone pour deux usages :</p>
       <p>L'entraînement technique peut aussi écouter via une interface audio USB reliée à votre appareil. L'audio d'une interface est traité exactement comme celui du microphone.</p>
+      <p>L'accordeur de guitare en ligne d'afinora.app fonctionne de la même façon : le navigateur demande le micro, le son est analysé dans le navigateur au fur et à mesure, et rien n'est enregistré, conservé ni envoyé.</p>
       <ol><li><strong>Détection de la hauteur et du temps</strong>, dans l'accordeur et dans l'entraînement de l'oreille et de la technique. Cet audio est analysé sur l'appareil au fil de son arrivée et n'est jamais écrit dans un fichier, conservé, envoyé, vendu ou partagé. Rien n'en subsiste après l'analyse.</li><li><strong>Enregistrement dans Studio</strong>, quand vous appuyez sur enregistrer. Cet audio est écrit dans un fichier sur votre appareil, car c'est précisément le but d'un enregistrement. Il n'est pas envoyé.</li></ol>
       <h2>Appareil photo</h2>
       <p>Afinora demande l'accès à l'appareil photo uniquement pour Studio, et uniquement quand une prise est réglée sur vidéo. L'appareil photo sert à enregistrer la prise que vous avez demandée. Aucune image n'est envoyée, et Afinora n'utilise jamais l'appareil photo en dehors de Studio.</p>
@@ -193,6 +195,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Entraînement technique</a></li>
           <li><a href="./#tuner">Accordeur</a></li>
+          <li><a href="accordeur-guitare.html#online">Accordeur en ligne</a></li>
           <li><a href="./#metronome">Métronome</a></li>
           <li><a href="./#scales">Accords et gammes</a></li>
           <li><a href="./#studio">Studio</a></li>
@@ -237,6 +240,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

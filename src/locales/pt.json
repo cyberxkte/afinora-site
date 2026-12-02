@@ -66,7 +66,8 @@
         "heading": "Microfone",
         "paragraphs": [
           "O Afinora pede acesso ao microfone para dois fins:",
-          "O treino técnico também pode ouvir através de uma interface de áudio USB ligada ao dispositivo. O áudio de uma interface é tratado exatamente como o do microfone."
+          "O treino técnico também pode ouvir através de uma interface de áudio USB ligada ao dispositivo. O áudio de uma interface é tratado exatamente como o do microfone.",
+          "O afinador de violão e guitarra online do afinora.app funciona da mesma forma: o navegador pede o microfone, o som é analisado dentro do navegador à medida que chega, e nada é gravado, guardado ou enviado."
         ],
         "ordered": true,
         "list": [
@@ -597,10 +598,18 @@
     "terms": "Termos",
     "technique": "Treino técnico",
     "tuner": "Afinador",
+    "online": "Afinador online",
     "metronome": "Metrónomo",
     "scales": "Acordes e escalas",
     "studio": "Estúdio",
     "howItListens": "Como ouve"
+  },
+  "live": {
+    "start": "Afinar agora",
+    "note": "Grátis, no navegador, com o microfone. Afinação padrão Mi Lá Ré Sol Si Mi.",
+    "close": "Fechar o afinador",
+    "crossLink": "Tocas violão ou guitarra? Afina agora no navegador",
+    "homeLink": "Experimenta agora no navegador: o afinador de violão e guitarra online"
   },
   "hero": {
     "eyebrow": "Para guitarra, baixo, ukulele, cuatro venezuelano, violino e mais",

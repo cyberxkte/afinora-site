@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/pt/"},{"@type":"ListItem","position":2,"name":"Afinador de violino","item":"https://afinora.app/pt/afinador-de-violino.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Afino o violino a 440 ou a 442 Hz?","acceptedAnswer":{"@type":"Answer","text":"Ao que usar quem toca contigo. 440 Hz é a referência padrão, e muitas orquestras afinam a 441 ou 442. No Afinora defines o Lá uma vez e todas as cordas o seguem."}},{"@type":"Question","name":"O violino 3/4 ou 1/2 afina-se como o 4/4?","acceptedAnswer":{"@type":"Answer","text":"Sim. Todos os tamanhos, do mais pequeno ao 4/4, afinam-se Sol Ré Lá Mi. Muda o comprimento da corda, não as notas."}},{"@type":"Question","name":"Serve para as afinações cruzadas do violino folk?","acceptedAnswer":{"@type":"Answer","text":"Sim. Além da padrão, o Afinora tem AEAE e GDGD, duas das afinações cruzadas mais usadas pelos violinistas de folk."}},{"@type":"Question","name":"O Afinora é gratuito?","acceptedAnswer":{"@type":"Answer","text":"Nos primeiros cinco dias está tudo aberto, sem dados de pagamento. Depois, a versão gratuita mantém um instrumento à tua escolha na sua afinação padrão, com o Lá a 440 Hz, e o metrónomo inteiro. As outras afinações, instrumentos e referências, e as tuas afinações próprias, vêm com o Pro, uma compra única e não uma subscrição."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Afinar","tabMetronome":"Metrónomo","tabScales":"Escalas","tabTraining":"Treinar","tabStudio":"Estúdio","instGuitar":"Guitarra","instViolin":"Violino","tunerStandard":"Padrão","tunerInTune":"Afinada","tunerFlat":"Baixa","tunerSharp":"Alta","tunerCentered":"Centrada","tunerDetected":"Detetada","tunerTarget":"Alvo","tunerCents":"Cents","screenMetronome":"Metrónomo","metroHint":"Toca num tempo para o acentuar ou silenciar","metroSubdivision":"Subdivisão","metroSound":"Som","screenScales":"Acordes e escalas","scalesTab":"Escalas","chordsTab":"Acordes","scaleDegrees":"7 notas","fretboard":"Braço","frets":"trastes","notesTab":"Notas","degreesTab":"Graus","tonic":"Tónica","colourIsString":"Cor = corda","screenStudio":"Estúdio","audioChip":"ÁUDIO","videoChip":"VÍDEO","inputLevel":"Nível de entrada","backingTrack":"Playback","loopChip":"Loop","autosaveChip":"Autossalvamento","speedUpChip":"+5% / volta","shoutPerfect":"PERFEITO!","shoutGood":"BOA!","shoutMiss":"FALHOU!","highwayAlt":"A autoestrada de notas do Afinora: as notas viajam pelo braço e cada uma é avaliada ao cruzar o cursor","miniTempoLabel":"Andamento da sessão","miniHistoryNotes":"Notas","miniHistoryTiming":"Ritmo","miniHistoryBest":"Novo recorde","miniHistoryCaption":"Última sessão","miniTempoNext":"Tenta a 100","instSevenString":"Guitarra de 7 cordas","instBass":"Baixo","instUkulele":"Ukulele","instCuatro":"Cuatro venezuelano","instViola":"Viola","instCello":"Violoncelo","instMandolin":"Bandolim","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -92,6 +92,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       <span class="name">Afinora</span>
     </a>
     <div class="header-right">
+      <a class="nav-live" href="afinador-de-guitarra.html#online">Afinador online</a>
       <details class="lang">
         <summary aria-label="Mudar de idioma">PT <span aria-hidden="true">▾</span></summary>
         <div class="lang-panel">
@@ -119,6 +120,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Afinador</p>
         <h1>Afinador de violino</h1>
         <p class="lead">O violino afina-se por quintas, Sol Ré Lá Mi, e é o Lá que manda nas outras. No Afinora podes pôr esse Lá a 440, 441 ou 442 Hz, ou em qualquer uma das suas seis referências, para ficares certo com quem toca contigo. O violino 4/4 e os tamanhos pequenos, 3/4 ou 1/2, afinam-se da mesma forma.</p>
+        
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -143,6 +145,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
       </a>
     </div>
         <p class="fine">Sem conta · sem anúncios · o áudio nunca sai do telemóvel</p>
+        <p class="live-link"><a href="afinador-de-guitarra.html#online">Tocas violão ou guitarra? Afina agora no navegador →</a></p>
       </div>
       <div>
         <div class="phone phone-sm phone-violin">
@@ -346,6 +349,7 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <ul>
           <li><a href="./#features">Treino técnico</a></li>
           <li><a href="./#tuner">Afinador</a></li>
+          <li><a href="afinador-de-guitarra.html#online">Afinador online</a></li>
           <li><a href="./#metronome">Metrónomo</a></li>
           <li><a href="./#scales">Acordes e escalas</a></li>
           <li><a href="./#studio">Estúdio</a></li>
@@ -390,6 +394,6 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     </div>
   </div>
 </footer>
-<script src="/assets/js/afinora.js?v=98caaab1a2" defer></script>
+<script src="/assets/js/afinora.js?v=82d7bd7f2c" defer></script>
 </body>
 </html>

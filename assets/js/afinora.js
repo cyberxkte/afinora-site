@@ -1345,7 +1345,188 @@
     });
   }
 
-  function start() { mount(); watchVisibility(); reveal(); languageMenu(); }
+  /**
+   * The online tuner, on the home page and the guitar page.
+   *
+   * "Tune now" is a plain link to the app's web build (/app/), which is what a
+   * phone follows: the app full screen, as installed. On a wide screen the
+   * link is caught and the app opens in a phone frame: on the guitar page
+   * where the animated mockup was, beside the copy ([data-live-slot]); on the
+   * home page, which has no phone in its hero, over the page. The app is only
+   * fetched then, so a page weighs the same for everyone who never presses it.
+   * Arriving at the guitar page's #online (the header, the footer and the
+   * other tuner pages link there) opens it directly. Closing removes the
+   * frame, which releases the microphone.
+   */
+  function liveTuner() {
+    var startLink = document.querySelector('[data-live-start]');
+    if (!startLink) return;
+    var slot = document.querySelector('[data-live-slot]');
+    var wide = window.matchMedia('(min-width: 761px)');
+    var mockup = slot ? slot.firstElementChild : null;
+    var opened = null;
+
+    function fit(frameSlot) {
+      // The whole phone in view: the window's height less what sits around it
+      // (the header beside the copy, only the close button over the page).
+      var around = slot ? 210 : 110;
+      var scale = Math.min(1, Math.max(0.55, (window.innerHeight - around) / 868));
+      frameSlot.style.setProperty('--live-scale', String(scale));
+    }
+
+    function onKey(event) {
+      if (event.key === 'Escape') shut();
+    }
+
+    function open() {
+      if (opened) return;
+      var frameSlot = document.createElement('div');
+      frameSlot.className = 'live-device-slot';
+      var device = document.createElement('div');
+      device.className = 'live-device';
+      var screen = document.createElement('div');
+      screen.className = 'live-screen';
+      var frame = document.createElement('iframe');
+      frame.src = startLink.getAttribute('href');
+      frame.allow = 'microphone; screen-wake-lock';
+      frame.title = 'Afinora';
+      screen.appendChild(frame);
+      device.appendChild(screen);
+      frameSlot.appendChild(device);
+      var close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'live-close';
+      close.textContent = startLink.getAttribute('data-live-close');
+      close.addEventListener('click', shut);
+      fit(frameSlot);
+      if (slot) {
+        mockup.hidden = true;
+        slot.appendChild(frameSlot);
+        slot.appendChild(close);
+        opened = { parts: [frameSlot, close], frameSlot: frameSlot };
+        document.getElementById('online').scrollIntoView({ block: 'start', behavior: 'smooth' });
+        return;
+      }
+      // Over the page: a click on the dimmed backdrop or Escape closes it too.
+      var overlay = document.createElement('div');
+      overlay.className = 'live-overlay';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-label', (startLink.querySelector('.lc-title') || startLink).textContent);
+      overlay.appendChild(frameSlot);
+      overlay.appendChild(close);
+      overlay.addEventListener('click', function (event) { if (event.target === overlay) shut(); });
+      document.addEventListener('keydown', onKey);
+      document.body.appendChild(overlay);
+      document.documentElement.classList.add('live-open');
+      opened = { parts: [overlay], frameSlot: frameSlot };
+      close.focus();
+    }
+
+    function shut() {
+      if (!opened) return;
+      opened.parts.forEach(function (part) { part.remove(); });
+      opened = null;
+      if (slot) {
+        mockup.hidden = false;
+      } else {
+        document.removeEventListener('keydown', onKey);
+        document.documentElement.classList.remove('live-open');
+        startLink.focus();
+      }
+      if (location.hash === '#online') history.replaceState(null, '', location.pathname + location.search);
+    }
+
+    startLink.addEventListener('click', function (event) {
+      if (!wide.matches) return;
+      event.preventDefault();
+      open();
+    });
+    window.addEventListener('resize', function () { if (opened) fit(opened.frameSlot); });
+    if (!slot) return;
+    window.addEventListener('hashchange', function () { if (location.hash === '#online' && wide.matches) open(); });
+    if (location.hash === '#online' && wide.matches) open();
+  }
+
+  /**
+   * The home page's "Tune now" card tunes a guitar by itself: each string
+   * arrives out of tune, flat or sharp, the needle settles into the centre,
+   * the string turns green, and the next one starts; after the sixth, the
+   * guitar starts over. It only runs while the card is on screen and the tab
+   * is visible. A reduced-motion visitor gets the still card the page was
+   * built with: in tune.
+   */
+  function liveCard() {
+    var card = document.querySelector('[data-live-card]');
+    if (!card || reduced) return;
+    var note = card.querySelector('.lc-note');
+    var state = card.querySelector('.lc-state');
+    var centsOut = card.querySelector('.lc-cents');
+    var chips = Array.prototype.slice.call(card.querySelectorAll('.lc-string'));
+    var inTune = state.textContent;
+    // Where each string starts: how far out a string is after a day in its case.
+    var START = [-34, 27, -22, 31, -29, 19];
+    var SETTLE = 1.7;
+    var HOLD = 0.9;
+    var PER = SETTLE + HOLD;
+    var REST = 1.4;
+    var LOOP = PER * chips.length + REST;
+    var onScreen = false;
+    var frameId = 0;
+    var origin = null;
+
+    function paint(secs) {
+      var loop = secs % LOOP;
+      var index = Math.min(chips.length - 1, Math.floor(loop / PER));
+      var resting = loop >= PER * chips.length;
+      var p = resting ? PER : loop - index * PER;
+      var cents;
+      if (p < SETTLE) {
+        var ease = 1 - Math.pow(1 - p / SETTLE, 2.6);
+        cents = START[index] * (1 - ease) + Math.sin(secs * 8) * 4 * (1 - ease);
+      } else {
+        cents = Math.sin(secs * 5) * 1.2;
+      }
+      var abs = Math.abs(cents);
+      var tone = abs <= 4.5 ? 'var(--in-tune)' : abs <= 19 ? 'var(--close)' : 'var(--far)';
+      card.style.setProperty('--lc-tone', tone);
+      card.style.setProperty('--lc-pos', (50 + Math.max(-50, Math.min(50, cents))) + '%');
+      note.textContent = chips[index].textContent;
+      state.textContent = abs <= 4.5 ? inTune : cents < 0 ? t('tunerFlat', 'Flat') : t('tunerSharp', 'Sharp');
+      var rounded = Math.round(cents);
+      centsOut.textContent = (rounded > 0 ? '+' : '') + rounded;
+      chips.forEach(function (chip, at) {
+        chip.classList.toggle('done', resting || at < index || (at === index && p >= SETTLE));
+        chip.classList.toggle('live', !resting && at === index && p < SETTLE);
+      });
+    }
+
+    function step(now) {
+      if (origin === null) origin = now;
+      paint((now - origin) / 1000);
+      frameId = window.requestAnimationFrame(step);
+    }
+
+    function sync() {
+      var running = frameId !== 0;
+      var wanted = onScreen && document.visibilityState === 'visible';
+      if (wanted && !running) frameId = window.requestAnimationFrame(step);
+      if (!wanted && running) { window.cancelAnimationFrame(frameId); frameId = 0; }
+    }
+
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function (entries) {
+        onScreen = entries[0].isIntersecting;
+        sync();
+      }).observe(card);
+    } else {
+      onScreen = true;
+    }
+    document.addEventListener('visibilitychange', sync);
+    sync();
+  }
+
+  function start() { mount(); watchVisibility(); reveal(); languageMenu(); liveTuner(); liveCard(); }
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', start);

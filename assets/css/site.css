@@ -315,29 +315,70 @@ p { margin: 0; text-wrap: pretty; }
    words rather than a phone standing beside them. A note travelling along a
    neck needs the width to read as movement. */
 /*
- * The hero: the claim on the left, what backs it on the right.
+ * The hero: what Afinora is on the left, the two ways to start on the right.
  *
- * Stacked in one column the headline and the paragraph fought for the same
- * eye, and the headline could not grow without pushing the buttons down the
- * page. Apart, the headline can be as large as it deserves to be and the
- * paragraph reads as support rather than as the next thing to get through.
+ * The left column is the message, the headline and the paragraph under it.
+ * The right one is everything that can be pressed: the online tuner, which
+ * works right here, and under it, the same width, the two stores for
+ * everything else. Side by side the two columns come out about as tall as
+ * each other, and the right one is centred against the left.
  *
- * Both collapse to one column below 900px, in the order they are written.
+ * Below 900px it is one column, and the tuner moves up to straight after the
+ * headline, before the paragraph, where a thumb finds it without scrolling:
+ * the two columns dissolve (display: contents) and order puts their pieces
+ * in sequence.
  */
 .hero-split {
   display: grid;
-  gap: clamp(26px, 4vw, 56px);
-  align-items: start;
+  gap: 22px;
+  align-items: center;
 }
-@media (min-width: 900px) {
-  .hero-split { grid-template-columns: 1.08fr 1fr; }
-}
-
 .hero-claim {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 22px;
 }
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  max-width: 500px;
+}
+.hero-download {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* Two equal halves under the tuner: Google asks that its badge be no smaller
+   than any other store's, and both line up with the card's edges. */
+.hero-actions .store-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.hero-actions .store-btn { justify-content: center; padding-left: 12px; padding-right: 12px; }
+.hero-download .fine { text-align: center; }
+@media (min-width: 900px) {
+  .hero-split {
+    grid-template-columns: 1.08fr 1fr;
+    column-gap: clamp(26px, 4vw, 56px);
+  }
+  .hero-actions { justify-self: end; }
+}
+@media (max-width: 899px) {
+  .hero-claim,
+  .hero-actions { display: contents; }
+  .hero-claim h1 { order: 0; }
+  .live-card { order: 1; }
+  .hero-claim .lead { order: 2; }
+  .hero-download { order: 3; }
+  .live-card,
+  .hero-download { width: 100%; max-width: 500px; }
+}
+@media (max-width: 560px) {
+  .hero-actions .store-row { grid-template-columns: 1fr; }
+}
+
 /*
   The line naming the instruments is a span inside the h1 rather than a
   paragraph above it. It looks the same, but the page's one headline now says
@@ -357,16 +398,6 @@ p { margin: 0; text-wrap: pretty; }
 /* Bigger than the stacked version allowed: it has a column to itself now. */
 @media (min-width: 900px) {
   .hero-claim h1 { font-size: clamp(38px, 4.4vw, 60px); }
-}
-
-.hero-detail {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-}
-/* Optically level with the headline rather than with the eyebrow above it. */
-@media (min-width: 900px) {
-  .hero-detail { padding-top: 34px; }
 }
 
 .hero .highway-card { margin-top: clamp(30px, 4vw, 48px); }
@@ -1197,3 +1228,300 @@ a.pill:hover { border-color: var(--in-tune); color: var(--in-tune); }
 .pro-head { grid-template-columns: auto 1fr auto; }
 .pro-price .amount { font: 700 clamp(19px, 2vw, 24px)/1.1 var(--display); }
 .pro-price .note { max-width: 20ch; }
+
+/* ---------------------------------------------------------- online tuner */
+
+/* The header's way in to the online tuner. Text, not a second button: the
+   green pill stays the store's. Hidden where the header has no room. */
+.nav-live {
+  font: 500 14px/1 var(--display);
+  color: var(--ink-dim);
+  white-space: nowrap;
+}
+.nav-live:hover { color: var(--in-tune); }
+@media (max-width: 560px) {
+  .nav-live { display: none; }
+}
+
+.live-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.btn-live {
+  font-size: 17px;
+  padding: 14px 24px;
+  border-radius: 11px;
+  gap: 10px;
+}
+/* A small live dot, the tuner's in-tune green breathing. */
+.btn-live::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--forest-bg);
+  box-shadow: 0 0 0 3px rgba(6, 19, 15, .25);
+}
+.live-link a {
+  color: var(--in-tune);
+  font: 500 15px/1.4 var(--display);
+}
+.live-link a:hover { text-decoration: underline; }
+
+/* The app in a phone: a 390 x 844 screen (what the app is laid out for),
+   scaled as a whole to the window by --live-scale, so the app inside still
+   sees a phone-sized window. */
+.live-device-slot {
+  --live-scale: .75;
+  width: calc(414px * var(--live-scale));
+  height: calc(868px * var(--live-scale));
+  position: relative;
+  margin: 0 auto;
+}
+.live-device {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 414px;
+  height: 868px;
+  padding: 12px;
+  transform: scale(var(--live-scale));
+  transform-origin: 0 0;
+  border-radius: 62px;
+  background: linear-gradient(145deg, #2a2c33, #121317 40%, #1d1f25);
+  box-shadow: 0 0 0 1px #34363d, inset 0 0 0 2px #08090b, 0 50px 120px rgba(0, 0, 0, .85), 0 0 80px rgba(45, 212, 191, .1);
+}
+.live-device::before,
+.live-device::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  border-radius: 2px;
+  background: #24262c;
+}
+.live-device::before { left: -4px; top: 200px; height: 120px; }
+.live-device::after { right: -4px; top: 250px; height: 96px; }
+.live-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
+  overflow: hidden;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+/* Room for the island, the way an iPhone keeps it clear above the app. */
+.live-screen::before {
+  content: '';
+  flex: 0 0 48px;
+}
+.live-screen::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 122px;
+  height: 35px;
+  border-radius: 20px;
+  background: #000;
+}
+.live-screen iframe {
+  flex: 1 1 auto;
+  width: 100%;
+  border: 0;
+  display: block;
+  background: var(--bg);
+}
+.live-close {
+  display: block;
+  margin: 18px auto 0;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink-dim);
+  font: 500 14px/1 var(--display);
+  cursor: pointer;
+}
+.live-close:hover { color: var(--ink); border-color: var(--ink-dim); }
+
+/* On the home page the phone opens over the page: the page dimmed and still
+   behind it, the phone centred with the way out under it. */
+.live-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(3, 4, 6, .78);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.live-overlay .live-device-slot { margin: 0; }
+.live-open,
+.live-open body { overflow: hidden; }
+
+/* The home page's way in: a small tuner tuning a guitar by itself, over a
+   line that says it can be pressed. The whole card is the link. */
+.live-card {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  border: 1px solid var(--forest-border);
+  border-radius: 18px;
+  background: linear-gradient(160deg, var(--forest-surface), var(--forest-bg) 70%);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .45), 0 0 60px rgba(52, 211, 153, .06);
+  color: var(--ink);
+  overflow: hidden;
+  transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+.live-card:hover,
+.live-card:focus-visible {
+  border-color: var(--in-tune);
+  transform: translateY(-2px);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, .5), 0 0 70px rgba(52, 211, 153, .14);
+}
+.lc-gauge {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px 16px;
+}
+.lc-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.lc-note {
+  font: 700 40px/1 var(--display);
+  min-width: 1.1ch;
+}
+.lc-state {
+  flex: 1 1 auto;
+  font: 500 11px/1 var(--mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--lc-tone, var(--in-tune));
+}
+.lc-cents {
+  font: 500 15px/1 var(--mono);
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--lc-tone, var(--in-tune));
+  color: var(--lc-tone, var(--in-tune));
+  min-width: 4.2ch;
+  text-align: center;
+}
+.lc-meter {
+  position: relative;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #3a1a20, #3a2e10 30%, #123a2c 44%, #123a2c 56%, #3a2e10 70%, #3a1a20);
+}
+.lc-meter::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  width: 1px;
+  height: 16px;
+  background: var(--ink-dim);
+  opacity: .5;
+}
+.lc-needle {
+  position: absolute;
+  top: -6px;
+  left: var(--lc-pos, 50%);
+  width: 4px;
+  height: 20px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: var(--lc-tone, var(--in-tune));
+  box-shadow: 0 0 12px var(--lc-tone, var(--in-tune));
+  z-index: 1;
+}
+.lc-strings {
+  display: flex;
+  gap: 6px;
+}
+.lc-string {
+  flex: 1 1 0;
+  padding: 6px 0;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--elevated);
+  font: 700 13px/1 var(--display);
+  text-align: center;
+  color: var(--ink-dim);
+  transition: color .3s, border-color .3s, background .3s;
+}
+.lc-string.done {
+  color: var(--in-tune);
+  background: var(--accent-muted);
+  border-color: transparent;
+}
+.lc-string.live {
+  color: var(--ink);
+  border-color: var(--lc-tone, var(--in-tune));
+}
+.lc-action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-top: 1px solid var(--forest-border);
+  background: rgba(52, 211, 153, .07);
+}
+.lc-mic {
+  position: relative;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--in-tune);
+  color: var(--on-accent);
+}
+/* The microphone listening: a ring that keeps leaving it. */
+.lc-mic::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--in-tune);
+  animation: lc-listen 2.2s ease-out infinite;
+}
+@keyframes lc-listen {
+  from { transform: scale(1); opacity: .7; }
+  to { transform: scale(1.7); opacity: 0; }
+}
+.lc-words {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.lc-title { font: 600 18px/1.1 var(--display); }
+.lc-sub {
+  font: 400 12px/1.45 var(--mono);
+  color: var(--ink-dim);
+}
+.lc-arrow {
+  font: 500 22px/1 var(--display);
+  color: var(--in-tune);
+  transition: transform .2s;
+}
+.live-card:hover .lc-arrow { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) {
+  .lc-mic::after { animation: none; opacity: 0; }
+  .live-card,
+  .lc-arrow { transition: none; }
+}
