@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/fr/"},{"@type":"ListItem","position":2,"name":"Accordeur basse","item":"https://afinora.app/fr/accordeur-basse.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/fr/"},{"@type":"ListItem","position":2,"name":"Accordeur basse","item":"https://afinora.app/fr/accordeur-basse.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment s'accorde une basse ?","acceptedAnswer":{"@type":"Answer","text":"Une basse quatre cordes s'accorde Mi La Ré Sol, les mêmes notes que les quatre cordes graves de la guitare, une octave plus bas. Une cinq cordes ajoute un Si grave en dessous : Si Mi La Ré Sol."}},{"@type":"Question","name":"Puis-je accorder une basse avec le micro du téléphone ?","acceptedAnswer":{"@type":"Answer","text":"Oui, ampli allumé : Afinora lit la fondamentale jusqu'au Mi grave à 41 Hz et au Si à 31 Hz. Une interface audio USB fait encore mieux, car elle reçoit le signal directement du micro de la basse, et c'est ce que demande l'entraînement note par note à la basse."}},{"@type":"Question","name":"Comment accorder une basse en Drop D ?","acceptedAnswer":{"@type":"Answer","text":"Descendez seulement la quatrième corde d'un ton, de Mi à Ré, et laissez La, Ré et Sol tels quels : Ré La Ré Sol. Afinora le propose sous le nom Drop D Bass, et l'accordeur attend alors le Ré grave au lieu de le lire comme un Mi très bas."}},{"@type":"Question","name":"Afinora est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Pendant les cinq premiers jours, tout est ouvert, sans moyen de paiement à fournir. Ensuite, la version gratuite garde un instrument de votre choix dans son accordage standard, avec le La à 440 Hz, et tout le métronome. Les autres accordages, instruments et références, ainsi que vos accordages personnels, viennent avec Pro, un achat unique et non un abonnement."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Accorder","tabMetronome":"Métronome","tabScales":"Gammes","tabTraining":"Entraîner","tabStudio":"Studio","instGuitar":"Guitare","instViolin":"Violon","tunerStandard":"Standard","tunerInTune":"Juste","tunerFlat":"Bas","tunerSharp":"Haut","tunerCentered":"Centré","tunerDetected":"Détecté","tunerTarget":"Cible","tunerCents":"Cents","screenMetronome":"Métronome","metroHint":"Touchez un temps pour l'accentuer ou le muter","metroSubdivision":"Subdivision","metroSound":"Son","screenScales":"Accords et gammes","scalesTab":"Gammes","chordsTab":"Accords","scaleDegrees":"7 notes","fretboard":"Manche","frets":"frettes","notesTab":"Notes","degreesTab":"Degrés","tonic":"Tonique","colourIsString":"Couleur = corde","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDÉO","inputLevel":"Niveau d'entrée","backingTrack":"Piste d'accompagnement","loopChip":"Boucle","autosaveChip":"Sauvegarde auto","speedUpChip":"+5% / tour","shoutPerfect":"PARFAIT !","shoutGood":"BIEN !","shoutMiss":"RATÉ !","highwayAlt":"L'autoroute de notes d'Afinora : les notes défilent le long du manche et chacune est notée quand elle franchit le curseur","miniTempoLabel":"Tempo de la session","miniHistoryNotes":"Notes","miniHistoryTiming":"Placement","miniHistoryBest":"Nouveau record","miniHistoryCaption":"Dernière session","miniTempoNext":"Essayez à 100","instSevenString":"Guitare 7 cordes","instBass":"Basse","instUkulele":"Ukulélé","instCuatro":"Cuatro vénézuélien","instViola":"Alto","instCello":"Violoncelle","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -241,6 +241,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>Micro ou interface USB</h2>
       <p>Une basse électrique s'accorde mieux par une interface audio USB, qui donne à l'accordeur le signal direct du micro de l'instrument ; par le micro du téléphone, accordez-vous avec l'ampli allumé. L'entraînement note par note à la basse passe par l'interface, pas par le micro du téléphone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">Questions fréquentes</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>Comment s'accorde une basse ?</h3>
+      <p>Une basse quatre cordes s'accorde Mi La Ré Sol, les mêmes notes que les quatre cordes graves de la guitare, une octave plus bas. Une cinq cordes ajoute un Si grave en dessous : Si Mi La Ré Sol.</p>
+    </div>
+    <div class="qa">
+      <h3>Puis-je accorder une basse avec le micro du téléphone ?</h3>
+      <p>Oui, ampli allumé : Afinora lit la fondamentale jusqu'au Mi grave à 41 Hz et au Si à 31 Hz. Une interface audio USB fait encore mieux, car elle reçoit le signal directement du micro de la basse, et c'est ce que demande l'entraînement note par note à la basse.</p>
+    </div>
+    <div class="qa">
+      <h3>Comment accorder une basse en Drop D ?</h3>
+      <p>Descendez seulement la quatrième corde d'un ton, de Mi à Ré, et laissez La, Ré et Sol tels quels : Ré La Ré Sol. Afinora le propose sous le nom Drop D Bass, et l'accordeur attend alors le Ré grave au lieu de le lire comme un Mi très bas.</p>
+    </div>
+    <div class="qa">
+      <h3>Afinora est-il gratuit ?</h3>
+      <p>Pendant les cinq premiers jours, tout est ouvert, sans moyen de paiement à fournir. Ensuite, la version gratuite garde un instrument de votre choix dans son accordage standard, avec le La à 440 Hz, et tout le métronome. Les autres accordages, instruments et références, ainsi que vos accordages personnels, viennent avec Pro, un achat unique et non un abonnement.</p>
+    </div>
     </div>
   </div>
 </section>

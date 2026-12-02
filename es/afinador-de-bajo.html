@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/es/"},{"@type":"ListItem","position":2,"name":"Afinador de bajo","item":"https://afinora.app/es/afinador-de-bajo.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/es/"},{"@type":"ListItem","position":2,"name":"Afinador de bajo","item":"https://afinora.app/es/afinador-de-bajo.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo se afina un bajo?","acceptedAnswer":{"@type":"Answer","text":"Un bajo de cuatro cuerdas se afina Mi La Re Sol, las mismas notas que las cuatro cuerdas graves de la guitarra, una octava más abajo. El de cinco añade un Si grave por debajo: Si Mi La Re Sol."}},{"@type":"Question","name":"¿Puedo afinar el bajo con el micrófono del móvil?","acceptedAnswer":{"@type":"Answer","text":"Sí, con el amplificador sonando: Afinora lee la fundamental hasta el Mi grave de 41 Hz y el Si de 31 Hz. Con una interfaz de audio USB es aún mejor, porque recibe la señal directa de la pastilla, y es lo que necesita el entrenamiento nota a nota con bajo."}},{"@type":"Question","name":"¿Cómo afino el bajo en Drop D?","acceptedAnswer":{"@type":"Answer","text":"Baja solo la cuarta cuerda un tono, de Mi a Re, y deja La, Re y Sol como están: Re La Re Sol. Afinora la trae como Drop D Bass, así que el afinador espera el Re grave en vez de leerlo como un Mi muy bajo."}},{"@type":"Question","name":"¿Afinora es gratis?","acceptedAnswer":{"@type":"Answer","text":"Los cinco primeros días tienes todo abierto, sin dar ningún dato de pago. Después, la versión gratuita se queda con un instrumento a tu elección en su afinación estándar, con el La a 440 Hz, y con el metrónomo entero. Las demás afinaciones, instrumentos y referencias, y tus afinaciones propias, vienen con Pro, un pago único y no una suscripción."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Afinar","tabMetronome":"Metrónomo","tabScales":"Escalas","tabTraining":"Entrenar","tabStudio":"Estudio","instGuitar":"Guitarra","instViolin":"Violín","tunerStandard":"Estándar","tunerInTune":"Afinada","tunerFlat":"Baja","tunerSharp":"Alta","tunerCentered":"Centrada","tunerDetected":"Detectada","tunerTarget":"Objetivo","tunerCents":"Cents","screenMetronome":"Metrónomo","metroHint":"Toca un pulso para acentuarlo o silenciarlo","metroSubdivision":"Subdivisión","metroSound":"Sonido","screenScales":"Acordes y escalas","scalesTab":"Escalas","chordsTab":"Acordes","scaleDegrees":"7 notas","fretboard":"Mástil","frets":"trastes","notesTab":"Notas","degreesTab":"Grados","tonic":"Tónica","colourIsString":"Color = cuerda","screenStudio":"Estudio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Nivel de entrada","backingTrack":"Pista de fondo","loopChip":"Loop","autosaveChip":"Autoguardado","speedUpChip":"+5% / vuelta","shoutPerfect":"¡PERFECTO!","shoutGood":"¡BIEN!","shoutMiss":"¡FALLO!","highwayAlt":"La autopista de notas de Afinora: las notas viajan por el mástil y cada una se califica al cruzar el cursor","miniTempoLabel":"Tempo de la sesión","miniHistoryNotes":"Notas","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nueva marca","miniHistoryCaption":"Última sesión","miniTempoNext":"Prueba a 100","instSevenString":"Guitarra de 7 cuerdas","instBass":"Bajo","instUkulele":"Ukelele","instCuatro":"Cuatro venezolano","instViola":"Viola","instCello":"Violonchelo","instMandolin":"Mandolina","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -241,6 +241,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>Micrófono o interfaz USB</h2>
       <p>Un bajo eléctrico afina mejor por una interfaz de audio USB, que le da al afinador la señal directa de la pastilla; por el micrófono, afina con el amplificador sonando. El entrenamiento nota a nota con el bajo va por la interfaz, no por el micrófono.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">Preguntas frecuentes</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>¿Cómo se afina un bajo?</h3>
+      <p>Un bajo de cuatro cuerdas se afina Mi La Re Sol, las mismas notas que las cuatro cuerdas graves de la guitarra, una octava más abajo. El de cinco añade un Si grave por debajo: Si Mi La Re Sol.</p>
+    </div>
+    <div class="qa">
+      <h3>¿Puedo afinar el bajo con el micrófono del móvil?</h3>
+      <p>Sí, con el amplificador sonando: Afinora lee la fundamental hasta el Mi grave de 41 Hz y el Si de 31 Hz. Con una interfaz de audio USB es aún mejor, porque recibe la señal directa de la pastilla, y es lo que necesita el entrenamiento nota a nota con bajo.</p>
+    </div>
+    <div class="qa">
+      <h3>¿Cómo afino el bajo en Drop D?</h3>
+      <p>Baja solo la cuarta cuerda un tono, de Mi a Re, y deja La, Re y Sol como están: Re La Re Sol. Afinora la trae como Drop D Bass, así que el afinador espera el Re grave en vez de leerlo como un Mi muy bajo.</p>
+    </div>
+    <div class="qa">
+      <h3>¿Afinora es gratis?</h3>
+      <p>Los cinco primeros días tienes todo abierto, sin dar ningún dato de pago. Después, la versión gratuita se queda con un instrumento a tu elección en su afinación estándar, con el La a 440 Hz, y con el metrónomo entero. Las demás afinaciones, instrumentos y referencias, y tus afinaciones propias, vienen con Pro, un pago único y no una suscripción.</p>
+    </div>
     </div>
   </div>
 </section>

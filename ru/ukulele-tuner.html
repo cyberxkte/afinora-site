@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ru/"},{"@type":"ListItem","position":2,"name":"Тюнер для укулеле","item":"https://afinora.app/ru/ukulele-tuner.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ru/"},{"@type":"ListItem","position":2,"name":"Тюнер для укулеле","item":"https://afinora.app/ru/ukulele-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сопрано, концертное и тенор укулеле строятся одинаково?","acceptedAnswer":{"@type":"Answer","text":"Да: все три строятся G C E A, причём G выше C. Отличается только баритон: его строй D G B E, как у четырёх верхних струн гитары."}},{"@type":"Question","name":"Что такое укулеле с низкой G?","acceptedAnswer":{"@type":"Answer","text":"Укулеле, у которой четвёртая струна настроена на соль октавой ниже. Обычно это более толстая струна с обмоткой, и она даёт инструменту более полный низ. Выберите в Afinora Low G Ukulele, чтобы тюнер искал нужную октаву."}},{"@type":"Question","name":"Можно ли настроить укулеле как гитару?","acceptedAnswer":{"@type":"Answer","text":"Баритон уже так и настроен: D G B E. Сопрано, концертное или тенор в G C E A имеют те же интервалы на пять ладов выше, поэтому гитарные аппликатуры аккордов подходят, только аккорды называются иначе."}},{"@type":"Question","name":"Afinora бесплатная?","acceptedAnswer":{"@type":"Answer","text":"Первые пять дней открыто всё, без платёжных данных. Потом в бесплатной версии остаётся один инструмент на ваш выбор в стандартном строе, с ля 440 Гц, и весь метроном. Остальные строи, инструменты и опорные частоты, а также ваши собственные строи открываются с Pro. Это разовая покупка, а не подписка."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Строй","tabMetronome":"Метроном","tabScales":"Гаммы","tabTraining":"Тренировка","tabStudio":"Студия","instGuitar":"Гитара","instViolin":"Скрипка","tunerStandard":"Стандарт","tunerInTune":"Чисто","tunerFlat":"Низко","tunerSharp":"Высоко","tunerCentered":"По центру","tunerDetected":"Определено","tunerTarget":"Цель","tunerCents":"Центы","screenMetronome":"Метроном","metroHint":"Коснитесь доли, чтобы акцентировать или заглушить","metroSubdivision":"Дробление","metroSound":"Звук","screenScales":"Аккорды и гаммы","scalesTab":"Гаммы","chordsTab":"Аккорды","scaleDegrees":"7 нот","fretboard":"Гриф","frets":"ладов","notesTab":"Ноты","degreesTab":"Ступени","tonic":"Тоника","colourIsString":"Цвет = струна","screenStudio":"Студия","audioChip":"АУДИО","videoChip":"ВИДЕО","inputLevel":"Уровень входа","backingTrack":"Минусовка","loopChip":"Луп","autosaveChip":"Автосохранение","speedUpChip":"+5% / круг","shoutPerfect":"ИДЕАЛЬНО!","shoutGood":"ХОРОШО!","shoutMiss":"МИМО!","highwayAlt":"Нотная дорожка Afinora: ноты движутся вдоль грифа, и каждая оценивается при пересечении курсора","miniTempoLabel":"Темп сессии","miniHistoryNotes":"Ноты","miniHistoryTiming":"Ритм","miniHistoryBest":"Новый рекорд","miniHistoryCaption":"Последняя сессия","miniTempoNext":"Дальше 100","instSevenString":"7-струнная гитара","instBass":"Бас","instUkulele":"Укулеле","instCuatro":"Венесуэльское куатро","instViola":"Альт","instCello":"Виолончель","instMandolin":"Мандолина","instBanjo":"Банджо"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -237,6 +237,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>Микрофон или USB-интерфейс</h2>
       <p>Укулеле звучит достаточно громко для микрофона телефона, и для настройки, и для тренировки по нотам. Поднесите телефон поближе и играйте по одной струне.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">Частые вопросы</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>Сопрано, концертное и тенор укулеле строятся одинаково?</h3>
+      <p>Да: все три строятся G C E A, причём G выше C. Отличается только баритон: его строй D G B E, как у четырёх верхних струн гитары.</p>
+    </div>
+    <div class="qa">
+      <h3>Что такое укулеле с низкой G?</h3>
+      <p>Укулеле, у которой четвёртая струна настроена на соль октавой ниже. Обычно это более толстая струна с обмоткой, и она даёт инструменту более полный низ. Выберите в Afinora Low G Ukulele, чтобы тюнер искал нужную октаву.</p>
+    </div>
+    <div class="qa">
+      <h3>Можно ли настроить укулеле как гитару?</h3>
+      <p>Баритон уже так и настроен: D G B E. Сопрано, концертное или тенор в G C E A имеют те же интервалы на пять ладов выше, поэтому гитарные аппликатуры аккордов подходят, только аккорды называются иначе.</p>
+    </div>
+    <div class="qa">
+      <h3>Afinora бесплатная?</h3>
+      <p>Первые пять дней открыто всё, без платёжных данных. Потом в бесплатной версии остаётся один инструмент на ваш выбор в стандартном строе, с ля 440 Гц, и весь метроном. Остальные строи, инструменты и опорные частоты, а также ваши собственные строи открываются с Pro. Это разовая покупка, а не подписка.</p>
+    </div>
     </div>
   </div>
 </section>

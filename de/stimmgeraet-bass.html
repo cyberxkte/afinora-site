@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/de/"},{"@type":"ListItem","position":2,"name":"Stimmgerät Bass","item":"https://afinora.app/de/stimmgeraet-bass.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/de/"},{"@type":"ListItem","position":2,"name":"Stimmgerät Bass","item":"https://afinora.app/de/stimmgeraet-bass.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie wird ein E-Bass gestimmt?","acceptedAnswer":{"@type":"Answer","text":"Ein Viersaiter wird E A D G gestimmt, dieselben Töne wie die vier tiefsten Saiten der Gitarre, eine Oktave tiefer. Der Fünfsaiter fügt darunter ein tiefes H hinzu: H E A D G."}},{"@type":"Question","name":"Kann ich den Bass mit dem Handymikrofon stimmen?","acceptedAnswer":{"@type":"Answer","text":"Ja, bei laufendem Verstärker: Afinora liest den Grundton bis hinunter zum tiefen E bei 41 Hz und zum H bei 31 Hz. Ein USB-Audiointerface ist noch besser, weil es das Signal direkt vom Tonabnehmer bekommt, und das Training Ton für Ton braucht es beim Bass."}},{"@type":"Question","name":"Wie stimme ich den Bass auf Drop D?","acceptedAnswer":{"@type":"Answer","text":"Stimm nur die vierte Saite einen Ganzton tiefer, von E auf D, und lass A, D und G, wie sie sind: D A D G. Afinora hat das als Drop D Bass, damit das Stimmgerät das tiefe D erwartet, statt es als viel zu tiefes E zu lesen."}},{"@type":"Question","name":"Ist Afinora kostenlos?","acceptedAnswer":{"@type":"Answer","text":"In den ersten fünf Tagen ist alles offen, ohne Zahlungsdaten. Danach behält die kostenlose Version ein Instrument deiner Wahl in seiner Standardstimmung, mit dem A auf 440 Hz, und das ganze Metronom. Die anderen Stimmungen, Instrumente und Referenzen und deine eigenen Stimmungen gibt es mit Pro, einem einmaligen Kauf und keinem Abo."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Stimmen","tabMetronome":"Metronom","tabScales":"Skalen","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Gitarre","instViolin":"Geige","tunerStandard":"Standard","tunerInTune":"Sauber","tunerFlat":"Zu tief","tunerSharp":"Zu hoch","tunerCentered":"Mittig","tunerDetected":"Erkannt","tunerTarget":"Ziel","tunerCents":"Cent","screenMetronome":"Metronom","metroHint":"Tippe auf einen Schlag, um ihn zu betonen oder stummzuschalten","metroSubdivision":"Unterteilung","metroSound":"Klang","screenScales":"Akkorde und Skalen","scalesTab":"Skalen","chordsTab":"Akkorde","scaleDegrees":"7 Töne","fretboard":"Griffbrett","frets":"Bünde","notesTab":"Töne","degreesTab":"Stufen","tonic":"Grundton","colourIsString":"Farbe = Saite","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Eingangspegel","backingTrack":"Backing-Track","loopChip":"Loop","autosaveChip":"Auto-Speichern","speedUpChip":"+5% / Runde","shoutPerfect":"PERFEKT!","shoutGood":"GUT!","shoutMiss":"DANEBEN!","highwayAlt":"Afinoras Notenautobahn: die Töne wandern über das Griffbrett und jeder wird bewertet, wenn er den Cursor kreuzt","miniTempoLabel":"Tempo der Sitzung","miniHistoryNotes":"Töne","miniHistoryTiming":"Timing","miniHistoryBest":"Neue Bestmarke","miniHistoryCaption":"Letzte Sitzung","miniTempoNext":"Versuch 100","instSevenString":"7-saitige Gitarre","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezolanischer Cuatro","instViola":"Bratsche","instCello":"Cello","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -241,6 +241,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>Mikrofon oder USB-Interface</h2>
       <p>Einen E-Bass stimmst du am besten über ein USB-Audio-Interface, das dem Stimmgerät das Signal direkt vom Tonabnehmer liefert; über das Mikrofon stimmst du bei laufendem Verstärker. Das Training Ton für Ton läuft beim Bass über das Interface, nicht über das Mikrofon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">Häufige Fragen</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>Wie wird ein E-Bass gestimmt?</h3>
+      <p>Ein Viersaiter wird E A D G gestimmt, dieselben Töne wie die vier tiefsten Saiten der Gitarre, eine Oktave tiefer. Der Fünfsaiter fügt darunter ein tiefes H hinzu: H E A D G.</p>
+    </div>
+    <div class="qa">
+      <h3>Kann ich den Bass mit dem Handymikrofon stimmen?</h3>
+      <p>Ja, bei laufendem Verstärker: Afinora liest den Grundton bis hinunter zum tiefen E bei 41 Hz und zum H bei 31 Hz. Ein USB-Audiointerface ist noch besser, weil es das Signal direkt vom Tonabnehmer bekommt, und das Training Ton für Ton braucht es beim Bass.</p>
+    </div>
+    <div class="qa">
+      <h3>Wie stimme ich den Bass auf Drop D?</h3>
+      <p>Stimm nur die vierte Saite einen Ganzton tiefer, von E auf D, und lass A, D und G, wie sie sind: D A D G. Afinora hat das als Drop D Bass, damit das Stimmgerät das tiefe D erwartet, statt es als viel zu tiefes E zu lesen.</p>
+    </div>
+    <div class="qa">
+      <h3>Ist Afinora kostenlos?</h3>
+      <p>In den ersten fünf Tagen ist alles offen, ohne Zahlungsdaten. Danach behält die kostenlose Version ein Instrument deiner Wahl in seiner Standardstimmung, mit dem A auf 440 Hz, und das ganze Metronom. Die anderen Stimmungen, Instrumente und Referenzen und deine eigenen Stimmungen gibt es mit Pro, einem einmaligen Kauf und keinem Abo.</p>
+    </div>
     </div>
   </div>
 </section>

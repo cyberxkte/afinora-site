@@ -259,7 +259,12 @@
       "listenHeading": "Microphone or USB interface",
       "moreHeading": "More than a tuner",
       "moreBody": "The same app has a metronome, scales and chords drawn on your own neck, and training that grades every note you play, one by one.",
-      "othersHeading": "Tuners for other instruments"
+      "othersHeading": "Tuners for other instruments",
+      "faqHeading": "Frequently asked questions",
+      "faqFree": {
+        "q": "Is Afinora free?",
+        "a": "Every feature is open for the first five days, with no payment details. After that, the free version keeps one instrument of your choice in its standard tuning, with A at 440 Hz, along with the whole metronome. The other tunings, instruments and references, and your own tunings, come with Pro, a one-time purchase rather than a subscription."
+      }
     },
     "guitar": {
       "label": "Guitar tuner",
@@ -277,7 +282,21 @@
           "body": "Dropping to D or C standard slackens every string, and the neck relaxes with them. Tune all six, then go round once more: the first ones you tuned will have moved."
         }
       ],
-      "listen": "An acoustic or classical guitar tunes and trains through the phone's microphone. An electric tunes through the microphone with the amp on, or directly through a USB audio interface; for note-by-note training, an unamplified electric needs the interface."
+      "listen": "An acoustic or classical guitar tunes and trains through the phone's microphone. An electric tunes through the microphone with the amp on, or directly through a USB audio interface; for note-by-note training, an unamplified electric needs the interface.",
+      "faq": [
+        {
+          "q": "What are the notes of the guitar strings, in order?",
+          "a": "From the sixth string, the thickest, to the first: E A D G B E. The low E sits at 82 Hz and the high E two octaves above it, at 330 Hz."
+        },
+        {
+          "q": "Can I tune an acoustic, classical or electric guitar with my phone?",
+          "a": "Yes. An acoustic or classical guitar tunes straight through the phone's microphone. An electric tunes through the microphone with the amp on, or plugged into a USB audio interface."
+        },
+        {
+          "q": "How do I tune half a step down?",
+          "a": "Pick the Eb Standard tuning, E♭ A♭ D♭ G♭ B♭ E♭, and bring every string down a semitone to its new note. Then go round a second time: as the strings slacken the neck relaxes, and the first ones you tuned will have moved."
+        }
+      ]
     },
     "bass": {
       "label": "Bass tuner",
@@ -295,7 +314,21 @@
           "body": "A low note takes longer to read than a high one: at 41 Hz a single vibration of the string lasts 24 milliseconds, and a tuner needs several. Pluck once, let it ring, and wait for the needle to settle before you turn the peg."
         }
       ],
-      "listen": "An electric bass tunes best through a USB audio interface, which hands the tuner the signal straight from the pickup; through the microphone, tune with the amp on. Note-by-note training on bass goes through the interface, not the microphone."
+      "listen": "An electric bass tunes best through a USB audio interface, which hands the tuner the signal straight from the pickup; through the microphone, tune with the amp on. Note-by-note training on bass goes through the interface, not the microphone.",
+      "faq": [
+        {
+          "q": "How is a bass guitar tuned?",
+          "a": "A four-string bass is tuned E A D G, the same notes as a guitar's four lowest strings, an octave lower. A five-string adds a low B underneath: B E A D G."
+        },
+        {
+          "q": "Can I tune a bass with my phone's microphone?",
+          "a": "Yes, with the amp on: Afinora reads the fundamental down to the low E at 41 Hz and the low B at 31 Hz. A USB audio interface is better still, because it takes the signal straight from the pickup, and it is what note-by-note training on bass needs."
+        },
+        {
+          "q": "How do I tune a bass to Drop D?",
+          "a": "Lower only the fourth string a whole step, from E to D, and leave A, D and G as they are: D A D G. Afinora has it as Drop D Bass, so the tuner expects the low D instead of reading it as a very flat E."
+        }
+      ]
     },
     "ukulele": {
       "label": "Ukulele tuner",
@@ -313,7 +346,21 @@
           "body": "Nylon and fluorocarbon stretch a lot when they are new. Retuning several times in the first few days is normal; it does not mean the pegs are slipping."
         }
       ],
-      "listen": "A ukulele is plenty loud for the phone's microphone, both to tune and to train note by note. Hold the phone close and play one string at a time."
+      "listen": "A ukulele is plenty loud for the phone's microphone, both to tune and to train note by note. Hold the phone close and play one string at a time.",
+      "faq": [
+        {
+          "q": "Are soprano, concert and tenor ukuleles tuned the same?",
+          "a": "Yes: all three are tuned G C E A, with the G above the C. Only the baritone is different: it is tuned D G B E, like a guitar's four highest strings."
+        },
+        {
+          "q": "What is a low G ukulele?",
+          "a": "One whose fourth string is a G an octave lower, usually a thicker, wound string, which gives the ukulele a fuller bottom end. Choose Low G Ukulele in Afinora so the tuner looks for the right octave."
+        },
+        {
+          "q": "Can I tune a ukulele like a guitar?",
+          "a": "A baritone ukulele already is: D G B E. A soprano, concert or tenor in G C E A has the same intervals five frets higher, so guitar chord shapes work on it, under different names."
+        }
+      ]
     },
     "violin": {
       "label": "Violin tuner",
@@ -331,7 +378,21 @@
           "body": "440 Hz is the most common reference, but many orchestras tune to 441 or 442. Ask, set it in Afinora, and the target for every string moves with it."
         }
       ],
-      "listen": "A violin tunes and trains through the phone's microphone. Bow one open string with a long, even stroke, or pluck it: a held note is easier to read than a short one."
+      "listen": "A violin tunes and trains through the phone's microphone. Bow one open string with a long, even stroke, or pluck it: a held note is easier to read than a short one.",
+      "faq": [
+        {
+          "q": "Should I tune my violin to 440 or 442 Hz?",
+          "a": "To whatever the people you play with use. 440 Hz is the standard reference, and many orchestras tune to 441 or 442. In Afinora you set the A once and every string follows it."
+        },
+        {
+          "q": "Are 3/4 and 1/2 violins tuned the same as a full-size one?",
+          "a": "Yes. Every size, from the smallest to the 4/4, is tuned G D A E. The string length changes, not the notes."
+        },
+        {
+          "q": "Does it work for fiddle cross-tunings?",
+          "a": "Yes. Besides standard tuning, Afinora carries AEAE and GDGD, two of the cross-tunings fiddle players use most."
+        }
+      ]
     },
     "cuatro": {
       "label": "Venezuelan cuatro tuner",
@@ -349,7 +410,21 @@
           "body": "Strum the four open strings from the fourth to the first and you hear the tune of those four syllables: A, D, F♯, B. That is how the tuning has been handed down by ear, and it is a good check once the tuner has passed all four."
         }
       ],
-      "listen": "The cuatro tunes and trains through the phone's microphone. Play one string at a time and mute the others with your hand: four strings this close together ring into one another."
+      "listen": "The cuatro tunes and trains through the phone's microphone. Play one string at a time and mute the others with your hand: four strings this close together ring into one another.",
+      "faq": [
+        {
+          "q": "Is the cuatro llanero the same instrument?",
+          "a": "Yes. Cuatro llanero is another name for the Venezuelan cuatro, with four single strings tuned A D F♯ B, and that is the instrument Afinora tunes."
+        },
+        {
+          "q": "Does it work for the Puerto Rican cuatro?",
+          "a": "No. The Puerto Rican cuatro has ten strings in five pairs, tuned B E A D G, and it is not one of Afinora's instruments. Its cuatro is the four-string Venezuelan one."
+        },
+        {
+          "q": "Can I tune a cuatro from a guitar?",
+          "a": "Yes. The cuatro's B is the guitar's open second string. Its A is the third string at the second fret, its D the second string at the third fret, and its F♯ the first string at the second fret."
+        }
+      ]
     },
     "sevenString": {
       "label": "7-string guitar tuner",
@@ -367,7 +442,21 @@
           "body": "Drop A lowers the seventh string a whole step, to an A an octave under the fifth string. A string that slack goes sharp for a moment when you hit it hard, and then settles. Pick gently, let it ring and tune to where the needle comes to rest."
         }
       ],
-      "listen": "Most seven-strings are electric. Tune one through the phone's microphone with the amp on, or straight in through a USB audio interface. Note-by-note training with a seven-string goes through the interface, not the microphone."
+      "listen": "Most seven-strings are electric. Tune one through the phone's microphone with the amp on, or straight in through a USB audio interface. Note-by-note training with a seven-string goes through the interface, not the microphone.",
+      "faq": [
+        {
+          "q": "What is the standard tuning of a 7-string guitar?",
+          "a": "B E A D G B E: a six-string's E A D G B E with a low B added underneath, a fourth below the low E, at 62 Hz."
+        },
+        {
+          "q": "How do I tune to Drop A?",
+          "a": "Lower the seventh string a whole step, from B to A, at 55 Hz, and leave the other six as they are. Pick it softly while you tune: a string that slack goes sharp for a moment when you hit it hard."
+        },
+        {
+          "q": "Can I use Drop G or a tuning of my own?",
+          "a": "Yes. Besides B Standard and Drop A, you can build your own tuning string by string, across all seven strings, and keep it with the others."
+        }
+      ]
     },
     "viola": {
       "label": "Viola tuner",
@@ -385,7 +474,21 @@
           "body": "The second tuning Afinora carries lowers every string a semitone. That puts the A string at 415 Hz, the pitch most baroque ensembles play at, without touching the reference."
         }
       ],
-      "listen": "A viola tunes and trains through the phone's microphone. Bow an open string with a long, even stroke, or pluck it: a sustained note reads better than a short one."
+      "listen": "A viola tunes and trains through the phone's microphone. Bow an open string with a long, even stroke, or pluck it: a sustained note reads better than a short one.",
+      "faq": [
+        {
+          "q": "How is a viola tuned?",
+          "a": "In fifths, C G D A, from the lowest string up. It shares the G, D and A with the violin and adds a C below them, at 131 Hz."
+        },
+        {
+          "q": "Can I tune a viola with a violin tuner?",
+          "a": "A tuner made only for the violin does not expect a C string. In Afinora the viola is an instrument of its own, with all four strings."
+        },
+        {
+          "q": "Should I tune to 440 or 442 Hz?",
+          "a": "To whatever your orchestra or ensemble uses. 440 Hz is the standard, and many orchestras use 441 or 442. Baroque groups often play at 415, which Afinora's half-step-down tuning gives you without changing the reference."
+        }
+      ]
     },
     "cello": {
       "label": "Cello tuner",
@@ -403,7 +506,21 @@
           "body": "A low note takes longer to read than a high one: at 65 Hz, one vibration of the string lasts 15 milliseconds, and a tuner needs several of them. Draw a long, slow bow, and wait for the needle to settle before you touch the fine tuner."
         }
       ],
-      "listen": "A cello tunes and trains through the phone's microphone. Put the phone on the music stand in front of you and bow one open string at a time."
+      "listen": "A cello tunes and trains through the phone's microphone. Put the phone on the music stand in front of you and bow one open string at a time.",
+      "faq": [
+        {
+          "q": "How is a cello tuned?",
+          "a": "C G D A, in fifths: the same notes as the viola, an octave lower. The lowest string, the C, is at 65 Hz."
+        },
+        {
+          "q": "Can a phone hear a cello's low C?",
+          "a": "Yes. Afinora reads the 65 Hz fundamental directly. A low note just takes a moment longer: draw a long, slow bow and wait for the needle to settle."
+        },
+        {
+          "q": "Should I tune to 440 or 442 Hz?",
+          "a": "To whatever your orchestra uses. 440 Hz is the standard reference, and many orchestras tune to 441 or 442. Set it once in Afinora and every string follows."
+        }
+      ]
     },
     "mandolin": {
       "label": "Mandolin tuner",
@@ -421,7 +538,21 @@
           "body": "G D A E in fifths is the violin's tuning, which is why fiddle tunes sit so easily on a mandolin. Afinora also carries Open G, G D G B, and the Cajun tuning, F C G D, a whole step below standard."
         }
       ],
-      "listen": "A mandolin tunes and trains through the phone's microphone. Hold the phone close, pick one string and keep its twin muted while the needle settles."
+      "listen": "A mandolin tunes and trains through the phone's microphone. Hold the phone close, pick one string and keep its twin muted while the needle settles.",
+      "faq": [
+        {
+          "q": "Can I tune a mandolin with a guitar tuner?",
+          "a": "Only with a chromatic one: a tuner made for the guitar expects E A D G B E. In Afinora the mandolin is an instrument of its own, so it expects G D A E."
+        },
+        {
+          "q": "How is an 8-string mandolin tuned?",
+          "a": "In four pairs, G D A E from the lowest, the same notes as a violin. Both strings of a pair are tuned to the same note, in unison."
+        },
+        {
+          "q": "What is Cajun tuning?",
+          "a": "Standard tuning lowered a whole step: F C G D. Afinora carries it, along with Open G, G D G B."
+        }
+      ]
     },
     "banjo": {
       "label": "Banjo tuner",
@@ -439,7 +570,21 @@
           "body": "Strum the open strings in Open G and you get a G major chord, which is why bluegrass lives there. Double C lowers the fourth string to C and raises the second to C, g C G C D, and is the tuning of a great deal of clawhammer and old-time playing."
         }
       ],
-      "listen": "A banjo is loud enough for the phone's microphone, for tuning and for note-by-note training. Play one string at a time and damp the rest with your hand: the fifth string likes to ring along."
+      "listen": "A banjo is loud enough for the phone's microphone, for tuning and for note-by-note training. Play one string at a time and damp the rest with your hand: the fifth string likes to ring along.",
+      "faq": [
+        {
+          "q": "How is a 5-string banjo tuned?",
+          "a": "In Open G, G D G B D: the fifth string is the short one, tuned to the G above all the others. Strummed open, the five strings ring a G major chord."
+        },
+        {
+          "q": "Does it work for a 4-string banjo?",
+          "a": "Not as an instrument of its own: Afinora's banjo is the five-string, in Open G and Double C. Four-string tenor and plectrum banjos have no setting in the app."
+        },
+        {
+          "q": "What is Double C tuning?",
+          "a": "G C G C D: Open G with the fourth string lowered to C and the second raised to C. It is the tuning of a great deal of clawhammer and old-time playing."
+        }
+      ]
     }
   },
   "nav": {

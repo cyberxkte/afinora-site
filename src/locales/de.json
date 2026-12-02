@@ -259,7 +259,12 @@
       "listenHeading": "Mikrofon oder USB-Interface",
       "moreHeading": "Mehr als ein Stimmgerät",
       "moreBody": "Dieselbe App hat ein Metronom, Skalen und Akkorde auf deinem Griffbrett und ein Training, das jeden gespielten Ton einzeln bewertet.",
-      "othersHeading": "Stimmgeräte für andere Instrumente"
+      "othersHeading": "Stimmgeräte für andere Instrumente",
+      "faqHeading": "Häufige Fragen",
+      "faqFree": {
+        "q": "Ist Afinora kostenlos?",
+        "a": "In den ersten fünf Tagen ist alles offen, ohne Zahlungsdaten. Danach behält die kostenlose Version ein Instrument deiner Wahl in seiner Standardstimmung, mit dem A auf 440 Hz, und das ganze Metronom. Die anderen Stimmungen, Instrumente und Referenzen und deine eigenen Stimmungen gibt es mit Pro, einem einmaligen Kauf und keinem Abo."
+      }
     },
     "guitar": {
       "label": "Stimmgerät Gitarre",
@@ -277,7 +282,21 @@
           "body": "Beim Herunterstimmen auf D- oder C-Standard werden alle Saiten lockerer, und der Hals gibt mit nach. Stimm alle sechs und geh dann noch einmal durch: Die ersten haben sich inzwischen bewegt."
         }
       ],
-      "listen": "Eine Akustik- oder Konzertgitarre stimmst und trainierst du über das Mikrofon des Telefons. Eine E-Gitarre stimmst du über das Mikrofon bei laufendem Verstärker oder direkt über ein USB-Audio-Interface; für das Training Ton für Ton braucht eine unverstärkte E-Gitarre das Interface."
+      "listen": "Eine Akustik- oder Konzertgitarre stimmst und trainierst du über das Mikrofon des Telefons. Eine E-Gitarre stimmst du über das Mikrofon bei laufendem Verstärker oder direkt über ein USB-Audio-Interface; für das Training Ton für Ton braucht eine unverstärkte E-Gitarre das Interface.",
+      "faq": [
+        {
+          "q": "Wie heißen die Saiten der Gitarre, der Reihe nach?",
+          "a": "Von der sechsten, der dicksten Saite, bis zur ersten: E A D G H E. Das tiefe E liegt bei 82 Hz, das hohe zwei Oktaven darüber, bei 330 Hz."
+        },
+        {
+          "q": "Kann ich eine Konzert-, Western- oder E-Gitarre mit dem Handy stimmen?",
+          "a": "Ja. Konzert- und Westerngitarre stimmst du direkt über das Mikrofon des Handys. Die E-Gitarre über das Mikrofon bei laufendem Verstärker oder angeschlossen an ein USB-Audiointerface."
+        },
+        {
+          "q": "Wie stimme ich einen Halbton tiefer?",
+          "a": "Wähle die Stimmung Eb Standard, Es As Des Ges B Es, und bring jede Saite einen Halbton tiefer auf ihren neuen Ton. Dann geh ein zweites Mal durch: Wenn die Saiten nachlassen, gibt der Hals nach, und die ersten haben sich inzwischen bewegt."
+        }
+      ]
     },
     "bass": {
       "label": "Stimmgerät Bass",
@@ -295,7 +314,21 @@
           "body": "Ein tiefer Ton braucht länger zum Ablesen als ein hoher: Bei 41 Hz dauert eine einzige Schwingung der Saite 24 Millisekunden, und ein Stimmgerät braucht mehrere davon. Einmal anzupfen, klingen lassen und warten, bis die Nadel ruhig steht, bevor du am Wirbel drehst."
         }
       ],
-      "listen": "Einen E-Bass stimmst du am besten über ein USB-Audio-Interface, das dem Stimmgerät das Signal direkt vom Tonabnehmer liefert; über das Mikrofon stimmst du bei laufendem Verstärker. Das Training Ton für Ton läuft beim Bass über das Interface, nicht über das Mikrofon."
+      "listen": "Einen E-Bass stimmst du am besten über ein USB-Audio-Interface, das dem Stimmgerät das Signal direkt vom Tonabnehmer liefert; über das Mikrofon stimmst du bei laufendem Verstärker. Das Training Ton für Ton läuft beim Bass über das Interface, nicht über das Mikrofon.",
+      "faq": [
+        {
+          "q": "Wie wird ein E-Bass gestimmt?",
+          "a": "Ein Viersaiter wird E A D G gestimmt, dieselben Töne wie die vier tiefsten Saiten der Gitarre, eine Oktave tiefer. Der Fünfsaiter fügt darunter ein tiefes H hinzu: H E A D G."
+        },
+        {
+          "q": "Kann ich den Bass mit dem Handymikrofon stimmen?",
+          "a": "Ja, bei laufendem Verstärker: Afinora liest den Grundton bis hinunter zum tiefen E bei 41 Hz und zum H bei 31 Hz. Ein USB-Audiointerface ist noch besser, weil es das Signal direkt vom Tonabnehmer bekommt, und das Training Ton für Ton braucht es beim Bass."
+        },
+        {
+          "q": "Wie stimme ich den Bass auf Drop D?",
+          "a": "Stimm nur die vierte Saite einen Ganzton tiefer, von E auf D, und lass A, D und G, wie sie sind: D A D G. Afinora hat das als Drop D Bass, damit das Stimmgerät das tiefe D erwartet, statt es als viel zu tiefes E zu lesen."
+        }
+      ]
     },
     "ukulele": {
       "label": "Stimmgerät Ukulele",
@@ -313,7 +346,21 @@
           "body": "Nylon und Fluorcarbon dehnen sich anfangs stark. In den ersten Tagen mehrmals nachzustimmen ist normal; es heißt nicht, dass die Mechaniken rutschen."
         }
       ],
-      "listen": "Eine Ukulele ist laut genug für das Mikrofon des Telefons, zum Stimmen wie zum Training Ton für Ton. Halt das Telefon nah heran und spiel eine Saite nach der anderen."
+      "listen": "Eine Ukulele ist laut genug für das Mikrofon des Telefons, zum Stimmen wie zum Training Ton für Ton. Halt das Telefon nah heran und spiel eine Saite nach der anderen.",
+      "faq": [
+        {
+          "q": "Werden Sopran-, Konzert- und Tenor-Ukulele gleich gestimmt?",
+          "a": "Ja: alle drei G C E A, mit dem G über dem C. Nur die Bariton-Ukulele ist anders: Sie wird D G H E gestimmt, wie die vier höchsten Saiten der Gitarre."
+        },
+        {
+          "q": "Was ist eine Ukulele mit tiefem G?",
+          "a": "Eine, deren vierte Saite ein G eine Oktave tiefer ist, meist eine dickere, umsponnene Saite, die der Ukulele mehr Fundament gibt. Wähle in Afinora Low G Ukulele, damit das Stimmgerät in der richtigen Oktave sucht."
+        },
+        {
+          "q": "Kann ich eine Ukulele wie eine Gitarre stimmen?",
+          "a": "Die Bariton-Ukulele ist es schon: D G H E. Eine Sopran-, Konzert- oder Tenor-Ukulele in G C E A hat dieselben Intervalle fünf Bünde höher, also funktionieren die Griffbilder der Gitarre, nur unter anderen Namen."
+        }
+      ]
     },
     "violin": {
       "label": "Stimmgerät Geige",
@@ -331,7 +378,21 @@
           "body": "440 Hz ist die gängigste Referenz, aber viele Orchester stimmen auf 441 oder 442. Frag nach, stell es in Afinora ein, und das Ziel jeder Saite wandert mit."
         }
       ],
-      "listen": "Die Geige stimmst und trainierst du über das Mikrofon des Telefons. Streich eine leere Saite mit einem langen, gleichmäßigen Bogenstrich oder zupf sie an: Ein gehaltener Ton lässt sich besser ablesen als ein kurzer."
+      "listen": "Die Geige stimmst und trainierst du über das Mikrofon des Telefons. Streich eine leere Saite mit einem langen, gleichmäßigen Bogenstrich oder zupf sie an: Ein gehaltener Ton lässt sich besser ablesen als ein kurzer.",
+      "faq": [
+        {
+          "q": "Stimme ich die Geige auf 440 oder 442 Hz?",
+          "a": "Auf das, was die Leute nutzen, mit denen du spielst. 440 Hz ist der Standard, und viele Orchester stimmen auf 441 oder 442. In Afinora stellst du das A einmal ein, und alle Saiten folgen ihm."
+        },
+        {
+          "q": "Wird eine 3/4- oder 1/2-Geige wie eine 4/4 gestimmt?",
+          "a": "Ja. Alle Größen, von der kleinsten bis zur 4/4, werden G D A E gestimmt. Es ändert sich die Saitenlänge, nicht die Töne."
+        },
+        {
+          "q": "Geht das auch mit den Cross-Tunings der Fiddle?",
+          "a": "Ja. Neben der Standardstimmung hat Afinora AEAE und GDGD, zwei der Cross-Tunings, die Fiddle-Spieler am häufigsten nutzen."
+        }
+      ]
     },
     "cuatro": {
       "label": "Stimmgerät venezolanischer Cuatro",
@@ -349,7 +410,21 @@
           "body": "Schlag die vier leeren Saiten von der vierten zur ersten an, und du hörst die Melodie dieser vier Silben: A, D, Fis, H. So wurde die Stimmung nach Gehör weitergegeben, und es ist eine gute Probe, wenn das Stimmgerät alle vier schon bestätigt hat."
         }
       ],
-      "listen": "Den Cuatro stimmst und trainierst du über das Mikrofon des Telefons. Spiel eine Saite nach der anderen und dämpf die übrigen mit der Hand: Vier Saiten, die so dicht beieinander liegen, klingen ineinander."
+      "listen": "Den Cuatro stimmst und trainierst du über das Mikrofon des Telefons. Spiel eine Saite nach der anderen und dämpf die übrigen mit der Hand: Vier Saiten, die so dicht beieinander liegen, klingen ineinander.",
+      "faq": [
+        {
+          "q": "Ist der Cuatro llanero dasselbe Instrument?",
+          "a": "Ja. Cuatro llanero ist ein anderer Name für den venezolanischen Cuatro, mit vier einfachen Saiten in A D Fis H, und genau diesen stimmt Afinora."
+        },
+        {
+          "q": "Geht das auch mit dem puerto-ricanischen Cuatro?",
+          "a": "Nein. Der puerto-ricanische Cuatro hat zehn Saiten in fünf Paaren, gestimmt H E A D G, und gehört nicht zu den Instrumenten von Afinora. Dessen Cuatro ist der venezolanische mit vier Saiten."
+        },
+        {
+          "q": "Kann ich den Cuatro nach einer Gitarre stimmen?",
+          "a": "Ja. Das H des Cuatro ist die leere zweite Saite der Gitarre. Sein A ist die dritte Saite im zweiten Bund, sein D die zweite Saite im dritten Bund und sein Fis die erste Saite im zweiten Bund."
+        }
+      ]
     },
     "sevenString": {
       "label": "Stimmgerät 7-Saiter-Gitarre",
@@ -367,7 +442,21 @@
           "body": "Drop A stimmt die siebte Saite einen Ganzton herunter, auf ein A eine Oktave unter der fünften Saite. Eine so lockere Saite klingt bei hartem Anschlag kurz zu hoch und pendelt sich dann ein. Schlag sanft an, lass sie klingen und stimm dort, wo die Nadel zur Ruhe kommt."
         }
       ],
-      "listen": "Die meisten Siebensaiter sind E-Gitarren. Du stimmst über das Mikrofon des Telefons bei laufendem Verstärker oder direkt über ein USB-Audio-Interface. Das Training Ton für Ton läuft beim Siebensaiter über das Interface, nicht über das Mikrofon."
+      "listen": "Die meisten Siebensaiter sind E-Gitarren. Du stimmst über das Mikrofon des Telefons bei laufendem Verstärker oder direkt über ein USB-Audio-Interface. Das Training Ton für Ton läuft beim Siebensaiter über das Interface, nicht über das Mikrofon.",
+      "faq": [
+        {
+          "q": "Wie ist die Standardstimmung der 7-saitigen Gitarre?",
+          "a": "H E A D G H E: das E A D G H E der sechssaitigen Gitarre mit einem tiefen H darunter, eine Quarte unter dem tiefen E, bei 62 Hz."
+        },
+        {
+          "q": "Wie stimme ich auf Drop A?",
+          "a": "Stimm die siebte Saite einen Ganzton tiefer, von H auf A, bei 55 Hz, und lass die anderen sechs, wie sie sind. Schlag sie beim Stimmen sanft an: Eine so lockere Saite klingt bei hartem Anschlag kurz zu hoch."
+        },
+        {
+          "q": "Kann ich Drop G oder eine eigene Stimmung nutzen?",
+          "a": "Ja. Neben B Standard und Drop A kannst du deine eigene Stimmung Saite für Saite anlegen, über alle sieben Saiten, und sie bei den anderen speichern."
+        }
+      ]
     },
     "viola": {
       "label": "Stimmgerät Bratsche",
@@ -385,7 +474,21 @@
           "body": "Die zweite Stimmung, die Afinora mitbringt, setzt alle Saiten einen Halbton tiefer. Damit liegt die A-Saite bei 415 Hz, dem Stimmton der meisten Barockensembles, ohne dass du die Referenz anfasst."
         }
       ],
-      "listen": "Die Bratsche stimmst und trainierst du über das Mikrofon des Telefons. Streich eine leere Saite mit einem langen, gleichmäßigen Bogenstrich oder zupf sie an: Ein gehaltener Ton lässt sich besser ablesen als ein kurzer."
+      "listen": "Die Bratsche stimmst und trainierst du über das Mikrofon des Telefons. Streich eine leere Saite mit einem langen, gleichmäßigen Bogenstrich oder zupf sie an: Ein gehaltener Ton lässt sich besser ablesen als ein kurzer.",
+      "faq": [
+        {
+          "q": "Wie wird die Bratsche gestimmt?",
+          "a": "In Quinten, C G D A, von der tiefsten Saite aufwärts. G, D und A teilt sie mit der Geige, darunter kommt ein C bei 131 Hz."
+        },
+        {
+          "q": "Kann ich die Bratsche mit einem Geigenstimmgerät stimmen?",
+          "a": "Ein Stimmgerät nur für die Geige erwartet keine C-Saite. In Afinora ist die Bratsche ein eigenes Instrument, mit allen vier Saiten."
+        },
+        {
+          "q": "Stimme ich auf 440 oder 442 Hz?",
+          "a": "Auf das, was dein Orchester oder Ensemble nutzt. 440 Hz ist der Standard, viele Orchester nutzen 441 oder 442. Barockensembles spielen oft auf 415, und genau das gibt dir die Stimmung einen Halbton tiefer in Afinora, ohne die Referenz zu ändern."
+        }
+      ]
     },
     "cello": {
       "label": "Stimmgerät Cello",
@@ -403,7 +506,21 @@
           "body": "Ein tiefer Ton braucht länger zum Ablesen als ein hoher: Bei 65 Hz dauert eine einzige Schwingung der Saite 15 Millisekunden, und ein Stimmgerät braucht mehrere davon. Streich lang und langsam und warte, bis die Nadel ruhig steht, bevor du am Feinstimmer drehst."
         }
       ],
-      "listen": "Das Cello stimmst und trainierst du über das Mikrofon des Telefons. Stell das Telefon vor dir auf den Notenständer und streich eine leere Saite nach der anderen."
+      "listen": "Das Cello stimmst und trainierst du über das Mikrofon des Telefons. Stell das Telefon vor dir auf den Notenständer und streich eine leere Saite nach der anderen.",
+      "faq": [
+        {
+          "q": "Wie wird das Cello gestimmt?",
+          "a": "C G D A, in Quinten: dieselben Töne wie die Bratsche, eine Oktave tiefer. Die tiefste Saite, das C, liegt bei 65 Hz."
+        },
+        {
+          "q": "Hört das Handy das tiefe C des Cellos?",
+          "a": "Ja. Afinora liest den Grundton bei 65 Hz direkt. Ein tiefer Ton braucht nur einen Moment länger: Streich lang und langsam und warte, bis die Nadel ruhig steht."
+        },
+        {
+          "q": "Stimme ich auf 440 oder 442 Hz?",
+          "a": "Auf das, was dein Orchester nutzt. 440 Hz ist der Standard, und viele Orchester stimmen auf 441 oder 442. Stell es einmal in Afinora ein, und alle Saiten folgen."
+        }
+      ]
     },
     "mandolin": {
       "label": "Stimmgerät Mandoline",
@@ -421,7 +538,21 @@
           "body": "G D A E in Quinten ist die Stimmung der Geige, deshalb liegen Fiddle-Stücke auf der Mandoline so gut. Afinora bringt außerdem Open G mit, G D G H, und die Cajun-Stimmung, F C G D, einen Ganzton unter der Standardstimmung."
         }
       ],
-      "listen": "Die Mandoline stimmst und trainierst du über das Mikrofon des Telefons. Halt das Telefon nah heran, zupf eine Saite und halt ihre Zwillingssaite gedämpft, bis die Nadel ruhig steht."
+      "listen": "Die Mandoline stimmst und trainierst du über das Mikrofon des Telefons. Halt das Telefon nah heran, zupf eine Saite und halt ihre Zwillingssaite gedämpft, bis die Nadel ruhig steht.",
+      "faq": [
+        {
+          "q": "Kann ich die Mandoline mit einem Gitarrenstimmgerät stimmen?",
+          "a": "Nur mit einem chromatischen: Ein Stimmgerät für Gitarre erwartet E A D G H E. In Afinora ist die Mandoline ein eigenes Instrument und erwartet G D A E."
+        },
+        {
+          "q": "Wie wird eine 8-saitige Mandoline gestimmt?",
+          "a": "In vier Paaren, G D A E vom tiefsten aus, dieselben Töne wie die Geige. Beide Saiten eines Paares stehen auf demselben Ton, im Einklang."
+        },
+        {
+          "q": "Was ist die Cajun-Stimmung?",
+          "a": "Die Standardstimmung einen Ganzton tiefer: F C G D. Afinora hat sie, zusammen mit Open G, G D G H."
+        }
+      ]
     },
     "banjo": {
       "label": "Stimmgerät Banjo",
@@ -439,7 +570,21 @@
           "body": "Schlag die leeren Saiten in Open G an, und du hörst einen G-Dur-Akkord: Deshalb ist der Bluegrass dort zu Hause. Double C stimmt die vierte Saite auf C herunter und die zweite auf C hinauf, G C G C D, und ist die Stimmung für vieles im Clawhammer und in der Old-Time-Musik."
         }
       ],
-      "listen": "Ein Banjo ist laut genug für das Mikrofon des Telefons, zum Stimmen wie zum Training Ton für Ton. Spiel eine Saite nach der anderen und dämpf die übrigen mit der Hand: Die fünfte klingt gern mit."
+      "listen": "Ein Banjo ist laut genug für das Mikrofon des Telefons, zum Stimmen wie zum Training Ton für Ton. Spiel eine Saite nach der anderen und dämpf die übrigen mit der Hand: Die fünfte klingt gern mit.",
+      "faq": [
+        {
+          "q": "Wie wird ein 5-saitiges Banjo gestimmt?",
+          "a": "In Open G, G D G H D: Die fünfte ist die kurze Saite, auf das G über allen anderen gestimmt. Leer angeschlagen klingen die fünf Saiten einen G-Dur-Akkord."
+        },
+        {
+          "q": "Geht das auch mit einem 4-saitigen Banjo?",
+          "a": "Nicht als eigenes Instrument: Das Banjo in Afinora ist das fünfsaitige, in Open G und Double C. Viersaitige Tenor- und Plektrum-Banjos haben in der App keine Einstellung."
+        },
+        {
+          "q": "Was ist die Double-C-Stimmung?",
+          "a": "G C G C D: Open G mit der vierten Saite auf C gesenkt und der zweiten auf C angehoben. Es ist die Stimmung von viel Clawhammer und Old-Time."
+        }
+      ]
     }
   },
   "nav": {

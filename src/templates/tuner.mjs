@@ -1,13 +1,15 @@
 /*
  * An instrument's tuner page.
  *
- * One template for the five instruments and the nine languages. What differs
+ * One template for the ten instruments and the nine languages. What differs
  * between two of these pages is data (src/tuners.mjs) and words (the "tuners"
  * section of each locale), never markup.
  *
  * The order is the order of the questions a person arrives with: what are the
  * notes, what else can it tune to, how do I use it, what should I know about
- * this instrument in particular, and will it hear mine.
+ * this instrument in particular, will it hear mine, and then the questions
+ * people type into a search box about it, answered on the page and again as
+ * FAQPage data for search engines.
  */
 
 import { esc, page, rel, anchor, pageUrl, SITE, MARK } from '../layout.mjs';
@@ -51,6 +53,13 @@ export default function tuner(ctx, instrument) {
       <p>${esc(note.body)}</p>
     </div>`).join('\n    ');
 
+  // The instrument's own questions first, then the one every page shares.
+  const faq = [...own('faq'), shared('faqFree')];
+  const faqItems = faq.map((entry) => `<div class="qa">
+      <h3>${esc(entry.q)}</h3>
+      <p>${esc(entry.a)}</p>
+    </div>`).join('\n    ');
+
   const others = TUNERS
     .filter((other) => other.id !== instrument.id)
     .map((other) => `<a href="${rel(lang, instrument.page, other.page)}">${esc(t(`tuners.${other.id}.label`))}</a>`)
@@ -59,12 +68,20 @@ export default function tuner(ctx, instrument) {
   const url = SITE + pageUrl(lang, instrument.page);
   // Where the page sits, said to a search engine: under the language's home.
   const breadcrumb = {
-    '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Afinora', item: SITE + pageUrl(lang, 'index') },
       { '@type': 'ListItem', position: 2, name: own('label'), item: url },
     ],
+  };
+  // The same questions and answers the page shows, word for word.
+  const faqPage = {
+    '@type': 'FAQPage',
+    mainEntity: faq.map((entry) => ({
+      '@type': 'Question',
+      name: entry.q,
+      acceptedAnswer: { '@type': 'Answer', text: entry.a },
+    })),
   };
 
   const main = `
@@ -131,6 +148,15 @@ export default function tuner(ctx, instrument) {
   </div>
 </section>
 
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">${esc(shared('faqHeading'))}</h2>
+    <div class="faq">
+    ${faqItems}
+    </div>
+  </div>
+</section>
+
 <section class="tuner-facts">
   <div class="wrap doc">
     <h2 class="sub-h2">${esc(shared('moreHeading'))}</h2>
@@ -162,6 +188,6 @@ export default function tuner(ctx, instrument) {
     ...ctx,
     title: own('title'),
     description: own('description'),
-    jsonLd: breadcrumb,
+    jsonLd: { '@context': 'https://schema.org', '@graph': [breadcrumb, faqPage] },
   }, main);
 }

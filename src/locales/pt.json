@@ -259,7 +259,12 @@
       "listenHeading": "Microfone ou interface USB",
       "moreHeading": "Mais do que um afinador",
       "moreBody": "A mesma aplicação tem metrónomo, escalas e acordes desenhados no teu braço, e um treino que avalia cada nota que tocas, uma a uma.",
-      "othersHeading": "Afinadores para outros instrumentos"
+      "othersHeading": "Afinadores para outros instrumentos",
+      "faqHeading": "Perguntas frequentes",
+      "faqFree": {
+        "q": "O Afinora é gratuito?",
+        "a": "Nos primeiros cinco dias está tudo aberto, sem dados de pagamento. Depois, a versão gratuita mantém um instrumento à tua escolha na sua afinação padrão, com o Lá a 440 Hz, e o metrónomo inteiro. As outras afinações, instrumentos e referências, e as tuas afinações próprias, vêm com o Pro, uma compra única e não uma subscrição."
+      }
     },
     "guitar": {
       "label": "Afinador de violão e guitarra",
@@ -277,7 +282,21 @@
           "body": "Ao descer para Ré ou Dó padrão, todas as cordas ficam mais frouxas e o braço cede com elas. Afina as seis e passa outra vez por todas: as primeiras terão mexido."
         }
       ],
-      "listen": "Um violão ou uma guitarra acústica afina e treina pelo microfone do telemóvel. Uma elétrica afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB; para o treino nota a nota, uma elétrica sem amplificação precisa da interface."
+      "listen": "Um violão ou uma guitarra acústica afina e treina pelo microfone do telemóvel. Uma elétrica afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB; para o treino nota a nota, uma elétrica sem amplificação precisa da interface.",
+      "faq": [
+        {
+          "q": "Quais são as notas das cordas do violão e da guitarra, por ordem?",
+          "a": "Da sexta corda, a mais grossa, para a primeira: Mi Lá Ré Sol Si Mi. O Mi grave está nos 82 Hz e o agudo duas oitavas acima, nos 330 Hz."
+        },
+        {
+          "q": "Posso afinar um violão ou uma guitarra clássica ou elétrica com o telemóvel?",
+          "a": "Sim. O violão e a guitarra acústica afinam diretamente pelo microfone do telemóvel. A elétrica afina pelo microfone com o amplificador ligado, ou ligada a uma interface de áudio USB."
+        },
+        {
+          "q": "Como afino meio tom abaixo?",
+          "a": "Escolhe a afinação Eb Standard, Mi♭ Lá♭ Ré♭ Sol♭ Si♭ Mi♭, e desce cada corda um meio tom até à nova nota. Depois dá uma segunda volta: ao aliviar as cordas o braço cede, e as primeiras que afinaste terão mexido."
+        }
+      ]
     },
     "bass": {
       "label": "Afinador de baixo",
@@ -295,7 +314,21 @@
           "body": "Uma nota grave demora mais a ler do que uma aguda: a 41 Hz, uma única vibração da corda dura 24 milissegundos, e um afinador precisa de várias. Toca uma vez, deixa soar e espera que a agulha assente antes de rodar a cravelha."
         }
       ],
-      "listen": "Um baixo elétrico afina melhor por uma interface de áudio USB, que entrega ao afinador o sinal direto do captador; pelo microfone, afina com o amplificador ligado. O treino nota a nota no baixo passa pela interface, não pelo microfone."
+      "listen": "Um baixo elétrico afina melhor por uma interface de áudio USB, que entrega ao afinador o sinal direto do captador; pelo microfone, afina com o amplificador ligado. O treino nota a nota no baixo passa pela interface, não pelo microfone.",
+      "faq": [
+        {
+          "q": "Como se afina um baixo?",
+          "a": "Um baixo de quatro cordas afina-se Mi Lá Ré Sol, as mesmas notas das quatro cordas graves da guitarra, uma oitava abaixo. O de cinco acrescenta um Si grave por baixo: Si Mi Lá Ré Sol."
+        },
+        {
+          "q": "Posso afinar o baixo pelo microfone do telemóvel?",
+          "a": "Sim, com o amplificador ligado: o Afinora lê a fundamental até ao Mi grave nos 41 Hz e ao Si nos 31 Hz. Com uma interface de áudio USB é ainda melhor, porque recebe o sinal diretamente do captador, e é dela que precisa o treino nota a nota com baixo."
+        },
+        {
+          "q": "Como afino o baixo em Drop D?",
+          "a": "Desce só a quarta corda um tom, de Mi para Ré, e deixa Lá, Ré e Sol como estão: Ré Lá Ré Sol. O Afinora tem-na como Drop D Bass, por isso o afinador espera o Ré grave em vez de o ler como um Mi muito baixo."
+        }
+      ]
     },
     "ukulele": {
       "label": "Afinador de ukulele",
@@ -313,7 +346,21 @@
           "body": "O nylon e o fluorocarbono esticam muito quando são novos. Ter de afinar várias vezes nos primeiros dias é normal; não quer dizer que as cravelhas estejam a escorregar."
         }
       ],
-      "listen": "Um ukulele soa mais do que o suficiente para o microfone do telemóvel, tanto para afinar como para treinar nota a nota. Aproxima o telemóvel e toca uma corda de cada vez."
+      "listen": "Um ukulele soa mais do que o suficiente para o microfone do telemóvel, tanto para afinar como para treinar nota a nota. Aproxima o telemóvel e toca uma corda de cada vez.",
+      "faq": [
+        {
+          "q": "O ukulele soprano, o concerto e o tenor afinam-se da mesma forma?",
+          "a": "Sim: os três em Sol Dó Mi Lá, com o Sol mais agudo do que o Dó. Só o barítono muda: afina-se Ré Sol Si Mi, como as quatro cordas agudas da guitarra."
+        },
+        {
+          "q": "O que é um ukulele com Sol grave?",
+          "a": "Um ukulele em que a quarta corda é um Sol uma oitava abaixo, normalmente uma corda mais grossa e revestida, que lhe dá mais corpo nos graves. Escolhe Low G Ukulele no Afinora para o afinador procurar a oitava certa."
+        },
+        {
+          "q": "Posso afinar o ukulele como uma guitarra?",
+          "a": "O barítono já está: Ré Sol Si Mi. Um soprano, concerto ou tenor em Sol Dó Mi Lá tem os mesmos intervalos cinco trastes acima, por isso as formas de acordes da guitarra funcionam, com outros nomes."
+        }
+      ]
     },
     "violin": {
       "label": "Afinador de violino",
@@ -331,7 +378,21 @@
           "body": "440 Hz é a referência mais comum, mas muitas orquestras afinam a 441 ou a 442. Pergunta, define-o no Afinora, e o alvo de cada corda acompanha."
         }
       ],
-      "listen": "O violino afina e treina pelo microfone do telemóvel. Passa o arco numa corda solta, num movimento longo e regular, ou belisca-a: uma nota sustentada lê-se melhor do que uma curta."
+      "listen": "O violino afina e treina pelo microfone do telemóvel. Passa o arco numa corda solta, num movimento longo e regular, ou belisca-a: uma nota sustentada lê-se melhor do que uma curta.",
+      "faq": [
+        {
+          "q": "Afino o violino a 440 ou a 442 Hz?",
+          "a": "Ao que usar quem toca contigo. 440 Hz é a referência padrão, e muitas orquestras afinam a 441 ou 442. No Afinora defines o Lá uma vez e todas as cordas o seguem."
+        },
+        {
+          "q": "O violino 3/4 ou 1/2 afina-se como o 4/4?",
+          "a": "Sim. Todos os tamanhos, do mais pequeno ao 4/4, afinam-se Sol Ré Lá Mi. Muda o comprimento da corda, não as notas."
+        },
+        {
+          "q": "Serve para as afinações cruzadas do violino folk?",
+          "a": "Sim. Além da padrão, o Afinora tem AEAE e GDGD, duas das afinações cruzadas mais usadas pelos violinistas de folk."
+        }
+      ]
     },
     "cuatro": {
       "label": "Afinador de cuatro venezuelano",
@@ -349,7 +410,21 @@
           "body": "Toca as quatro cordas soltas, da quarta para a primeira, e ouves a melodia dessas quatro sílabas: Lá, Ré, Fá♯, Si. Foi assim que a afinação passou de ouvido, e é uma boa verificação quando o afinador já deu as quatro por certas."
         }
       ],
-      "listen": "O cuatro afina e treina pelo microfone do telemóvel. Toca uma corda de cada vez e abafa as outras com a mão: quatro cordas tão próximas ressoam umas nas outras."
+      "listen": "O cuatro afina e treina pelo microfone do telemóvel. Toca uma corda de cada vez e abafa as outras com a mão: quatro cordas tão próximas ressoam umas nas outras.",
+      "faq": [
+        {
+          "q": "O cuatro llanero é o mesmo instrumento?",
+          "a": "Sim. Cuatro llanero é outro nome do cuatro venezuelano, de quatro cordas simples afinadas Lá Ré Fá♯ Si, e é esse o instrumento que o Afinora afina."
+        },
+        {
+          "q": "Serve para o cuatro porto-riquenho?",
+          "a": "Não. O cuatro porto-riquenho tem dez cordas em cinco pares, afinadas Si Mi Lá Ré Sol, e não está entre os instrumentos do Afinora. O cuatro do Afinora é o venezuelano, de quatro cordas."
+        },
+        {
+          "q": "Posso afinar o cuatro com um violão ou uma guitarra?",
+          "a": "Sim. O Si do cuatro é a segunda corda solta da guitarra. O Lá é a terceira corda no segundo trasto, o Ré a segunda corda no terceiro trasto e o Fá♯ a primeira corda no segundo trasto."
+        }
+      ]
     },
     "sevenString": {
       "label": "Afinador de violão e guitarra de 7 cordas",
@@ -367,7 +442,21 @@
           "body": "O Drop A desce a sétima corda um tom, até um Lá uma oitava abaixo da quinta corda. Uma corda tão frouxa sobe por um instante quando a atacas com força, e depois assenta. Toca com suavidade, deixa soar e afina onde a agulha fica parada."
         }
       ],
-      "listen": "Um violão de sete cordas afina pelo microfone do telemóvel. Uma guitarra elétrica de sete cordas afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB. O treino nota a nota com sete cordas passa sempre pela interface, não pelo microfone."
+      "listen": "Um violão de sete cordas afina pelo microfone do telemóvel. Uma guitarra elétrica de sete cordas afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB. O treino nota a nota com sete cordas passa sempre pela interface, não pelo microfone.",
+      "faq": [
+        {
+          "q": "Qual é a afinação padrão do violão e da guitarra de 7 cordas?",
+          "a": "Si Mi Lá Ré Sol Si Mi: o Mi Lá Ré Sol Si Mi de seis cordas com um Si grave acrescentado por baixo, uma quarta abaixo do Mi grave, nos 62 Hz."
+        },
+        {
+          "q": "Como afino em Drop A?",
+          "a": "Desce a sétima corda um tom, de Si para Lá, nos 55 Hz, e deixa as outras seis como estão. Toca-a com suavidade enquanto afinas: uma corda tão frouxa sobe por um instante quando a atacas com força."
+        },
+        {
+          "q": "Posso usar Drop G ou uma afinação minha?",
+          "a": "Sim. Além de B Standard e Drop A, podes criar a tua afinação corda a corda, com as sete cordas: a sétima em Dó, que muitos violões de sete cordas usam, ou um Drop G. Fica guardada junto das outras."
+        }
+      ]
     },
     "viola": {
       "label": "Afinador de viola de arco",
@@ -385,7 +474,21 @@
           "body": "A segunda afinação que o Afinora traz desce todas as cordas meio-tom. Isso deixa a corda de Lá nos 415 Hz, a altura a que toca a maioria dos agrupamentos de música barroca, sem mexer na referência."
         }
       ],
-      "listen": "A viola de arco afina e treina pelo microfone do telemóvel. Passa o arco numa corda solta, num movimento longo e regular, ou belisca-a: uma nota sustentada lê-se melhor do que uma curta."
+      "listen": "A viola de arco afina e treina pelo microfone do telemóvel. Passa o arco numa corda solta, num movimento longo e regular, ou belisca-a: uma nota sustentada lê-se melhor do que uma curta.",
+      "faq": [
+        {
+          "q": "Como se afina a viola de arco?",
+          "a": "Por quintas, Dó Sol Ré Lá, da corda mais grave para a mais aguda. Partilha o Sol, o Ré e o Lá com o violino e acrescenta um Dó por baixo, nos 131 Hz."
+        },
+        {
+          "q": "Posso afinar a viola de arco com um afinador de violino?",
+          "a": "Um afinador pensado só para violino não espera a corda de Dó. No Afinora a viola de arco é um instrumento próprio, com as quatro cordas."
+        },
+        {
+          "q": "Afino a 440 ou a 442 Hz?",
+          "a": "Ao que usar a tua orquestra ou o teu grupo. 440 Hz é a referência padrão e muitas orquestras usam 441 ou 442. Os grupos barrocos tocam muitas vezes a 415, que a afinação meio tom abaixo do Afinora te dá sem mudar a referência."
+        }
+      ]
     },
     "cello": {
       "label": "Afinador de violoncelo",
@@ -403,7 +506,21 @@
           "body": "Uma nota grave demora mais a ler do que uma aguda: a 65 Hz, uma única vibração da corda dura 15 milissegundos, e um afinador precisa de várias. Faz uma arcada longa e lenta, e espera que a agulha assente antes de mexeres no microafinador."
         }
       ],
-      "listen": "O violoncelo afina e treina pelo microfone do telemóvel. Pousa o telemóvel na estante, à tua frente, e passa o arco numa corda solta de cada vez."
+      "listen": "O violoncelo afina e treina pelo microfone do telemóvel. Pousa o telemóvel na estante, à tua frente, e passa o arco numa corda solta de cada vez.",
+      "faq": [
+        {
+          "q": "Como se afina o violoncelo?",
+          "a": "Dó Sol Ré Lá, por quintas: as mesmas notas da viola de arco, uma oitava abaixo. A corda mais grave, o Dó, está nos 65 Hz."
+        },
+        {
+          "q": "O telemóvel ouve o Dó grave do violoncelo?",
+          "a": "Sim. O Afinora lê diretamente a fundamental nos 65 Hz. Uma nota grave só demora um pouco mais a ler: puxa o arco longo e devagar e espera que a agulha assente."
+        },
+        {
+          "q": "Afino a 440 ou a 442 Hz?",
+          "a": "Ao que usar a tua orquestra. 440 Hz é a referência padrão e muitas orquestras afinam a 441 ou 442. Define-o uma vez no Afinora e todas as cordas o seguem."
+        }
+      ]
     },
     "mandolin": {
       "label": "Afinador de bandolim",
@@ -421,7 +538,21 @@
           "body": "Sol Ré Lá Mi por quintas é a afinação do violino, e é por isso que as melodias de violino assentam tão bem no bandolim. O Afinora tem também Open G, Sol Ré Sol Si, e a afinação cajun, Fá Dó Sol Ré, um tom abaixo da padrão."
         }
       ],
-      "listen": "O bandolim afina e treina pelo microfone do telemóvel. Aproxima o telemóvel, toca uma corda e mantém a gémea abafada enquanto a agulha assenta."
+      "listen": "O bandolim afina e treina pelo microfone do telemóvel. Aproxima o telemóvel, toca uma corda e mantém a gémea abafada enquanto a agulha assenta.",
+      "faq": [
+        {
+          "q": "Posso afinar o bandolim com um afinador de guitarra?",
+          "a": "Só se for cromático: um afinador pensado para guitarra espera Mi Lá Ré Sol Si Mi. No Afinora o bandolim é um instrumento próprio, por isso espera Sol Ré Lá Mi."
+        },
+        {
+          "q": "Como se afina um bandolim de 8 cordas?",
+          "a": "Em quatro pares, Sol Ré Lá Mi a partir do mais grave, as mesmas notas do violino. As duas cordas de cada par ficam na mesma nota, em uníssono."
+        },
+        {
+          "q": "O que é a afinação cajun?",
+          "a": "A padrão descida um tom: Fá Dó Sol Ré. O Afinora tem-na, junto com o Open G, Sol Ré Sol Si."
+        }
+      ]
     },
     "banjo": {
       "label": "Afinador de banjo",
@@ -439,7 +570,21 @@
           "body": "Toca as cordas soltas em Open G e ouves um acorde de Sol maior: é por isso que o bluegrass vive aí. O Double C desce a quarta corda para Dó e sobe a segunda para Dó, Sol Dó Sol Dó Ré, e é a afinação de boa parte do clawhammer e da música old-time."
         }
       ],
-      "listen": "Um banjo soa mais do que o suficiente para o microfone do telemóvel, tanto para afinar como para treinar nota a nota. Toca uma corda de cada vez e abafa as outras com a mão: a quinta gosta de soar com as restantes."
+      "listen": "Um banjo soa mais do que o suficiente para o microfone do telemóvel, tanto para afinar como para treinar nota a nota. Toca uma corda de cada vez e abafa as outras com a mão: a quinta gosta de soar com as restantes.",
+      "faq": [
+        {
+          "q": "Como se afina o banjo de 5 cordas?",
+          "a": "Em Open G, Sol Ré Sol Si Ré: a quinta é a corda curta, afinada no Sol que fica acima de todas as outras. Soltas, as cinco cordas soam um acorde de Sol maior."
+        },
+        {
+          "q": "Serve para o banjo de 4 cordas?",
+          "a": "Não como instrumento próprio: o banjo do Afinora é o de cinco cordas, em Open G e Double C. O banjo tenor e o de plectro, de quatro cordas, não têm definição na app."
+        },
+        {
+          "q": "O que é a afinação Double C?",
+          "a": "Sol Dó Sol Dó Ré: o Open G com a quarta corda descida para Dó e a segunda subida para Dó. É a afinação de muita música clawhammer e old-time."
+        }
+      ]
     }
   },
   "nav": {

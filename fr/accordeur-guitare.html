@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/fr/"},{"@type":"ListItem","position":2,"name":"Accordeur guitare","item":"https://afinora.app/fr/accordeur-guitare.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/fr/"},{"@type":"ListItem","position":2,"name":"Accordeur guitare","item":"https://afinora.app/fr/accordeur-guitare.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelles sont les notes des cordes de la guitare, dans l'ordre ?","acceptedAnswer":{"@type":"Answer","text":"De la sixième corde, la plus grosse, à la première : Mi La Ré Sol Si Mi. Le Mi grave est à 82 Hz et le Mi aigu deux octaves au-dessus, à 330 Hz."}},{"@type":"Question","name":"Puis-je accorder une guitare classique, folk ou électrique avec mon téléphone ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Une guitare classique ou folk s'accorde directement par le micro du téléphone. Une électrique s'accorde par le micro avec l'ampli allumé, ou branchée sur une interface audio USB."}},{"@type":"Question","name":"Comment accorder un demi-ton plus bas ?","acceptedAnswer":{"@type":"Answer","text":"Choisissez l'accordage Eb Standard, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭, et descendez chaque corde d'un demi-ton jusqu'à sa nouvelle note. Puis faites un second tour : en détendant les cordes, le manche se relâche, et les premières auront bougé."}},{"@type":"Question","name":"Afinora est-il gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Pendant les cinq premiers jours, tout est ouvert, sans moyen de paiement à fournir. Ensuite, la version gratuite garde un instrument de votre choix dans son accordage standard, avec le La à 440 Hz, et tout le métronome. Les autres accordages, instruments et références, ainsi que vos accordages personnels, viennent avec Pro, un achat unique et non un abonnement."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Accorder","tabMetronome":"Métronome","tabScales":"Gammes","tabTraining":"Entraîner","tabStudio":"Studio","instGuitar":"Guitare","instViolin":"Violon","tunerStandard":"Standard","tunerInTune":"Juste","tunerFlat":"Bas","tunerSharp":"Haut","tunerCentered":"Centré","tunerDetected":"Détecté","tunerTarget":"Cible","tunerCents":"Cents","screenMetronome":"Métronome","metroHint":"Touchez un temps pour l'accentuer ou le muter","metroSubdivision":"Subdivision","metroSound":"Son","screenScales":"Accords et gammes","scalesTab":"Gammes","chordsTab":"Accords","scaleDegrees":"7 notes","fretboard":"Manche","frets":"frettes","notesTab":"Notes","degreesTab":"Degrés","tonic":"Tonique","colourIsString":"Couleur = corde","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDÉO","inputLevel":"Niveau d'entrée","backingTrack":"Piste d'accompagnement","loopChip":"Boucle","autosaveChip":"Sauvegarde auto","speedUpChip":"+5% / tour","shoutPerfect":"PARFAIT !","shoutGood":"BIEN !","shoutMiss":"RATÉ !","highwayAlt":"L'autoroute de notes d'Afinora : les notes défilent le long du manche et chacune est notée quand elle franchit le curseur","miniTempoLabel":"Tempo de la session","miniHistoryNotes":"Notes","miniHistoryTiming":"Placement","miniHistoryBest":"Nouveau record","miniHistoryCaption":"Dernière session","miniTempoNext":"Essayez à 100","instSevenString":"Guitare 7 cordes","instBass":"Basse","instUkulele":"Ukulélé","instCuatro":"Cuatro vénézuélien","instViola":"Alto","instCello":"Violoncelle","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -271,6 +271,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>Micro ou interface USB</h2>
       <p>Une guitare acoustique ou classique s'accorde et s'entraîne par le micro du téléphone. Une électrique s'accorde par le micro avec l'ampli allumé, ou directement par une interface audio USB ; pour l'entraînement note par note, une électrique non amplifiée a besoin de l'interface.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">Questions fréquentes</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>Quelles sont les notes des cordes de la guitare, dans l'ordre ?</h3>
+      <p>De la sixième corde, la plus grosse, à la première : Mi La Ré Sol Si Mi. Le Mi grave est à 82 Hz et le Mi aigu deux octaves au-dessus, à 330 Hz.</p>
+    </div>
+    <div class="qa">
+      <h3>Puis-je accorder une guitare classique, folk ou électrique avec mon téléphone ?</h3>
+      <p>Oui. Une guitare classique ou folk s'accorde directement par le micro du téléphone. Une électrique s'accorde par le micro avec l'ampli allumé, ou branchée sur une interface audio USB.</p>
+    </div>
+    <div class="qa">
+      <h3>Comment accorder un demi-ton plus bas ?</h3>
+      <p>Choisissez l'accordage Eb Standard, Mi♭ La♭ Ré♭ Sol♭ Si♭ Mi♭, et descendez chaque corde d'un demi-ton jusqu'à sa nouvelle note. Puis faites un second tour : en détendant les cordes, le manche se relâche, et les premières auront bougé.</p>
+    </div>
+    <div class="qa">
+      <h3>Afinora est-il gratuit ?</h3>
+      <p>Pendant les cinq premiers jours, tout est ouvert, sans moyen de paiement à fournir. Ensuite, la version gratuite garde un instrument de votre choix dans son accordage standard, avec le La à 440 Hz, et tout le métronome. Les autres accordages, instruments et références, ainsi que vos accordages personnels, viennent avec Pro, un achat unique et non un abonnement.</p>
+    </div>
     </div>
   </div>
 </section>

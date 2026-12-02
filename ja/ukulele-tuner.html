@@ -44,8 +44,8 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=fa4778e800">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ja/"},{"@type":"ListItem","position":2,"name":"ウクレレチューナー","item":"https://afinora.app/ja/ukulele-tuner.html"}]}</script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=9d70febb37">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ja/"},{"@type":"ListItem","position":2,"name":"ウクレレチューナー","item":"https://afinora.app/ja/ukulele-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ソプラノ、コンサート、テナーのウクレレは同じチューニングですか？","acceptedAnswer":{"@type":"Answer","text":"はい。3つとも G C E A で、G は C より高い音です。違うのはバリトンだけで、ギターの高い4本と同じ D G B E です。"}},{"@type":"Question","name":"Low G のウクレレとは？","acceptedAnswer":{"@type":"Answer","text":"4弦を1オクターブ低い G にしたウクレレです。ふつうは太い巻弦を使い、低音に厚みが出ます。Afinora で Low G Ukulele を選べば、チューナーが正しいオクターブで音を探します。"}},{"@type":"Question","name":"ウクレレをギターのようにチューニングできますか？","acceptedAnswer":{"@type":"Answer","text":"バリトンウクレレはもともと D G B E です。G C E A のソプラノ、コンサート、テナーは同じ音程関係が5フレット上にあるので、ギターのコードの形がそのまま使えます。コード名は変わります。"}},{"@type":"Question","name":"Afinora は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"最初の5日間はすべての機能が使え、支払い情報も不要です。その後の無料版では、好きな楽器を1つ、その標準チューニングと A＝440 Hz で使えます。メトロノームはすべて使えます。ほかのチューニング、楽器、基準ピッチ、自分で作るチューニングは Pro で使えます。Pro はサブスクリプションではなく買い切りです。"}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"チューン","tabMetronome":"メトロノーム","tabScales":"スケール","tabTraining":"練習","tabStudio":"スタジオ","instGuitar":"ギター","instViolin":"バイオリン","tunerStandard":"標準","tunerInTune":"合っています","tunerFlat":"低い","tunerSharp":"高い","tunerCentered":"中央","tunerDetected":"検出","tunerTarget":"目標","tunerCents":"セント","screenMetronome":"メトロノーム","metroHint":"拍をタップしてアクセントまたはミュート","metroSubdivision":"分割","metroSound":"音色","screenScales":"コードとスケール","scalesTab":"スケール","chordsTab":"コード","scaleDegrees":"7音","fretboard":"指板","frets":"フレット","notesTab":"音名","degreesTab":"度数","tonic":"主音","colourIsString":"色 = 弦","screenStudio":"スタジオ","audioChip":"音声","videoChip":"ビデオ","inputLevel":"入力レベル","backingTrack":"バッキングトラック","loopChip":"ループ","autosaveChip":"自動保存","speedUpChip":"+5% / 周","shoutPerfect":"パーフェクト!","shoutGood":"グッド!","shoutMiss":"ミス!","highwayAlt":"Afinoraのノートハイウェイ：音符が指板を流れ、カーソルを横切るたびに採点されます","miniTempoLabel":"セッションのテンポ","miniHistoryNotes":"音程","miniHistoryTiming":"タイミング","miniHistoryBest":"自己ベスト","miniHistoryCaption":"直近のセッション","miniTempoNext":"次は100で","instSevenString":"7弦ギター","instBass":"ベース","instUkulele":"ウクレレ","instCuatro":"ベネズエラ・クアトロ","instViola":"ビオラ","instCello":"チェロ","instMandolin":"マンドリン","instBanjo":"バンジョー"};</script>
   <script>(function(){try{
 var K='afinora.lang',S=["es","it","fr","pt","de","ja","zh","ru"],u=new URL(location.href),q=u.searchParams.get('hl');
@@ -237,6 +237,30 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
     <div class="qa">
       <h2>マイクか USB インターフェースか</h2>
       <p>ウクレレの音量は、チューニングにも1音ずつのトレーニングにも、スマートフォンのマイクで十分です。スマートフォンを近づけて、1本ずつ鳴らしてください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="tuner-facts" id="faq">
+  <div class="wrap doc">
+    <h2 class="sub-h2">よくある質問</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>ソプラノ、コンサート、テナーのウクレレは同じチューニングですか？</h3>
+      <p>はい。3つとも G C E A で、G は C より高い音です。違うのはバリトンだけで、ギターの高い4本と同じ D G B E です。</p>
+    </div>
+    <div class="qa">
+      <h3>Low G のウクレレとは？</h3>
+      <p>4弦を1オクターブ低い G にしたウクレレです。ふつうは太い巻弦を使い、低音に厚みが出ます。Afinora で Low G Ukulele を選べば、チューナーが正しいオクターブで音を探します。</p>
+    </div>
+    <div class="qa">
+      <h3>ウクレレをギターのようにチューニングできますか？</h3>
+      <p>バリトンウクレレはもともと D G B E です。G C E A のソプラノ、コンサート、テナーは同じ音程関係が5フレット上にあるので、ギターのコードの形がそのまま使えます。コード名は変わります。</p>
+    </div>
+    <div class="qa">
+      <h3>Afinora は無料ですか？</h3>
+      <p>最初の5日間はすべての機能が使え、支払い情報も不要です。その後の無料版では、好きな楽器を1つ、その標準チューニングと A＝440 Hz で使えます。メトロノームはすべて使えます。ほかのチューニング、楽器、基準ピッチ、自分で作るチューニングは Pro で使えます。Pro はサブスクリプションではなく買い切りです。</p>
+    </div>
     </div>
   </div>
 </section>

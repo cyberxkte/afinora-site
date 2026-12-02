@@ -766,6 +766,8 @@ a.pill:hover { border-color: var(--in-tune); color: var(--in-tune); }
 }
 .qa:last-of-type { border-bottom: 1px solid var(--border); }
 .qa h2 { font-size: clamp(20px, 2.6vw, 26px); letter-spacing: -.02em; margin-bottom: 12px; }
+.qa h3 { font-size: clamp(18px, 2.2vw, 21px); letter-spacing: -.01em; margin-bottom: 10px; }
+.faq { margin-top: 24px; }
 .qa p, .qa li { color: var(--ink-dim); font-size: 17px; line-height: 1.65; }
 .qa ul { margin: 12px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 
