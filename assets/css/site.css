@@ -369,10 +369,10 @@ p { margin: 0; text-wrap: pretty; }
   .hero-claim,
   .hero-actions { display: contents; }
   .hero-claim h1 { order: 0; }
-  .live-card { order: 1; }
+  .hero-actions .live-card { order: 1; }
   .hero-claim .lead { order: 2; }
   .hero-download { order: 3; }
-  .live-card,
+  .hero-actions .live-card,
   .hero-download { width: 100%; max-width: 500px; }
 }
 @media (max-width: 560px) {
@@ -1243,27 +1243,6 @@ a.pill:hover { border-color: var(--in-tune); color: var(--in-tune); }
   .nav-live { display: none; }
 }
 
-.live-cta {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-}
-.btn-live {
-  font-size: 17px;
-  padding: 14px 24px;
-  border-radius: 11px;
-  gap: 10px;
-}
-/* A small live dot, the tuner's in-tune green breathing. */
-.btn-live::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--forest-bg);
-  box-shadow: 0 0 0 3px rgba(6, 19, 15, .25);
-}
 .live-link a {
   color: var(--in-tune);
   font: 500 15px/1.4 var(--display);
@@ -1520,6 +1499,13 @@ a.pill:hover { border-color: var(--in-tune); color: var(--in-tune); }
   transition: transform .2s;
 }
 .live-card:hover .lc-arrow { transform: translateX(4px); }
+/* The guitar page's: only the row that says what to press, since the phone
+   beside it already shows the tuner. */
+.live-card-compact { max-width: 460px; }
+.live-card-compact .lc-action {
+  border-top: 0;
+  padding: 16px 20px;
+}
 @media (prefers-reduced-motion: reduce) {
   .lc-mic::after { animation: none; opacity: 0; }
   .live-card,

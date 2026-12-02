@@ -20,7 +20,7 @@
 
 import { esc, page, rel, anchor, pageUrl, SITE, MARK } from '../layout.mjs';
 import { TUNERS, frequency, prettyNote, localNoteName } from '../tuners.mjs';
-import { storeButtons, liveButton } from './landing.mjs';
+import { storeButtons, liveCard } from './landing.mjs';
 
 /** The unit, where a language does not write it "Hz". */
 const HERTZ_UNITS = { ru: 'Гц' };
@@ -70,7 +70,7 @@ export default function tuner(ctx, instrument) {
   const guitar = TUNERS.find((other) => other.id === 'guitar');
   const isGuitar = instrument.id === guitar.id;
   const live = isGuitar
-    ? liveButton(t, lang)
+    ? liveCard(t, lang, false)
     :`<p class="live-link"><a href="${rel(lang, instrument.page, guitar.page)}#online">${esc(t('live.crossLink'))} →</a></p>`;
 
   const others = TUNERS

@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1244adbf6d">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/it/"},{"@type":"ListItem","position":2,"name":"Accordatore chitarra","item":"https://afinora.app/it/accordatore-chitarra.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Posso accordare la chitarra online senza installare nulla?","acceptedAnswer":{"@type":"Answer","text":"Sì. In questa pagina, Accorda ora apre l'accordatore di Afinora nel browser: consenti il microfono, suoni una corda e l'ago ti dice di quanti cent è fuori. Funziona con l'accordatura standard Mi La Re Sol Si Mi, è gratis e niente viene registrato o inviato. Drop D, DADGAD e le altre accordature sono nell'app."}},{"@type":"Question","name":"Quali sono le note delle corde della chitarra, in ordine?","acceptedAnswer":{"@type":"Answer","text":"Dalla sesta corda, la più grossa, alla prima: Mi La Re Sol Si Mi. Il Mi basso è a 82 Hz e quello acuto due ottave sopra, a 330 Hz."}},{"@type":"Question","name":"Posso accordare una chitarra classica, acustica o elettrica con il telefono?","acceptedAnswer":{"@type":"Answer","text":"Sì. La classica e l'acustica si accordano direttamente con il microfono del telefono. L'elettrica con il microfono e l'amplificatore acceso, oppure collegata a un'interfaccia audio USB."}},{"@type":"Question","name":"Come accordo mezzo tono sotto?","acceptedAnswer":{"@type":"Answer","text":"Scegli l'accordatura Eb Standard, Mi♭ La♭ Re♭ Sol♭ Si♭ Mi♭, e porta ogni corda giù di un semitono fino alla sua nuova nota. Poi fai un secondo giro: allentando le corde il manico cede, e le prime che hai accordato si saranno mosse."}},{"@type":"Question","name":"Afinora è gratis?","acceptedAnswer":{"@type":"Answer","text":"Per i primi cinque giorni è tutto aperto, senza dati di pagamento. Dopo, la versione gratuita tiene uno strumento a tua scelta nella sua accordatura standard, con il La a 440 Hz, e tutto il metronomo. Le altre accordature, gli altri strumenti e riferimenti, e le tue accordature personali, arrivano con Pro, un acquisto unico e non un abbonamento."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Accorda","tabMetronome":"Metronomo","tabScales":"Scale","tabTraining":"Allena","tabStudio":"Studio","instGuitar":"Chitarra","instViolin":"Violino","tunerStandard":"Standard","tunerInTune":"Intonata","tunerFlat":"Bassa","tunerSharp":"Alta","tunerCentered":"Centrata","tunerDetected":"Rilevata","tunerTarget":"Obiettivo","tunerCents":"Cent","screenMetronome":"Metronomo","metroHint":"Tocca un battito per accentarlo o silenziarlo","metroSubdivision":"Suddivisione","metroSound":"Suono","screenScales":"Accordi e scale","scalesTab":"Scale","chordsTab":"Accordi","scaleDegrees":"7 note","fretboard":"Manico","frets":"tasti","notesTab":"Note","degreesTab":"Gradi","tonic":"Tonica","colourIsString":"Colore = corda","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Livello d'ingresso","backingTrack":"Base musicale","loopChip":"Loop","autosaveChip":"Autosalvataggio","speedUpChip":"+5% / giro","shoutPerfect":"PERFETTO!","shoutGood":"BENE!","shoutMiss":"MANCATA!","highwayAlt":"L'autostrada di note di Afinora: le note viaggiano lungo il manico e ognuna viene valutata quando attraversa il cursore","miniTempoLabel":"Tempo della sessione","miniHistoryNotes":"Note","miniHistoryTiming":"Ritmo","miniHistoryBest":"Nuovo record","miniHistoryCaption":"Ultima sessione","miniTempoNext":"Prova a 100","instSevenString":"Chitarra a 7 corde","instBass":"Basso","instUkulele":"Ukulele","instCuatro":"Cuatro venezuelano","instViola":"Viola","instCello":"Violoncello","instMandolin":"Mandolino","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -120,10 +120,17 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Accordatore</p>
         <h1>Accordatore chitarra online</h1>
         <p class="lead">Afinora ascolta la tua chitarra dal microfono del telefono e ti dice, corda per corda, a quanti cent sei dalla nota. Accordatura standard, Drop D, DADGAD, le aperte o una creata da te.</p>
-        <div class="live-cta">
-          <a class="btn btn-live" href="/app/?lang=it" data-live-start data-live-close="Chiudi l'accordatore">Accorda ora</a>
-          <p class="fine">Gratis, nel browser, con il microfono. Accordatura standard Mi La Re Sol Si Mi.</p>
-        </div>
+        <a class="live-card live-card-compact" href="/app/?lang=it" data-live-start data-live-close="Chiudi l'accordatore">
+          
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">Accorda ora</span>
+              <span class="lc-sub">Gratis, nel browser, con il microfono. Accordatura standard Mi La Re Sol Si Mi.</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">

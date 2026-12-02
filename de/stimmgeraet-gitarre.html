@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1244adbf6d">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/de/"},{"@type":"ListItem","position":2,"name":"Stimmgerät Gitarre","item":"https://afinora.app/de/stimmgeraet-gitarre.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kann ich meine Gitarre online stimmen, ohne etwas zu installieren?","acceptedAnswer":{"@type":"Answer","text":"Ja. Auf dieser Seite öffnet Jetzt stimmen das Stimmgerät von Afinora im Browser: Du erlaubst das Mikrofon, spielst eine Saite, und die Nadel zeigt, wie viele Cent sie daneben liegt. Es funktioniert in der Standardstimmung E A D G H E, ist kostenlos, und nichts wird aufgenommen oder verschickt. Drop D, DADGAD und die anderen Stimmungen gibt es in der App."}},{"@type":"Question","name":"Wie heißen die Saiten der Gitarre, der Reihe nach?","acceptedAnswer":{"@type":"Answer","text":"Von der sechsten, der dicksten Saite, bis zur ersten: E A D G H E. Das tiefe E liegt bei 82 Hz, das hohe zwei Oktaven darüber, bei 330 Hz."}},{"@type":"Question","name":"Kann ich eine Konzert-, Western- oder E-Gitarre mit dem Handy stimmen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Konzert- und Westerngitarre stimmst du direkt über das Mikrofon des Handys. Die E-Gitarre über das Mikrofon bei laufendem Verstärker oder angeschlossen an ein USB-Audiointerface."}},{"@type":"Question","name":"Wie stimme ich einen Halbton tiefer?","acceptedAnswer":{"@type":"Answer","text":"Wähle die Stimmung Eb Standard, Es As Des Ges B Es, und bring jede Saite einen Halbton tiefer auf ihren neuen Ton. Dann geh ein zweites Mal durch: Wenn die Saiten nachlassen, gibt der Hals nach, und die ersten haben sich inzwischen bewegt."}},{"@type":"Question","name":"Ist Afinora kostenlos?","acceptedAnswer":{"@type":"Answer","text":"In den ersten fünf Tagen ist alles offen, ohne Zahlungsdaten. Danach behält die kostenlose Version ein Instrument deiner Wahl in seiner Standardstimmung, mit dem A auf 440 Hz, und das ganze Metronom. Die anderen Stimmungen, Instrumente und Referenzen und deine eigenen Stimmungen gibt es mit Pro, einem einmaligen Kauf und keinem Abo."}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"Stimmen","tabMetronome":"Metronom","tabScales":"Skalen","tabTraining":"Training","tabStudio":"Studio","instGuitar":"Gitarre","instViolin":"Geige","tunerStandard":"Standard","tunerInTune":"Sauber","tunerFlat":"Zu tief","tunerSharp":"Zu hoch","tunerCentered":"Mittig","tunerDetected":"Erkannt","tunerTarget":"Ziel","tunerCents":"Cent","screenMetronome":"Metronom","metroHint":"Tippe auf einen Schlag, um ihn zu betonen oder stummzuschalten","metroSubdivision":"Unterteilung","metroSound":"Klang","screenScales":"Akkorde und Skalen","scalesTab":"Skalen","chordsTab":"Akkorde","scaleDegrees":"7 Töne","fretboard":"Griffbrett","frets":"Bünde","notesTab":"Töne","degreesTab":"Stufen","tonic":"Grundton","colourIsString":"Farbe = Saite","screenStudio":"Studio","audioChip":"AUDIO","videoChip":"VIDEO","inputLevel":"Eingangspegel","backingTrack":"Backing-Track","loopChip":"Loop","autosaveChip":"Auto-Speichern","speedUpChip":"+5% / Runde","shoutPerfect":"PERFEKT!","shoutGood":"GUT!","shoutMiss":"DANEBEN!","highwayAlt":"Afinoras Notenautobahn: die Töne wandern über das Griffbrett und jeder wird bewertet, wenn er den Cursor kreuzt","miniTempoLabel":"Tempo der Sitzung","miniHistoryNotes":"Töne","miniHistoryTiming":"Timing","miniHistoryBest":"Neue Bestmarke","miniHistoryCaption":"Letzte Sitzung","miniTempoNext":"Versuch 100","instSevenString":"7-saitige Gitarre","instBass":"Bass","instUkulele":"Ukulele","instCuatro":"Venezolanischer Cuatro","instViola":"Bratsche","instCello":"Cello","instMandolin":"Mandoline","instBanjo":"Banjo"};</script>
   <script>(function(){try{
@@ -120,10 +120,17 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · Stimmgerät</p>
         <h1>Stimmgerät Gitarre online</h1>
         <p class="lead">Afinora hört deine Gitarre über das Mikrofon des Telefons und zeigt dir Saite für Saite, wie viele Cent du vom Ton entfernt bist. Standardstimmung, Drop D, DADGAD, die offenen Stimmungen oder eine, die du selbst anlegst.</p>
-        <div class="live-cta">
-          <a class="btn btn-live" href="/app/?lang=de" data-live-start data-live-close="Stimmgerät schließen">Jetzt stimmen</a>
-          <p class="fine">Kostenlos, im Browser, mit dem Mikrofon. Standardstimmung E A D G H E.</p>
-        </div>
+        <a class="live-card live-card-compact" href="/app/?lang=de" data-live-start data-live-close="Stimmgerät schließen">
+          
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">Jetzt stimmen</span>
+              <span class="lc-sub">Kostenlos, im Browser, mit dem Mikrofon. Standardstimmung E A D G H E.</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">

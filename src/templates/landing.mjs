@@ -97,36 +97,29 @@ export function storeButtons(t, className = '') {
     </div>`;
 }
 
-/**
- * "Tune now": a link to the app's web build (/app/), which a phone simply
- * follows. On a wide screen assets/js/afinora.js catches it and opens the app
- * in a phone frame, beside the copy where the page has room for one
- * ([data-live-slot]) and over the page where it has not.
- */
-export function liveButton(t, lang) {
-  return `<div class="live-cta">
-          <a class="btn btn-live" href="/app/?lang=${lang}" data-live-start data-live-close="${esc(t('live.close'))}">${esc(t('live.start'))}</a>
-          <p class="fine">${esc(t('live.note'))}</p>
-        </div>`;
-}
-
 /** A microphone, the one thing the online tuner asks for. */
 const MIC_GLYPH = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">'
   + '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>';
 
 /**
- * "Tune now" on the home page: the same link as liveButton, drawn as a small
- * tuner that tunes a guitar by itself, string by string, so what the link
- * opens is visible before it is pressed. The page is full of animated
- * mockups that are only pictures; the microphone and the words underneath
- * are what tell this one apart as something to press. assets/js/afinora.js
- * moves the needle ([data-live-card]); without it the card is a still tuner,
- * in tune, and still a link.
+ * "Tune now": a link to the app's web build (/app/), which a phone simply
+ * follows. On a wide screen assets/js/afinora.js catches it and opens the app
+ * in a phone frame, beside the copy where the page has room for one
+ * ([data-live-slot], the guitar page) and over the page where it has not
+ * (the home page).
+ *
+ * On the home page it is drawn as a small tuner that tunes a guitar by
+ * itself, string by string, so what the link opens is visible before it is
+ * pressed; the script moves the needle ([data-live-card]), and without it the
+ * card is a still tuner, in tune, and still a link. The guitar page already
+ * shows a phone with the tuner beside it, so there it is only the bottom row
+ * (withGauge false). Either way the microphone and the words are what tell
+ * it apart from the page's animated mockups, which are only pictures.
  */
-export function liveCard(t, lang) {
+export function liveCard(t, lang, withGauge = true) {
   const strings = ['E', 'A', 'D', 'G', 'B', 'E'].map((note) => `<span class="lc-string">${note}</span>`).join('');
-  return `<a class="live-card" href="/app/?lang=${lang}" data-live-start data-live-card data-live-close="${esc(t('live.close'))}">
-          <span class="lc-gauge" aria-hidden="true">
+  const gauge = withGauge
+    ? `<span class="lc-gauge" aria-hidden="true">
             <span class="lc-head">
               <span class="lc-note">E</span>
               <span class="lc-state">${esc(t('ui.tunerInTune'))}</span>
@@ -134,7 +127,10 @@ export function liveCard(t, lang) {
             </span>
             <span class="lc-meter"><span class="lc-needle"></span></span>
             <span class="lc-strings">${strings}</span>
-          </span>
+          </span>`
+    : '';
+  return `<a class="live-card${withGauge ? '' : ' live-card-compact'}" href="/app/?lang=${lang}" data-live-start${withGauge ? ' data-live-card' : ''} data-live-close="${esc(t('live.close'))}">
+          ${gauge}
           <span class="lc-action">
             <span class="lc-mic">${MIC_GLYPH}</span>
             <span class="lc-words">

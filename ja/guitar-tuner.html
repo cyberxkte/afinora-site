@@ -44,7 +44,7 @@
   <link rel="preload" href="/assets/fonts/space-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/fonts.css?v=eabaf2d7f9">
-  <link rel="stylesheet" href="/assets/css/site.css?v=a8ffedae51">
+  <link rel="stylesheet" href="/assets/css/site.css?v=1244adbf6d">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Afinora","item":"https://afinora.app/ja/"},{"@type":"ListItem","position":2,"name":"ギターチューナー","item":"https://afinora.app/ja/guitar-tuner.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"インストールせずに、オンラインでギターをチューニングできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。このページの「今すぐチューニング」で、Afinora のチューナーがブラウザで開きます。マイクを許可して弦を弾くと、何セントずれているかを針が示します。スタンダードチューニング E A D G B E に対応し、無料で、録音や送信は一切しません。ドロップD、DADGAD などほかのチューニングはアプリで使えます。"}},{"@type":"Question","name":"ギターの弦の音は、順番に何ですか？","acceptedAnswer":{"@type":"Answer","text":"いちばん太い6弦から1弦まで、E A D G B E です。低い E は 82 Hz、高い E はその2オクターブ上の 330 Hz です。"}},{"@type":"Question","name":"アコギ、クラシックギター、エレキギターをスマホでチューニングできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。アコースティックギターとクラシックギターは、スマホのマイクでそのまま合わせられます。エレキギターはアンプを鳴らしてマイクで合わせるか、USB オーディオインターフェースにつないで合わせます。"}},{"@type":"Question","name":"半音下げチューニングはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"Eb Standard（E♭ A♭ D♭ G♭ B♭ E♭）を選び、各弦を半音ずつ新しい音まで下げます。そのあと、もう一度全体を確認してください。弦がゆるむとネックも戻るので、最初に合わせた弦がずれています。"}},{"@type":"Question","name":"Afinora は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"最初の5日間はすべての機能が使え、支払い情報も不要です。その後の無料版では、好きな楽器を1つ、その標準チューニングと A＝440 Hz で使えます。メトロノームはすべて使えます。ほかのチューニング、楽器、基準ピッチ、自分で作るチューニングは Pro で使えます。Pro はサブスクリプションではなく買い切りです。"}}]}]}</script>
   <script>window.AFINORA_I18N={"tabTune":"チューン","tabMetronome":"メトロノーム","tabScales":"スケール","tabTraining":"練習","tabStudio":"スタジオ","instGuitar":"ギター","instViolin":"バイオリン","tunerStandard":"標準","tunerInTune":"合っています","tunerFlat":"低い","tunerSharp":"高い","tunerCentered":"中央","tunerDetected":"検出","tunerTarget":"目標","tunerCents":"セント","screenMetronome":"メトロノーム","metroHint":"拍をタップしてアクセントまたはミュート","metroSubdivision":"分割","metroSound":"音色","screenScales":"コードとスケール","scalesTab":"スケール","chordsTab":"コード","scaleDegrees":"7音","fretboard":"指板","frets":"フレット","notesTab":"音名","degreesTab":"度数","tonic":"主音","colourIsString":"色 = 弦","screenStudio":"スタジオ","audioChip":"音声","videoChip":"ビデオ","inputLevel":"入力レベル","backingTrack":"バッキングトラック","loopChip":"ループ","autosaveChip":"自動保存","speedUpChip":"+5% / 周","shoutPerfect":"パーフェクト!","shoutGood":"グッド!","shoutMiss":"ミス!","highwayAlt":"Afinoraのノートハイウェイ：音符が指板を流れ、カーソルを横切るたびに採点されます","miniTempoLabel":"セッションのテンポ","miniHistoryNotes":"音程","miniHistoryTiming":"タイミング","miniHistoryBest":"自己ベスト","miniHistoryCaption":"直近のセッション","miniTempoNext":"次は100で","instSevenString":"7弦ギター","instBass":"ベース","instUkulele":"ウクレレ","instCuatro":"ベネズエラ・クアトロ","instViola":"ビオラ","instCello":"チェロ","instMandolin":"マンドリン","instBanjo":"バンジョー"};</script>
   <script>(function(){try{
@@ -120,10 +120,17 @@ if(S.indexOf(c)>-1){location.replace('/'+c+'/');return;}}
         <p class="eyebrow">Afinora · チューナー</p>
         <h1>オンライン ギターチューナー</h1>
         <p class="lead">Afinora はスマートフォンのマイクでギターの音を聴き、目標の音から何セントずれているかを弦ごとに示します。レギュラーチューニング、ドロップD、DADGAD、オープンチューニング、自分で作ったチューニングに対応しています。</p>
-        <div class="live-cta">
-          <a class="btn btn-live" href="/app/?lang=ja" data-live-start data-live-close="チューナーを閉じる">今すぐチューニング</a>
-          <p class="fine">ブラウザとマイクで、無料で使えます。スタンダードチューニング E A D G B E。</p>
-        </div>
+        <a class="live-card live-card-compact" href="/app/?lang=ja" data-live-start data-live-close="チューナーを閉じる">
+          
+          <span class="lc-action">
+            <span class="lc-mic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <span class="lc-words">
+              <span class="lc-title">今すぐチューニング</span>
+              <span class="lc-sub">ブラウザとマイクで、無料で使えます。スタンダードチューニング E A D G B E。</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">→</span>
+          </span>
+        </a>
         <div class="store-row">
       <a class="store-btn play" href="https://play.google.com/store/apps/details?id=com.afinora.app" rel="noopener noreferrer">
         <svg class="store-glyph" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
