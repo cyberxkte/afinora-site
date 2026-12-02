@@ -264,7 +264,7 @@
     "guitar": {
       "label": "Afinador de guitarra",
       "title": "Afinador de guitarra: estándar, Drop D, DADGAD — Afinora",
-      "description": "Afina la guitarra con el teléfono: Mi La Re Sol Si Mi, Drop D, DADGAD, afinaciones abiertas y las tuyas. Lee cada cuerda al cent. Sin cuenta ni anuncios.",
+      "description": "Afina la guitarra española, acústica o eléctrica con el teléfono: Mi La Re Sol Si Mi, Drop D, DADGAD y las tuyas, al cent. Sin cuenta ni anuncios.",
       "lead": "Afinora escucha tu guitarra por el micrófono del teléfono y te dice, cuerda a cuerda, a cuántos cents estás de la nota. Afinación estándar, Drop D, DADGAD, las abiertas o una que te montes tú.",
       "standardHeading": "Afinación estándar de la guitarra: Mi La Re Sol Si Mi",
       "notes": [
@@ -277,7 +277,7 @@
           "body": "Al bajar a Re o a Do estándar se aflojan todas las cuerdas, y el mástil cede con ellas. Afina las seis y da otra pasada: las primeras que afinaste se habrán movido."
         }
       ],
-      "listen": "Una guitarra acústica o clásica afina y entrena por el micrófono del teléfono. Una eléctrica afina por el micrófono con el amplificador sonando, o directamente por una interfaz de audio USB; para el entrenamiento nota a nota, una eléctrica sin amplificar necesita la interfaz."
+      "listen": "Una guitarra española o acústica afina y entrena por el micrófono del teléfono. Una eléctrica afina por el micrófono con el amplificador sonando, o directamente por una interfaz de audio USB; para el entrenamiento nota a nota, una eléctrica sin amplificar necesita la interfaz."
     },
     "bass": {
       "label": "Afinador de bajo",
@@ -301,7 +301,7 @@
       "label": "Afinador de ukelele",
       "title": "Afinador de ukelele: Sol Do Mi La y Sol grave — Afinora",
       "description": "Afina un ukelele soprano, concierto, tenor o barítono con el teléfono: Sol Do Mi La con Sol agudo o grave, barítono y afinación en Re. Sin anuncios.",
-      "lead": "La afinación estándar del ukelele es Sol Do Mi La, con la cuerda de Sol más aguda que la de Do que tiene al lado. Afinora lo sabe, y trae también el Sol grave, el barítono y la afinación en Re.",
+      "lead": "La afinación estándar del ukelele es Sol Do Mi La, con la cuerda de Sol más aguda que la de Do que tiene al lado. El soprano, el concierto y el tenor se afinan igual. Afinora lo sabe, y trae también el Sol grave, el barítono y la afinación en Re.",
       "standardHeading": "Afinación estándar del ukelele: Sol Do Mi La",
       "notes": [
         {
@@ -319,7 +319,7 @@
       "label": "Afinador de violín",
       "title": "Afinador de violín: Sol Re La Mi, con La a 440-442 — Afinora",
       "description": "Afina el violín con el teléfono: Sol Re La Mi por quintas, con el La en 440, 441 o 442 Hz según tu orquesta. También AEAE y GDGD para música tradicional.",
-      "lead": "El violín se afina por quintas, Sol Re La Mi, y el La manda sobre las demás. En Afinora puedes poner ese La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas.",
+      "lead": "El violín se afina por quintas, Sol Re La Mi, y el La manda sobre las demás. En Afinora puedes poner ese La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas. El violín 4/4 y los tamaños pequeños, 3/4 o 1/2, se afinan igual.",
       "standardHeading": "Afinación estándar del violín: Sol Re La Mi",
       "notes": [
         {
@@ -337,7 +337,7 @@
       "label": "Afinador de cuatro venezolano",
       "title": "Afinador de cuatro venezolano: La Re Fa♯ Si — Afinora",
       "description": "Afina el cuatro venezolano con el teléfono: La Re Fa♯ Si, el «cam-bur-pin-tón», con la primera cuerda una octava abajo. Afinora lee cada cuerda al cent.",
-      "lead": "El cuatro venezolano se afina La Re Fa♯ Si, las notas que tanta gente aprendió cantando «cam-bur-pin-tón». La primera cuerda, el Si, suena más grave que el Fa♯ que tiene al lado, y Afinora la espera ahí.",
+      "lead": "El cuatro venezolano, o cuatro llanero, se afina La Re Fa♯ Si, las notas que tanta gente aprendió cantando «cam-bur-pin-tón». La primera cuerda, el Si, suena más grave que el Fa♯ que tiene al lado, y Afinora la espera ahí.",
       "standardHeading": "Afinación del cuatro venezolano: La Re Fa♯ Si",
       "notes": [
         {

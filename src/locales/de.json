@@ -263,7 +263,7 @@
     },
     "guitar": {
       "label": "Stimmgerät Gitarre",
-      "title": "Stimmgerät Gitarre: Standard, Drop D, DADGAD — Afinora",
+      "title": "Gitarre stimmen: Stimmgerät für Standard, Drop D — Afinora",
       "description": "Gitarre stimmen mit dem Telefon: E A D G H E, Drop D, DADGAD, offene Stimmungen und deine eigenen. Jede Saite auf den Cent genau. Ohne Konto, ohne Werbung.",
       "lead": "Afinora hört deine Gitarre über das Mikrofon des Telefons und zeigt dir Saite für Saite, wie viele Cent du vom Ton entfernt bist. Standardstimmung, Drop D, DADGAD, die offenen Stimmungen oder eine, die du selbst anlegst.",
       "standardHeading": "Standardstimmung der Gitarre: E A D G H E",
@@ -301,7 +301,7 @@
       "label": "Stimmgerät Ukulele",
       "title": "Stimmgerät Ukulele: G C E A, tiefes G, Bariton — Afinora",
       "description": "Sopran-, Konzert-, Tenor- oder Bariton-Ukulele mit dem Telefon stimmen: G C E A mit hohem oder tiefem G, Bariton und D-Stimmung. Ohne Konto, ohne Werbung.",
-      "lead": "Die Standardstimmung der Ukulele ist G C E A, und die G-Saite klingt höher als das C daneben. Afinora weiß das und bringt außerdem das tiefe G, die Bariton-Stimmung und die D-Stimmung mit.",
+      "lead": "Die Standardstimmung der Ukulele ist G C E A, und die G-Saite klingt höher als das C daneben. Sopran-, Konzert- und Tenor-Ukulele werden gleich gestimmt. Afinora weiß das und bringt außerdem das tiefe G, die Bariton-Stimmung und die D-Stimmung mit.",
       "standardHeading": "Standardstimmung der Ukulele: G C E A",
       "notes": [
         {
@@ -316,11 +316,11 @@
       "listen": "Eine Ukulele ist laut genug für das Mikrofon des Telefons, zum Stimmen wie zum Training Ton für Ton. Halt das Telefon nah heran und spiel eine Saite nach der anderen."
     },
     "violin": {
-      "label": "Stimmgerät Violine",
-      "title": "Stimmgerät Violine: G D A E, A auf 440–442 Hz — Afinora",
+      "label": "Stimmgerät Geige",
+      "title": "Geige stimmen: G D A E, A auf 440–442 Hz — Afinora",
       "description": "Geige stimmen mit dem Telefon: G D A E in Quinten, das A auf 440, 441 oder 442 Hz, passend zu deinem Orchester. Dazu AEAE und GDGD für Fiddle-Stücke.",
-      "lead": "Die Geige wird in Quinten gestimmt, G D A E, und das A gibt den Rest vor. In Afinora stellst du dieses A auf 440, 441 oder 442 Hz oder auf eine der sechs Referenzen, damit du zu den Leuten passt, mit denen du spielst.",
-      "standardHeading": "Standardstimmung der Violine: G D A E",
+      "lead": "Die Geige wird in Quinten gestimmt, G D A E, und das A gibt den Rest vor. In Afinora stellst du dieses A auf 440, 441 oder 442 Hz oder auf eine der sechs Referenzen, damit du zu den Leuten passt, mit denen du spielst. Die 4/4-Geige und die kleineren Größen, 3/4 oder 1/2, werden gleich gestimmt.",
+      "standardHeading": "Standardstimmung der Geige: G D A E",
       "notes": [
         {
           "heading": "Fang mit dem A an",
@@ -622,7 +622,7 @@
     "tabTraining": "Training",
     "tabStudio": "Studio",
     "instGuitar": "Gitarre",
-    "instViolin": "Violine",
+    "instViolin": "Geige",
     "tunerStandard": "Standard",
     "tunerInTune": "Sauber",
     "tunerFlat": "Zu tief",

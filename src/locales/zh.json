@@ -301,7 +301,7 @@
       "label": "尤克里里调音器",
       "title": "尤克里里调音器：G C E A 与低音 G — Afinora",
       "description": "用手机给各种尺寸的尤克里里调音：G C E A（高音 G 或低音 G）、Baritone 调弦和 D 调弦。没有广告。",
-      "lead": "尤克里里的标准调弦是 G C E A，其中 G 弦比旁边的 C 弦还要高。Afinora 知道这一点，另外还有低音 G、Baritone 和 D 调弦。",
+      "lead": "尤克里里的标准调弦是 G C E A，其中 G 弦比旁边的 C 弦还要高。Soprano、Concert 和 Tenor 尺寸的尤克里里都这样调弦。Afinora 知道这一点，另外还有低音 G、Baritone 和 D 调弦。",
       "standardHeading": "尤克里里标准调弦：G C E A",
       "notes": [
         {
@@ -319,7 +319,7 @@
       "label": "小提琴调音器",
       "title": "小提琴调音器：G D A E，A 可设 440–442 Hz — Afinora",
       "description": "用手机给小提琴调音：G D A E 五度定弦，A 可按你的乐团设为 440、441 或 442 Hz。还有民间音乐常用的 AEAE 和 GDGD。",
-      "lead": "小提琴按五度定弦，G D A E，其余各弦都以 A 为准。在 Afinora 里，你可以把这个 A 设为 440、441 或 442 Hz，或者六个基准音高中的任意一个，好与一起演奏的人保持一致。",
+      "lead": "小提琴按五度定弦，G D A E，其余各弦都以 A 为准。在 Afinora 里，你可以把这个 A 设为 440、441 或 442 Hz，或者六个基准音高中的任意一个，好与一起演奏的人保持一致。4/4 的小提琴和 3/4、1/2 等小尺寸的琴，调弦方法都一样。",
       "standardHeading": "小提琴标准定弦：G D A E",
       "notes": [
         {

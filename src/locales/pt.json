@@ -262,11 +262,11 @@
       "othersHeading": "Afinadores para outros instrumentos"
     },
     "guitar": {
-      "label": "Afinador de guitarra",
-      "title": "Afinador de guitarra: padrão, Drop D, DADGAD — Afinora",
-      "description": "Afina a guitarra com o telemóvel: Mi Lá Ré Sol Si Mi, Drop D, DADGAD, afinações abertas e as tuas. Lê cada corda ao cent. Sem conta nem anúncios.",
-      "lead": "O Afinora ouve a tua guitarra pelo microfone do telemóvel e mostra, corda a corda, a quantos cents estás da nota. Afinação padrão, Drop D, DADGAD, as abertas ou uma criada por ti.",
-      "standardHeading": "Afinação padrão da guitarra: Mi Lá Ré Sol Si Mi",
+      "label": "Afinador de violão e guitarra",
+      "title": "Afinador de violão e guitarra: padrão e Drop D — Afinora",
+      "description": "Afina o violão ou a guitarra com o telemóvel: Mi Lá Ré Sol Si Mi, Drop D, DADGAD, afinações abertas e as tuas. Lê cada corda ao cent. Sem conta nem anúncios.",
+      "lead": "O Afinora ouve o teu violão ou a tua guitarra pelo microfone do telemóvel e mostra, corda a corda, a quantos cents estás da nota. Afinação padrão, Drop D, DADGAD, as abertas ou uma criada por ti.",
+      "standardHeading": "Afinação padrão do violão e da guitarra: Mi Lá Ré Sol Si Mi",
       "notes": [
         {
           "heading": "Chega à nota a subir",
@@ -277,7 +277,7 @@
           "body": "Ao descer para Ré ou Dó padrão, todas as cordas ficam mais frouxas e o braço cede com elas. Afina as seis e passa outra vez por todas: as primeiras terão mexido."
         }
       ],
-      "listen": "Uma guitarra acústica ou clássica afina e treina pelo microfone do telemóvel. Uma elétrica afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB; para o treino nota a nota, uma elétrica sem amplificação precisa da interface."
+      "listen": "Um violão ou uma guitarra acústica afina e treina pelo microfone do telemóvel. Uma elétrica afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB; para o treino nota a nota, uma elétrica sem amplificação precisa da interface."
     },
     "bass": {
       "label": "Afinador de baixo",
@@ -301,7 +301,7 @@
       "label": "Afinador de ukulele",
       "title": "Afinador de ukulele: Sol Dó Mi Lá e Sol grave — Afinora",
       "description": "Afina um ukulele soprano, concerto, tenor ou barítono com o telemóvel: Sol Dó Mi Lá com Sol agudo ou grave, barítono e afinação em Ré. Sem anúncios.",
-      "lead": "A afinação padrão do ukulele é Sol Dó Mi Lá, com a corda de Sol mais aguda do que o Dó ao lado. O Afinora sabe disso, e tem também o Sol grave, o barítono e a afinação em Ré.",
+      "lead": "A afinação padrão do ukulele é Sol Dó Mi Lá, com a corda de Sol mais aguda do que o Dó ao lado. O soprano, o concerto e o tenor afinam-se da mesma forma. O Afinora sabe disso, e tem também o Sol grave, o barítono e a afinação em Ré.",
       "standardHeading": "Afinação padrão do ukulele: Sol Dó Mi Lá",
       "notes": [
         {
@@ -319,7 +319,7 @@
       "label": "Afinador de violino",
       "title": "Afinador de violino: Sol Ré Lá Mi, Lá a 440-442 — Afinora",
       "description": "Afina o violino com o telemóvel: Sol Ré Lá Mi por quintas, com o Lá a 440, 441 ou 442 Hz conforme a tua orquestra. Também AEAE e GDGD para música tradicional.",
-      "lead": "O violino afina-se por quintas, Sol Ré Lá Mi, e é o Lá que manda nas outras. No Afinora podes pôr esse Lá a 440, 441 ou 442 Hz, ou em qualquer uma das suas seis referências, para ficares certo com quem toca contigo.",
+      "lead": "O violino afina-se por quintas, Sol Ré Lá Mi, e é o Lá que manda nas outras. No Afinora podes pôr esse Lá a 440, 441 ou 442 Hz, ou em qualquer uma das suas seis referências, para ficares certo com quem toca contigo. O violino 4/4 e os tamanhos pequenos, 3/4 ou 1/2, afinam-se da mesma forma.",
       "standardHeading": "Afinação padrão do violino: Sol Ré Lá Mi",
       "notes": [
         {
@@ -352,10 +352,10 @@
       "listen": "O cuatro afina e treina pelo microfone do telemóvel. Toca uma corda de cada vez e abafa as outras com a mão: quatro cordas tão próximas ressoam umas nas outras."
     },
     "sevenString": {
-      "label": "Afinador de guitarra de 7 cordas",
-      "title": "Afinador de guitarra de 7 cordas: Si e Drop A — Afinora",
-      "description": "Afina uma guitarra de sete cordas com o telemóvel: Si Mi Lá Ré Sol Si Mi, ou Drop A para os riffs graves. O Afinora lê cada corda ao cent. Sem conta nem anúncios.",
-      "lead": "Uma guitarra de sete cordas é uma guitarra normal com um Si grave acrescentado por baixo, nos 62 Hz. O Afinora sabe que essa sétima corda existe e até onde desce, em Si padrão e em Drop A.",
+      "label": "Afinador de violão e guitarra de 7 cordas",
+      "title": "Afinador de violão e guitarra de 7 cordas — Afinora",
+      "description": "Afina um violão ou uma guitarra de sete cordas com o telemóvel: Si Mi Lá Ré Sol Si Mi, ou Drop A. Lê cada corda ao cent. Sem conta nem anúncios.",
+      "lead": "Um violão ou uma guitarra de sete cordas é um instrumento de seis com um Si grave acrescentado por baixo, nos 62 Hz. O Afinora sabe que essa sétima corda existe e até onde desce, em Si padrão e em Drop A.",
       "standardHeading": "Afinação padrão de sete cordas: Si Mi Lá Ré Sol Si Mi",
       "notes": [
         {
@@ -367,7 +367,7 @@
           "body": "O Drop A desce a sétima corda um tom, até um Lá uma oitava abaixo da quinta corda. Uma corda tão frouxa sobe por um instante quando a atacas com força, e depois assenta. Toca com suavidade, deixa soar e afina onde a agulha fica parada."
         }
       ],
-      "listen": "Quase todas as sete cordas são elétricas. Afina-a pelo microfone do telemóvel com o amplificador ligado, ou diretamente por uma interface de áudio USB. O treino nota a nota com uma sete cordas passa pela interface, não pelo microfone."
+      "listen": "Um violão de sete cordas afina pelo microfone do telemóvel. Uma guitarra elétrica de sete cordas afina pelo microfone com o amplificador ligado, ou diretamente por uma interface de áudio USB. O treino nota a nota com sete cordas passa sempre pela interface, não pelo microfone."
     },
     "viola": {
       "label": "Afinador de viola de arco",

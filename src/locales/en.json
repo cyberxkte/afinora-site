@@ -301,7 +301,7 @@
       "label": "Ukulele tuner",
       "title": "Ukulele tuner: G C E A, low G and baritone — Afinora",
       "description": "Tune a soprano, concert, tenor or baritone ukulele with your phone: G C E A with high or low G, baritone, and D tuning. No account, no ads.",
-      "lead": "Standard ukulele tuning is G C E A, with the G string higher than the C next to it. Afinora knows that, and it also has low G, baritone and D tuning.",
+      "lead": "Standard ukulele tuning is G C E A, with the G string higher than the C next to it. Soprano, concert and tenor ukuleles all share it. Afinora knows that, and it also has low G, baritone and D tuning.",
       "standardHeading": "Standard ukulele tuning: G C E A",
       "notes": [
         {
@@ -319,7 +319,7 @@
       "label": "Violin tuner",
       "title": "Violin tuner: G D A E, with A at 440 to 442 Hz — Afinora",
       "description": "Tune your violin with your phone: G D A E in fifths, with A at 440, 441 or 442 Hz to match your orchestra. Also AEAE and GDGD for fiddle tunes.",
-      "lead": "A violin is tuned in fifths, G D A E, and the A sets the rest. In Afinora you can put that A at 440, 441 or 442 Hz, or at any of its six references, to match the people you play with.",
+      "lead": "A violin is tuned in fifths, G D A E, and the A sets the rest. In Afinora you can put that A at 440, 441 or 442 Hz, or at any of its six references, to match the people you play with. A full-size 4/4 violin and the smaller 3/4 and 1/2 sizes all tune the same.",
       "standardHeading": "Standard violin tuning: G D A E",
       "notes": [
         {
