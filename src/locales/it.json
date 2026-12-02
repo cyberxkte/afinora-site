@@ -147,6 +147,94 @@
       }
     ]
   },
+  "terms": {
+    "title": "Termini d'uso — Afinora",
+    "description": "Le condizioni per usare Afinora: la prova gratuita, la versione gratuita, l'acquisto unico di Pro, i rimborsi tramite il tuo store e chi sviluppa l'app.",
+    "heading": "Termini d'uso di Afinora",
+    "effective": "Data di entrata in vigore: 2 dicembre 2026",
+    "summary": "In breve: Afinora è sviluppata da un singolo sviluppatore indipendente. Puoi usarla gratis, e Pro è un acquisto unico gestito dal tuo store, senza abbonamento. Le tue registrazioni restano tue e restano sul tuo dispositivo. Nulla di quanto segue toglie i diritti che ti riconosce la legge a tutela dei consumatori.",
+    "intro": "Questi termini si applicano all'app Afinora per Android e iOS e a questo sito. Scaricando o usando Afinora li accetti. Si applicano anche le condizioni dello store da cui l'hai scaricata, Google Play o l'App Store di Apple.",
+    "contactHeading": "Contatti",
+    "contactBody": "Per domande su questi termini, scrivi a:",
+    "translationNote": "Questa traduzione è fornita per comodità. In caso di discrepanza, prevale la versione inglese di questi termini.",
+    "sections": [
+      {
+        "heading": "Chi sviluppa Afinora",
+        "paragraphs": [
+          "Afinora è sviluppata e pubblicata da Gian Franco Marmo González, sviluppatore indipendente con sede a Lugano, Svizzera. Puoi scrivermi all'indirizzo indicato in fondo a questa pagina."
+        ]
+      },
+      {
+        "heading": "La tua licenza",
+        "paragraphs": [
+          "Puoi installare e usare Afinora sui dispositivi collegati al tuo account dello store, per la tua pratica personale. Non puoi:"
+        ],
+        "list": [
+          "copiare, rivendere, noleggiare o ridistribuire l'app;",
+          "decodificarla, decompilarla o modificarla, salvo dove la legge lo consenta espressamente;",
+          "usarla in modo contrario alla legge o alle regole del tuo store."
+        ]
+      },
+      {
+        "heading": "Prova gratuita e versione gratuita",
+        "paragraphs": [
+          "Alla prima installazione di Afinora tutte le funzioni sono aperte per cinque giorni. Dopo, la versione gratuita mantiene uno strumento a tua scelta, le scale maggiore e minore, il metronomo completo e cinque registrazioni in Studio, senza limiti di tempo.",
+          "La prova non chiede dati di pagamento e non si trasforma mai da sola in un acquisto."
+        ]
+      },
+      {
+        "heading": "Afinora Pro",
+        "paragraphs": [
+          "Afinora Pro è un acquisto in-app facoltativo e unico. Non è un abbonamento e non ti viene mai addebitato di nuovo.",
+          "Lo store ti mostra il prezzo prima del pagamento e lo stabilisce per il tuo paese, tasse incluse. Il pagamento è gestito interamente da Google Play o dall'App Store di Apple; Afinora non vede mai i tuoi dati di pagamento.",
+          "Pro è collegato al tuo account dello store. Se reinstalli l'app o cambi dispositivo, usa Ripristina acquisto nell'app per sbloccarlo di nuovo."
+        ]
+      },
+      {
+        "heading": "Rimborsi",
+        "paragraphs": [
+          "Gli acquisti avvengono tramite Google Play o l'App Store di Apple, quindi i rimborsi si chiedono a loro e seguono le loro regole. Non posso rimborsare direttamente, ma se qualcosa non funziona scrivimi all'indirizzo qui sotto e ti aiuto."
+        ]
+      },
+      {
+        "heading": "Le tue registrazioni e i tuoi file",
+        "paragraphs": [
+          "Le registrazioni che fai in Studio e le basi che importi restano sul tuo dispositivo e rimangono tue. Non le ricevo e non rivendico alcun diritto su di esse. Sei responsabile di avere il diritto di usare le basi che importi."
+        ]
+      },
+      {
+        "heading": "Precisione",
+        "paragraphs": [
+          "Afinora è uno strumento di pratica. L'accordatore, il metronomo e il rilevamento di note e tempo cercano di essere precisi, ma il risultato dipende dal tuo dispositivo, dal suo microfono o dalla scheda audio, dal tuo strumento e dall'ambiente, e può essere sbagliato. Non affidarti ad Afinora dove un errore potrebbe causare danni o perdite."
+        ]
+      },
+      {
+        "heading": "Responsabilità",
+        "paragraphs": [
+          "Afinora è fornita così com'è e secondo disponibilità. Nei limiti consentiti dalla legge, non rispondo di danni indiretti o consequenziali, né della perdita di dati salvati sul tuo dispositivo.",
+          "Nulla in questi termini limita la responsabilità che la legge non consente di limitare, come quella per dolo o colpa grave, e nulla pregiudica i diritti inderogabili che hai come consumatore."
+        ]
+      },
+      {
+        "heading": "Privacy",
+        "paragraphs": [
+          "Come l'app tratta i dati è spiegato nell'<a href=\"privacy.html\">Informativa sulla privacy</a>. In breve: nessun account, nessuna pubblicità, nessuna analisi, e il tuo audio non lascia mai il dispositivo a meno che non sia tu a condividerlo."
+        ]
+      },
+      {
+        "heading": "Modifiche",
+        "paragraphs": [
+          "Afinora e questi termini possono cambiare con l'evolversi dell'app. La versione in vigore è sempre pubblicata in questa pagina con la sua data di entrata in vigore, e si applica da quella data."
+        ]
+      },
+      {
+        "heading": "Legge applicabile",
+        "paragraphs": [
+          "Questi termini sono regolati dal diritto svizzero. Se sei un consumatore, mantieni la tutela delle norme inderogabili del paese in cui vivi e puoi rivolgerti ai tribunali di quel paese."
+        ]
+      }
+    ]
+  },
   "nav": {
     "skip": "Vai al contenuto",
     "language": "Cambia lingua",
@@ -154,6 +242,7 @@
     "home": "Home",
     "support": "Assistenza",
     "privacy": "Privacy",
+    "terms": "Termini",
     "technique": "Allenamento tecnico",
     "tuner": "Accordatore",
     "metronome": "Metronomo",

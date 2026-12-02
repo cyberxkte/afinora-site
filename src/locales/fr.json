@@ -147,6 +147,94 @@
       }
     ]
   },
+  "terms": {
+    "title": "Conditions d'utilisation — Afinora",
+    "description": "Les conditions d'utilisation d'Afinora : l'essai gratuit, la version gratuite, l'achat unique de Pro, les remboursements via votre store et qui développe l'app.",
+    "heading": "Conditions d'utilisation d'Afinora",
+    "effective": "Date d'entrée en vigueur : 2 décembre 2026",
+    "summary": "En bref : Afinora est développée par un seul développeur indépendant. Vous pouvez l'utiliser gratuitement, et Pro est un achat unique géré par votre store, sans abonnement. Vos enregistrements restent les vôtres et restent sur votre appareil. Rien ici ne vous retire les droits que vous donne le droit de la consommation.",
+    "intro": "Ces conditions s'appliquent à l'app Afinora pour Android et iOS et à ce site. En téléchargeant ou en utilisant Afinora, vous les acceptez. Les conditions du store depuis lequel vous l'avez téléchargée, Google Play ou l'App Store d'Apple, s'appliquent également.",
+    "contactHeading": "Contact",
+    "contactBody": "Pour toute question sur ces conditions, écrivez à :",
+    "translationNote": "Cette traduction est fournie par commodité. En cas de divergence, la version anglaise de ces conditions fait foi.",
+    "sections": [
+      {
+        "heading": "Qui développe Afinora",
+        "paragraphs": [
+          "Afinora est développée et publiée par Gian Franco Marmo González, développeur indépendant établi à Lugano, en Suisse. Vous pouvez m'écrire à l'adresse indiquée en bas de cette page."
+        ]
+      },
+      {
+        "heading": "Votre licence",
+        "paragraphs": [
+          "Vous pouvez installer et utiliser Afinora sur les appareils liés à votre compte du store, pour votre propre pratique. Vous ne pouvez pas :"
+        ],
+        "list": [
+          "copier, revendre, louer ou redistribuer l'app ;",
+          "la désassembler, la décompiler ou la modifier, sauf là où la loi l'autorise expressément ;",
+          "l'utiliser d'une manière contraire à la loi ou aux règles de votre store."
+        ]
+      },
+      {
+        "heading": "Essai gratuit et version gratuite",
+        "paragraphs": [
+          "À la première installation d'Afinora, toutes les fonctions sont ouvertes pendant cinq jours. Ensuite, la version gratuite conserve un instrument de votre choix, les gammes majeure et mineure, le métronome complet et cinq enregistrements Studio, sans limite de durée.",
+          "L'essai ne demande aucune information de paiement et ne se transforme jamais tout seul en achat."
+        ]
+      },
+      {
+        "heading": "Afinora Pro",
+        "paragraphs": [
+          "Afinora Pro est un achat intégré facultatif et unique. Ce n'est pas un abonnement et vous n'êtes jamais débité une seconde fois.",
+          "Le store vous affiche le prix avant le paiement et le fixe pour votre pays, taxes comprises. Le paiement est entièrement traité par Google Play ou l'App Store d'Apple ; Afinora ne voit jamais vos informations de paiement.",
+          "Pro est lié à votre compte du store. Si vous réinstallez l'app ou changez d'appareil, utilisez Restaurer l'achat dans l'app pour le débloquer à nouveau."
+        ]
+      },
+      {
+        "heading": "Remboursements",
+        "paragraphs": [
+          "Les achats se font via Google Play ou l'App Store d'Apple : les remboursements se demandent donc auprès d'eux et suivent leurs règles. Je ne peux pas rembourser directement, mais si quelque chose ne fonctionne pas, écrivez à l'adresse ci-dessous et je vous aiderai."
+        ]
+      },
+      {
+        "heading": "Vos enregistrements et fichiers",
+        "paragraphs": [
+          "Les enregistrements que vous faites dans Studio et les pistes que vous importez restent sur votre appareil et vous appartiennent. Je ne les reçois pas et ne revendique aucun droit sur eux. Il vous appartient d'avoir le droit d'utiliser les pistes que vous importez."
+        ]
+      },
+      {
+        "heading": "Précision",
+        "paragraphs": [
+          "Afinora est un outil d'entraînement. L'accordeur, le métronome et la détection des notes et du rythme visent la précision, mais le résultat dépend de votre appareil, de son micro ou de votre interface audio, de votre instrument et de la pièce, et il peut être faux. Ne vous fiez pas à Afinora là où une erreur pourrait causer un dommage ou une perte."
+        ]
+      },
+      {
+        "heading": "Responsabilité",
+        "paragraphs": [
+          "Afinora est fournie en l'état et selon sa disponibilité. Dans la mesure permise par la loi, je ne suis pas responsable des dommages indirects ou consécutifs, ni de la perte de données enregistrées sur votre appareil.",
+          "Rien dans ces conditions ne limite une responsabilité que la loi interdit de limiter, comme en cas de faute intentionnelle ou de négligence grave, et rien n'affecte les droits impératifs dont vous disposez en tant que consommateur."
+        ]
+      },
+      {
+        "heading": "Confidentialité",
+        "paragraphs": [
+          "La manière dont l'app traite les données est expliquée dans la <a href=\"privacy.html\">Politique de confidentialité</a>. En bref : pas de compte, pas de publicité, pas de statistiques, et votre audio ne quitte jamais l'appareil, sauf si vous le partagez vous-même."
+        ]
+      },
+      {
+        "heading": "Modifications",
+        "paragraphs": [
+          "Afinora et ces conditions peuvent évoluer avec l'app. La version en vigueur est toujours publiée sur cette page avec sa date d'entrée en vigueur, et elle s'applique à partir de cette date."
+        ]
+      },
+      {
+        "heading": "Droit applicable",
+        "paragraphs": [
+          "Ces conditions sont régies par le droit suisse. Si vous êtes un consommateur, vous conservez la protection des règles impératives du pays où vous résidez et vous pouvez saisir les tribunaux de ce pays."
+        ]
+      }
+    ]
+  },
   "nav": {
     "skip": "Aller au contenu",
     "language": "Changer de langue",
@@ -154,6 +242,7 @@
     "home": "Accueil",
     "support": "Assistance",
     "privacy": "Confidentialité",
+    "terms": "Conditions",
     "technique": "Entraînement technique",
     "tuner": "Accordeur",
     "metronome": "Métronome",

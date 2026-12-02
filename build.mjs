@@ -22,6 +22,7 @@ import { SITE, pageUrl } from './src/layout.mjs';
 import landing from './src/templates/landing.mjs';
 import support from './src/templates/support.mjs';
 import privacy from './src/templates/privacy.mjs';
+import terms from './src/templates/terms.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = ROOT;
@@ -49,7 +50,7 @@ const LANG_NAMES = {
   ru: 'Русский',
 };
 
-const TEMPLATES = { index: landing, support, privacy };
+const TEMPLATES = { index: landing, support, privacy, terms };
 
 /**
  * Look a key up by dotted path.

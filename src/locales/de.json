@@ -147,6 +147,94 @@
       }
     ]
   },
+  "terms": {
+    "title": "Nutzungsbedingungen — Afinora",
+    "description": "Die Bedingungen für die Nutzung von Afinora: die kostenlose Testphase, die Gratisversion, der einmalige Pro-Kauf, Erstattungen über deinen Store und wer die App entwickelt.",
+    "heading": "Nutzungsbedingungen von Afinora",
+    "effective": "Gültig ab: 2. Dezember 2026",
+    "summary": "Kurz gesagt: Afinora wird von einem einzelnen unabhängigen Entwickler gemacht. Du kannst die App kostenlos nutzen, und Pro ist ein einmaliger Kauf über deinen App Store, ohne Abo. Deine Aufnahmen gehören dir und bleiben auf deinem Gerät. Nichts hier nimmt dir die Rechte, die dir das Verbraucherrecht gibt.",
+    "intro": "Diese Bedingungen gelten für die App Afinora für Android und iOS und für diese Website. Mit dem Herunterladen oder Nutzen von Afinora akzeptierst du sie. Zusätzlich gelten die Bedingungen des Stores, aus dem du die App geladen hast, also Google Play oder der App Store von Apple.",
+    "contactHeading": "Kontakt",
+    "contactBody": "Bei Fragen zu diesen Bedingungen schreib an:",
+    "translationNote": "Diese Übersetzung dient nur der Bequemlichkeit. Bei Abweichungen gilt die englische Fassung dieser Bedingungen.",
+    "sections": [
+      {
+        "heading": "Wer Afinora macht",
+        "paragraphs": [
+          "Afinora wird von Gian Franco Marmo González entwickelt und veröffentlicht, einem unabhängigen Entwickler mit Sitz in Lugano, Schweiz. Du erreichst mich unter der Adresse am Ende dieser Seite."
+        ]
+      },
+      {
+        "heading": "Deine Lizenz",
+        "paragraphs": [
+          "Du darfst Afinora auf den Geräten installieren und nutzen, die mit deinem Store-Konto verbunden sind, für dein eigenes Üben. Nicht erlaubt ist:"
+        ],
+        "list": [
+          "die App zu kopieren, weiterzuverkaufen, zu vermieten oder weiterzuverbreiten;",
+          "sie zurückzuentwickeln, zu dekompilieren oder zu verändern, außer wo das Gesetz es ausdrücklich erlaubt;",
+          "sie so zu nutzen, dass gegen das Gesetz oder die Regeln deines App Stores verstoßen wird."
+        ]
+      },
+      {
+        "heading": "Testphase und Gratisversion",
+        "paragraphs": [
+          "Nach der ersten Installation sind alle Funktionen von Afinora fünf Tage lang offen. Danach behält die Gratisversion ein Instrument deiner Wahl, die Dur- und Molltonleiter, das komplette Metronom und fünf Studio-Aufnahmen, ohne zeitliche Begrenzung.",
+          "Die Testphase verlangt keine Zahlungsdaten und wird nie von selbst zu einem Kauf."
+        ]
+      },
+      {
+        "heading": "Afinora Pro",
+        "paragraphs": [
+          "Afinora Pro ist ein freiwilliger, einmaliger In-App-Kauf. Es ist kein Abo, und es wird dir nie erneut etwas berechnet.",
+          "Der Store zeigt dir den Preis vor der Zahlung und legt ihn für dein Land fest, inklusive Steuern. Die Zahlung wickelt vollständig Google Play oder der App Store von Apple ab; Afinora sieht deine Zahlungsdaten nie.",
+          "Pro ist an dein Store-Konto gebunden. Wenn du die App neu installierst oder das Gerät wechselst, nutze in der App Kauf wiederherstellen, um es wieder freizuschalten."
+        ]
+      },
+      {
+        "heading": "Erstattungen",
+        "paragraphs": [
+          "Käufe laufen über Google Play oder den App Store von Apple, deshalb werden Erstattungen dort beantragt und folgen deren Regeln. Ich kann nicht direkt erstatten, aber wenn etwas nicht funktioniert, schreib an die Adresse unten und ich helfe dir."
+        ]
+      },
+      {
+        "heading": "Deine Aufnahmen und Dateien",
+        "paragraphs": [
+          "Aufnahmen, die du im Studio machst, und Begleittracks, die du importierst, bleiben auf deinem Gerät und gehören dir. Ich erhalte sie nicht und beanspruche keine Rechte daran. Du bist dafür verantwortlich, die Rechte an den Tracks zu haben, die du importierst."
+        ]
+      },
+      {
+        "heading": "Genauigkeit",
+        "paragraphs": [
+          "Afinora ist ein Übungswerkzeug. Stimmgerät, Metronom und die Erkennung von Tönen und Timing sollen genau sein, aber das Ergebnis hängt von deinem Gerät, seinem Mikrofon oder Audio-Interface, deinem Instrument und dem Raum ab und kann falsch sein. Verlass dich nicht auf Afinora, wo ein Fehler Schaden oder Verluste verursachen könnte."
+        ]
+      },
+      {
+        "heading": "Haftung",
+        "paragraphs": [
+          "Afinora wird so bereitgestellt, wie es ist und wie es verfügbar ist. Soweit gesetzlich zulässig, hafte ich nicht für indirekte Schäden oder Folgeschäden und nicht für den Verlust von Daten auf deinem Gerät.",
+          "Nichts in diesen Bedingungen beschränkt eine Haftung, die gesetzlich nicht beschränkt werden darf, etwa bei Vorsatz oder grober Fahrlässigkeit, und nichts hier berührt die zwingenden Rechte, die du als Verbraucher hast."
+        ]
+      },
+      {
+        "heading": "Datenschutz",
+        "paragraphs": [
+          "Wie die App mit Daten umgeht, steht in der <a href=\"privacy.html\">Datenschutzerklärung</a>. Kurz gesagt: kein Konto, keine Werbung, keine Analyse, und dein Audio verlässt das Gerät nie, außer du teilst es selbst."
+        ]
+      },
+      {
+        "heading": "Änderungen",
+        "paragraphs": [
+          "Afinora und diese Bedingungen können sich mit der App weiterentwickeln. Die aktuelle Fassung steht immer auf dieser Seite mit ihrem Gültigkeitsdatum und gilt ab diesem Datum."
+        ]
+      },
+      {
+        "heading": "Anwendbares Recht",
+        "paragraphs": [
+          "Diese Bedingungen unterliegen schweizerischem Recht. Als Verbraucher behältst du den Schutz der zwingenden Vorschriften des Landes, in dem du lebst, und kannst dort vor Gericht gehen."
+        ]
+      }
+    ]
+  },
   "nav": {
     "skip": "Zum Inhalt springen",
     "language": "Sprache wechseln",
@@ -154,6 +242,7 @@
     "home": "Start",
     "support": "Hilfe",
     "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
     "technique": "Techniktraining",
     "tuner": "Stimmgerät",
     "metronome": "Metronom",

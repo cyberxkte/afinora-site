@@ -308,6 +308,7 @@ function footer({ lang, page, t, langs, langNames }) {
         <ul>
           <li><a href="${rel(lang, page, 'support')}">${esc(t('nav.support'))}</a></li>
           <li><a href="${rel(lang, page, 'privacy')}">${esc(t('nav.privacy'))}</a></li>
+          <li><a href="${rel(lang, page, 'terms')}">${esc(t('nav.terms'))}</a></li>
           ${otherLangs}
         </ul>
       </div>
