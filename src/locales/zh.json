@@ -1,10 +1,10 @@
 {
   "index": {
-    "title": "Afinora — 弦乐器的吉他调音器、节拍器与技巧训练",
+    "title": "Afinora - 弦乐器的吉他调音器、节拍器与技巧训练",
     "description": "适用于吉他、贝斯、尤克里里、委内瑞拉四弦琴、小提琴等的调音器。节拍器、画在你指板上的音阶，以及为每个音评分的训练。无需账号，没有广告。"
   },
   "support": {
-    "title": "支持 — Afinora",
+    "title": "支持 - Afinora",
     "description": "Afinora 帮助：检测不到声音、音高跳动、参考音不对、技巧训练听不到电吉他、恢复 Pro 购买，以及录音室的录音保存在哪里。",
     "heading": "如果声音不对劲",
     "intro": "调音器出问题，几乎都出在送进来的信号上，而不是调音器本身。以下是我们反复遇到的情况，以及各自的处理办法。",
@@ -45,7 +45,7 @@
     ]
   },
   "privacy": {
-    "title": "隐私政策 — Afinora",
+    "title": "隐私政策 - Afinora",
     "description": "Afinora 没有账号、没有广告、没有分析。用于调音和训练的音频在设备上分析，绝不上传。本政策具体说明应用如何处理数据。",
     "heading": "Afinora 隐私政策",
     "effective": "生效日期：2026 年 8 月 30 日",
@@ -149,7 +149,7 @@
     ]
   },
   "terms": {
-    "title": "使用条款 — Afinora",
+    "title": "使用条款 - Afinora",
     "description": "使用 Afinora 的条款：免费试用、免费版、Pro 一次性购买、通过应用商店退款，以及应用由谁开发。",
     "heading": "Afinora 使用条款",
     "effective": "生效日期：2026年12月2日",
@@ -237,7 +237,7 @@
     ]
   },
   "notFound": {
-    "title": "找不到页面 — Afinora",
+    "title": "找不到页面 - Afinora",
     "heading": "此页面不存在",
     "body": "地址可能输入有误，或者页面已被移动。应用的全部介绍都在首页。",
     "home": "前往首页"
@@ -270,7 +270,7 @@
     "guitar": {
       "label": "吉他调音器",
       "heading": "在线吉他调音器",
-      "title": "在线吉他调音器：标准调弦、Drop D、DADGAD — Afinora",
+      "title": "在线吉他调音器：标准调弦、Drop D、DADGAD - Afinora",
       "description": "在浏览器里用麦克风免费在线调吉他：E A D G B E 标准调弦。应用里还有 Drop D、DADGAD 和你自己创建的调弦。无需账号，没有广告。",
       "lead": "Afinora 通过手机麦克风听你的吉他，逐弦告诉你离目标音差多少音分。标准调弦、Drop D、DADGAD、各种开放调弦，或者你自己创建的调弦，都可以。",
       "standardHeading": "吉他标准调弦：E A D G B E",
@@ -306,7 +306,7 @@
     },
     "bass": {
       "label": "贝斯调音器",
-      "title": "贝斯调音器：四弦、五弦，低至 B0 — Afinora",
+      "title": "贝斯调音器：四弦、五弦，低至 B0 - Afinora",
       "description": "用手机给四弦或五弦贝斯调音：E A D G、低音 B、Drop D、降 E 标准和 D 标准。Afinora 读取的是基音，而不是泛音。",
       "lead": "贝斯的低音 E 是 41 Hz，五弦贝斯的低音 B 是 31 Hz。Afinora 会一直读到这些基音，而不是从泛音去推算；在贝斯这样偏硬的弦上，泛音会略微偏高。",
       "standardHeading": "贝斯标准调弦：E A D G",
@@ -338,7 +338,7 @@
     },
     "ukulele": {
       "label": "尤克里里调音器",
-      "title": "尤克里里调音器：G C E A 与低音 G — Afinora",
+      "title": "尤克里里调音器：G C E A 与低音 G - Afinora",
       "description": "用手机给各种尺寸的尤克里里调音：G C E A（高音 G 或低音 G）、Baritone 调弦和 D 调弦。没有广告。",
       "lead": "尤克里里的标准调弦是 G C E A，其中 G 弦比旁边的 C 弦还要高。Soprano、Concert 和 Tenor 尺寸的尤克里里都这样调弦。Afinora 知道这一点，另外还有低音 G、Baritone 和 D 调弦。",
       "standardHeading": "尤克里里标准调弦：G C E A",
@@ -370,7 +370,7 @@
     },
     "violin": {
       "label": "小提琴调音器",
-      "title": "小提琴调音器：G D A E，A 可设 440–442 Hz — Afinora",
+      "title": "小提琴调音器：G D A E，A 可设 440–442 Hz - Afinora",
       "description": "用手机给小提琴调音：G D A E 五度定弦，A 可按你的乐团设为 440、441 或 442 Hz。还有民间音乐常用的 AEAE 和 GDGD。",
       "lead": "小提琴按五度定弦，G D A E，其余各弦都以 A 为准。在 Afinora 里，你可以把这个 A 设为 440、441 或 442 Hz，或者六个基准音高中的任意一个，好与一起演奏的人保持一致。4/4 的小提琴和 3/4、1/2 等小尺寸的琴，调弦方法都一样。",
       "standardHeading": "小提琴标准定弦：G D A E",
@@ -402,7 +402,7 @@
     },
     "cuatro": {
       "label": "委内瑞拉四弦琴调音器",
-      "title": "委内瑞拉四弦琴调音器：A D F♯ B — Afinora",
+      "title": "委内瑞拉四弦琴调音器：A D F♯ B - Afinora",
       "description": "用手机给委内瑞拉四弦琴（cuatro）调音：A D F♯ B，也就是“cam-bur-pin-tón”，一弦低一个八度。Afinora 把每根弦读到音分。",
       "lead": "委内瑞拉四弦琴的调弦是 A D F♯ B，很多人是唱着“cam-bur-pin-tón”学会这几个音的。一弦 B 比旁边的 F♯ 还低，Afinora 就在那里等它。",
       "standardHeading": "委内瑞拉四弦琴调弦：A D F♯ B",
@@ -434,7 +434,7 @@
     },
     "sevenString": {
       "label": "七弦吉他调音器",
-      "title": "七弦吉他调音器：B 标准调弦与 Drop A — Afinora",
+      "title": "七弦吉他调音器：B 标准调弦与 Drop A - Afinora",
       "description": "用手机给七弦吉他调音：B E A D G B E 标准调弦，或者适合低音 riff 的 Drop A。每根弦精确到音分。无需账号，没有广告。",
       "lead": "七弦吉他就是在普通吉他的下面多加一根低音 B，频率是 62 Hz。Afinora 知道有这第七根弦，也知道它低到哪里，B 标准和 Drop A 都支持。",
       "standardHeading": "七弦吉他标准调弦：B E A D G B E",
@@ -466,7 +466,7 @@
     },
     "viola": {
       "label": "中提琴调音器",
-      "title": "中提琴调音器：C G D A，A 可设 440–442 Hz — Afinora",
+      "title": "中提琴调音器：C G D A，A 可设 440–442 Hz - Afinora",
       "description": "用手机给中提琴调音：C G D A 五度定弦，A 可按你的乐团设为 440、441 或 442 Hz，还有适合巴洛克音高的降半音定弦。",
       "lead": "中提琴按五度定弦，C G D A：也就是小提琴较低的三根弦，下面再加一根 C。在 Afinora 里，你可以把 A 设为 440、441 或 442 Hz，或者六个基准音高中的任意一个，好与一起演奏的人保持一致。",
       "standardHeading": "中提琴标准定弦：C G D A",
@@ -498,7 +498,7 @@
     },
     "cello": {
       "label": "大提琴调音器",
-      "title": "大提琴调音器：C G D A，低至 C2 — Afinora",
+      "title": "大提琴调音器：C G D A，低至 C2 - Afinora",
       "description": "用手机给大提琴调音：C G D A 五度定弦，从 65 Hz 的低音 C 开始，A 可设为 440、441 或 442 Hz。还有适合巴洛克音高的降半音定弦。",
       "lead": "大提琴的定弦是 C G D A，和中提琴是同样的音，只是低一个八度，最低的 C 是 65 Hz。Afinora 会一直读到这个基音，A 也可以按你的乐团设为 440、441 或 442 Hz。",
       "standardHeading": "大提琴标准定弦：C G D A",
@@ -530,7 +530,7 @@
     },
     "mandolin": {
       "label": "曼陀林调音器",
-      "title": "曼陀林调音器：G D A E，成对的弦逐根调 — Afinora",
+      "title": "曼陀林调音器：G D A E，成对的弦逐根调 - Afinora",
       "description": "用手机给曼陀林调音：G D A E，四对同音的弦，另有 Open G 和低一个全音的 Cajun 调弦。每根弦精确到音分。",
       "lead": "曼陀林有八根弦、四个音：G D A E，和小提琴一样，每个音都由两根调成同音的弦组成。Afinora 一次读一对弦中的一根，告诉你它离目标音差多少音分。",
       "standardHeading": "曼陀林标准调弦：G D A E",
@@ -562,7 +562,7 @@
     },
     "banjo": {
       "label": "班卓琴调音器",
-      "title": "班卓琴调音器：五弦 Open G 与 Double C — Afinora",
+      "title": "班卓琴调音器：五弦 Open G 与 Double C - Afinora",
       "description": "用手机给五弦班卓琴调音：Open G（G D G B D），短的五弦音最高；另有 Double C。Afinora 把每根弦读到音分。",
       "lead": "五弦班卓琴的 Open G 调弦是 G D G B D，那根短的五弦是五根里最高的，是比其他弦都高的 G。Afinora 就在那里等它，另外还带有 Double C。",
       "standardHeading": "班卓琴 Open G 调弦：G D G B D",

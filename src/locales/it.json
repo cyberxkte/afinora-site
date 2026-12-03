@@ -1,10 +1,10 @@
 {
   "index": {
-    "title": "Afinora — Accordatore per chitarra, metronomo e allenamento",
+    "title": "Afinora - Accordatore per chitarra, metronomo e allenamento",
     "description": "Accordatore per chitarra, basso, ukulele, cuatro venezuelano, violino e altri. Metronomo, scale sul tuo manico e allenamento che valuta ogni nota. Senza account."
   },
   "support": {
-    "title": "Assistenza — Afinora",
+    "title": "Assistenza - Afinora",
     "description": "Aiuto con Afinora: non rileva suono, la nota salta, il tono di riferimento non è quello atteso, l'allenamento tecnico non sente la chitarra elettrica, ripristinare l'acquisto Pro e dove finiscono le registrazioni di Studio.",
     "heading": "Se qualcosa non suona come dovrebbe",
     "intro": "Quasi tutto quello che non va in un accordatore è il segnale che gli arriva, non l’accordatore. Questi sono i casi che vediamo in continuazione, e cosa fare in ognuno.",
@@ -45,7 +45,7 @@
     ]
   },
   "privacy": {
-    "title": "Informativa sulla privacy — Afinora",
+    "title": "Informativa sulla privacy - Afinora",
     "description": "Afinora non ha account, né pubblicità, né analisi. L'audio usato per accordare e allenarsi viene analizzato sul dispositivo e non viene mai caricato. Questa informativa spiega esattamente come l'app tratta i dati.",
     "heading": "Informativa sulla privacy di Afinora",
     "effective": "Data di entrata in vigore: 30 agosto 2026",
@@ -149,7 +149,7 @@
     ]
   },
   "terms": {
-    "title": "Termini d'uso — Afinora",
+    "title": "Termini d'uso - Afinora",
     "description": "Le condizioni per usare Afinora: la prova gratuita, la versione gratuita, l'acquisto unico di Pro, i rimborsi tramite il tuo store e chi sviluppa l'app.",
     "heading": "Termini d'uso di Afinora",
     "effective": "Data di entrata in vigore: 2 dicembre 2026",
@@ -237,7 +237,7 @@
     ]
   },
   "notFound": {
-    "title": "Pagina non trovata — Afinora",
+    "title": "Pagina non trovata - Afinora",
     "heading": "Questa pagina non esiste",
     "body": "L'indirizzo potrebbe essere sbagliato, oppure la pagina è stata spostata. Nella home trovi tutto sull'app.",
     "home": "Vai alla home"
@@ -270,7 +270,7 @@
     "guitar": {
       "label": "Accordatore chitarra",
       "heading": "Accordatore chitarra online",
-      "title": "Accordatore chitarra online: standard, Drop D — Afinora",
+      "title": "Accordatore chitarra online: standard, Drop D - Afinora",
       "description": "Accorda la chitarra online e gratis, nel browser con il microfono: Mi La Re Sol Si Mi. Nell'app, Drop D, DADGAD e le tue accordature. Senza account né pubblicità.",
       "lead": "Afinora ascolta la tua chitarra dal microfono del telefono e ti dice, corda per corda, a quanti cent sei dalla nota. Accordatura standard, Drop D, DADGAD, le aperte o una creata da te.",
       "standardHeading": "Accordatura standard della chitarra: Mi La Re Sol Si Mi",
@@ -306,7 +306,7 @@
     },
     "bass": {
       "label": "Accordatore basso",
-      "title": "Accordatore basso a 4 e 5 corde, con Si grave — Afinora",
+      "title": "Accordatore basso a 4 e 5 corde, con Si grave - Afinora",
       "description": "Accorda un basso a 4 o 5 corde con il telefono: Mi La Re Sol, Si grave, Drop D, Mi♭ e Re standard. Afinora legge la fondamentale, non un armonico.",
       "lead": "Il Mi grave di un basso è a 41 Hz, e il Si grave di un cinque corde a 31 Hz. Afinora scende fino a quelle fondamentali invece di ricavarle da un armonico, che su una corda rigida come quella di un basso risulta un po' crescente.",
       "standardHeading": "Accordatura standard del basso: Mi La Re Sol",
@@ -338,7 +338,7 @@
     },
     "ukulele": {
       "label": "Accordatore ukulele",
-      "title": "Accordatore ukulele: Sol Do Mi La e Sol basso — Afinora",
+      "title": "Accordatore ukulele: Sol Do Mi La e Sol basso - Afinora",
       "description": "Accorda un ukulele soprano, concerto, tenore o baritono con il telefono: Sol Do Mi La con Sol alto o basso, baritono e accordatura in Re. Senza pubblicità.",
       "lead": "L'accordatura standard dell'ukulele è Sol Do Mi La, con la corda del Sol più acuta del Do che ha accanto. Soprano, concerto e tenore si accordano allo stesso modo. Afinora lo sa, e ha anche il Sol basso, il baritono e l'accordatura in Re.",
       "standardHeading": "Accordatura standard dell'ukulele: Sol Do Mi La",
@@ -370,7 +370,7 @@
     },
     "violin": {
       "label": "Accordatore violino",
-      "title": "Accordatore violino: Sol Re La Mi, La a 440-442 — Afinora",
+      "title": "Accordatore violino: Sol Re La Mi, La a 440-442 - Afinora",
       "description": "Accorda il violino con il telefono: Sol Re La Mi per quinte, con il La a 440, 441 o 442 Hz come la tua orchestra. Anche AEAE e GDGD per la musica popolare.",
       "lead": "Il violino si accorda per quinte, Sol Re La Mi, e il La decide per le altre. In Afinora puoi mettere quel La a 440, 441 o 442 Hz, o su una qualsiasi delle sue sei frequenze di riferimento, per andare d'accordo con chi suona con te. Il violino 4/4 e le misure piccole, 3/4 o 1/2, si accordano allo stesso modo.",
       "standardHeading": "Accordatura standard del violino: Sol Re La Mi",
@@ -402,7 +402,7 @@
     },
     "cuatro": {
       "label": "Accordatore cuatro venezuelano",
-      "title": "Accordatore cuatro venezuelano: La Re Fa♯ Si — Afinora",
+      "title": "Accordatore cuatro venezuelano: La Re Fa♯ Si - Afinora",
       "description": "Accorda il cuatro venezuelano con il telefono: La Re Fa♯ Si, il «cam-bur-pin-tón», con la prima corda un'ottava sotto. Afinora legge ogni corda al cent.",
       "lead": "Il cuatro venezuelano si accorda La Re Fa♯ Si, le note che tanti hanno imparato cantando «cam-bur-pin-tón». La prima corda, il Si, suona più grave del Fa♯ che ha accanto, e Afinora se l'aspetta lì.",
       "standardHeading": "Accordatura del cuatro venezuelano: La Re Fa♯ Si",
@@ -434,7 +434,7 @@
     },
     "sevenString": {
       "label": "Accordatore chitarra 7 corde",
-      "title": "Accordatore chitarra 7 corde: Si standard e Drop A — Afinora",
+      "title": "Accordatore chitarra 7 corde: Si standard e Drop A - Afinora",
       "description": "Accorda una chitarra a sette corde con il telefono: Si Mi La Re Sol Si Mi, oppure Drop A per i riff più gravi. Legge ogni corda al cent. Senza account né pubblicità.",
       "lead": "Una sette corde è una chitarra normale con un Si grave aggiunto sotto, a 62 Hz. Afinora sa che quella settima corda c'è e fin dove scende, in Si standard e in Drop A.",
       "standardHeading": "Accordatura standard a sette corde: Si Mi La Re Sol Si Mi",
@@ -466,7 +466,7 @@
     },
     "viola": {
       "label": "Accordatore viola",
-      "title": "Accordatore viola: Do Sol Re La, La a 440-442 — Afinora",
+      "title": "Accordatore viola: Do Sol Re La, La a 440-442 - Afinora",
       "description": "Accorda la viola con il telefono: Do Sol Re La per quinte, con il La a 440, 441 o 442 Hz come la tua orchestra, e un semitono sotto per il diapason barocco.",
       "lead": "La viola si accorda per quinte, Do Sol Re La: le tre corde gravi del violino con un Do aggiunto sotto. In Afinora puoi mettere il La a 440, 441 o 442 Hz, o su una qualsiasi delle sue sei frequenze di riferimento, per andare d'accordo con chi suona con te.",
       "standardHeading": "Accordatura standard della viola: Do Sol Re La",
@@ -498,7 +498,7 @@
     },
     "cello": {
       "label": "Accordatore violoncello",
-      "title": "Accordatore violoncello: Do Sol Re La per quinte — Afinora",
+      "title": "Accordatore violoncello: Do Sol Re La per quinte - Afinora",
       "description": "Accorda il violoncello con il telefono: Do Sol Re La per quinte, dal Do grave a 65 Hz, con il La a 440, 441 o 442 Hz. Anche un semitono sotto.",
       "lead": "Il violoncello si accorda Do Sol Re La, le stesse note della viola un'ottava sotto, con il Do grave a 65 Hz. Afinora scende fino a quella fondamentale e ti lascia mettere il La a 440, 441 o 442 Hz, come la tua orchestra.",
       "standardHeading": "Accordatura standard del violoncello: Do Sol Re La",
@@ -530,7 +530,7 @@
     },
     "mandolin": {
       "label": "Accordatore mandolino",
-      "title": "Accordatore mandolino: Sol Re La Mi a coppie — Afinora",
+      "title": "Accordatore mandolino: Sol Re La Mi a coppie - Afinora",
       "description": "Accorda un mandolino con il telefono: Sol Re La Mi, quattro coppie di corde all'unisono, più Open G e l'accordatura cajun, un tono sotto. Ogni corda al cent.",
       "lead": "Un mandolino ha otto corde e quattro note: Sol Re La Mi, quelle del violino, ognuna raddoppiata da una seconda corda all'unisono. Afinora legge una corda della coppia alla volta e ti dice a quanti cent è dalla nota.",
       "standardHeading": "Accordatura standard del mandolino: Sol Re La Mi",
@@ -562,7 +562,7 @@
     },
     "banjo": {
       "label": "Accordatore banjo",
-      "title": "Accordatore banjo a 5 corde: Open G e Double C — Afinora",
+      "title": "Accordatore banjo a 5 corde: Open G e Double C - Afinora",
       "description": "Accorda un banjo a cinque corde con il telefono: Open G, Sol Re Sol Si Re, con la quinta corda corta in alto, e Double C. Afinora legge ogni corda al cent.",
       "lead": "Un banjo a cinque corde in Open G si accorda Sol Re Sol Si Re, e la quinta corda, quella corta, è la più acuta delle cinque: un Sol sopra tutte le altre. Afinora se l'aspetta lì, e ha anche il Double C.",
       "standardHeading": "Accordatura Open G del banjo: Sol Re Sol Si Re",
