@@ -307,7 +307,7 @@
     "bass": {
       "label": "Afinador de bajo",
       "title": "Afinador de bajo de 4 y 5 cuerdas, con Si grave - Afinora",
-      "description": "Afina un bajo de 4 o 5 cuerdas con el teléfono: Mi La Re Sol, Si grave, Drop D, Mi♭ y Re estándar. Afinora lee la fundamental, no un armónico.",
+      "description": "Afina un bajo de 4 o 5 cuerdas con el teléfono, gratis en Mi La Re Sol estándar. Si grave, Drop D, Mi♭ y Re estándar, con Pro. Lee la fundamental.",
       "lead": "El Mi grave de un bajo está en 41 Hz, y el Si grave de uno de cinco cuerdas, en 31 Hz. Afinora baja hasta esas fundamentales en vez de deducirlas de un armónico, que en una cuerda tan rígida como la de un bajo sale un poco alto.",
       "standardHeading": "Afinación estándar del bajo: Mi La Re Sol",
       "notes": [
@@ -339,7 +339,7 @@
     "ukulele": {
       "label": "Afinador de ukelele",
       "title": "Afinador de ukelele: Sol Do Mi La y Sol grave - Afinora",
-      "description": "Afina un ukelele soprano, concierto, tenor o barítono con el teléfono: Sol Do Mi La con Sol agudo o grave, barítono y afinación en Re. Sin anuncios.",
+      "description": "Afina un ukelele soprano, concierto, tenor o barítono con el teléfono, gratis en Sol Do Mi La estándar. Sol grave, barítono y afinación en Re, con Pro.",
       "lead": "La afinación estándar del ukelele es Sol Do Mi La, con la cuerda de Sol más aguda que la de Do que tiene al lado. El soprano, el concierto y el tenor se afinan igual. Afinora lo sabe, y trae también el Sol grave, el barítono y la afinación en Re.",
       "standardHeading": "Afinación estándar del ukelele: Sol Do Mi La",
       "notes": [
@@ -371,7 +371,7 @@
     "violin": {
       "label": "Afinador de violín",
       "title": "Afinador de violín: Sol Re La Mi, con La a 440-442 - Afinora",
-      "description": "Afina el violín con el teléfono: Sol Re La Mi por quintas, con el La en 440, 441 o 442 Hz según tu orquesta. También AEAE y GDGD para música tradicional.",
+      "description": "Afina el violín con el teléfono, gratis en Sol Re La Mi con el La a 440 Hz. Con Pro, 441 o 442 Hz según tu orquesta, y AEAE y GDGD para música tradicional.",
       "lead": "El violín se afina por quintas, Sol Re La Mi, y el La manda sobre las demás. En Afinora puedes poner ese La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas. El violín 4/4 y los tamaños pequeños, 3/4 o 1/2, se afinan igual.",
       "standardHeading": "Afinación estándar del violín: Sol Re La Mi",
       "notes": [
@@ -403,7 +403,7 @@
     "cuatro": {
       "label": "Afinador de cuatro venezolano",
       "title": "Afinador de cuatro venezolano: La Re Fa♯ Si - Afinora",
-      "description": "Afina el cuatro venezolano con el teléfono: La Re Fa♯ Si, el «cam-bur-pin-tón», con la primera cuerda una octava abajo. Afinora lee cada cuerda al cent.",
+      "description": "Afina el cuatro venezolano gratis con el teléfono: La Re Fa♯ Si, el «cam-bur-pin-tón», con la primera cuerda una octava abajo. Cada cuerda, al cent.",
       "lead": "El cuatro venezolano, o cuatro llanero, se afina La Re Fa♯ Si, las notas que tanta gente aprendió cantando «cam-bur-pin-tón». La primera cuerda, el Si, suena más grave que el Fa♯ que tiene al lado, y Afinora la espera ahí.",
       "standardHeading": "Afinación del cuatro venezolano: La Re Fa♯ Si",
       "notes": [
@@ -435,7 +435,7 @@
     "sevenString": {
       "label": "Afinador de guitarra de 7 cuerdas",
       "title": "Afinador de guitarra de 7 cuerdas: Si y Drop A - Afinora",
-      "description": "Afina una guitarra de siete cuerdas con el teléfono: Si Mi La Re Sol Si Mi, o Drop A para los riffs graves. Afinora lee cada cuerda al cent. Sin cuenta ni anuncios.",
+      "description": "Afina una guitarra de siete cuerdas con el teléfono, gratis en Si Mi La Re Sol Si Mi estándar. Drop A para los riffs graves, con Pro. Sin anuncios.",
       "lead": "Una guitarra de siete cuerdas es una guitarra normal con un Si grave añadido por debajo, en 62 Hz. Afinora sabe que esa séptima cuerda está ahí y hasta dónde baja, en Si estándar y en Drop A.",
       "standardHeading": "Afinación estándar de siete cuerdas: Si Mi La Re Sol Si Mi",
       "notes": [
@@ -467,7 +467,7 @@
     "viola": {
       "label": "Afinador de viola",
       "title": "Afinador de viola: Do Sol Re La, con La a 440-442 - Afinora",
-      "description": "Afina la viola con el teléfono: Do Sol Re La por quintas, con el La en 440, 441 o 442 Hz según tu orquesta, y medio tono abajo para el diapasón barroco.",
+      "description": "Afina la viola con el teléfono, gratis en Do Sol Re La con el La a 440 Hz. Con Pro, 441 o 442 Hz según tu orquesta y medio tono abajo para el barroco.",
       "lead": "La viola se afina por quintas, Do Sol Re La: las tres cuerdas graves del violín con un Do añadido por debajo. En Afinora puedes poner el La en 440, 441 o 442 Hz, o en cualquiera de sus seis referencias, para ir con la gente con la que tocas.",
       "standardHeading": "Afinación estándar de la viola: Do Sol Re La",
       "notes": [
@@ -499,7 +499,7 @@
     "cello": {
       "label": "Afinador de violonchelo",
       "title": "Afinador de violonchelo: Do Sol Re La por quintas - Afinora",
-      "description": "Afina el violonchelo con el teléfono: Do Sol Re La por quintas, desde el Do grave en 65 Hz, con el La en 440, 441 o 442 Hz. También medio tono abajo.",
+      "description": "Afina el violonchelo con el teléfono, gratis en Do Sol Re La a 440 Hz, desde el Do grave en 65 Hz. Con Pro, 441 o 442 Hz y medio tono abajo para el barroco.",
       "lead": "El violonchelo se afina Do Sol Re La, las mismas notas que la viola una octava más abajo, con el Do grave en 65 Hz. Afinora baja hasta esa fundamental, y te deja poner el La en 440, 441 o 442 Hz para ir con tu orquesta.",
       "standardHeading": "Afinación estándar del violonchelo: Do Sol Re La",
       "notes": [
@@ -531,7 +531,7 @@
     "mandolin": {
       "label": "Afinador de mandolina",
       "title": "Afinador de mandolina: Sol Re La Mi por pares - Afinora",
-      "description": "Afina una mandolina con el teléfono: Sol Re La Mi, cuatro pares de cuerdas al unísono, además de Open G y la afinación cajún, un tono abajo. Cada cuerda, al cent.",
+      "description": "Afina una mandolina con el teléfono, gratis en Sol Re La Mi estándar, cuatro pares al unísono. Open G y la afinación cajún, un tono abajo, con Pro.",
       "lead": "Una mandolina tiene ocho cuerdas y cuatro notas: Sol Re La Mi, las del violín, cada una doblada por una segunda cuerda al unísono. Afinora lee una cuerda del par cada vez y te dice a cuántos cents está de la nota.",
       "standardHeading": "Afinación estándar de la mandolina: Sol Re La Mi",
       "notes": [
@@ -563,7 +563,7 @@
     "banjo": {
       "label": "Afinador de banjo",
       "title": "Afinador de banjo de 5 cuerdas: Open G y Double C - Afinora",
-      "description": "Afina un banjo de cinco cuerdas con el teléfono: Open G, Sol Re Sol Si Re, con la quinta cuerda corta arriba, y Double C. Afinora lee cada cuerda al cent.",
+      "description": "Afina un banjo de cinco cuerdas con el teléfono, gratis en Open G, Sol Re Sol Si Re, con la quinta cuerda corta arriba. Double C, con Pro. Al cent.",
       "lead": "Un banjo de cinco cuerdas en Open G se afina Sol Re Sol Si Re, y la quinta cuerda, la corta, es la más aguda de las cinco: un Sol por encima de todas las demás. Afinora la espera ahí, y trae también Double C.",
       "standardHeading": "Afinación Open G del banjo: Sol Re Sol Si Re",
       "notes": [

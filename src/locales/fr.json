@@ -307,7 +307,7 @@
     "bass": {
       "label": "Accordeur basse",
       "title": "Accordeur basse 4 et 5 cordes, jusqu'au Si grave - Afinora",
-      "description": "Accordez une basse 4 ou 5 cordes avec le téléphone : Mi La Ré Sol, Si grave, Drop D, Mi♭ et Ré standard. Afinora lit la fondamentale, pas un harmonique.",
+      "description": "Accordez une basse 4 ou 5 cordes avec le téléphone, gratuitement en Mi La Ré Sol standard. Si grave, Drop D, Mi♭ et Ré standard avec Pro. Sans pub.",
       "lead": "Le Mi grave d'une basse est à 41 Hz, et le Si grave d'une cinq cordes à 31 Hz. Afinora descend jusqu'à ces fondamentales au lieu de les déduire d'un harmonique, qui sur une corde aussi raide que celle d'une basse sort un peu trop haut.",
       "standardHeading": "Accordage standard de la basse : Mi La Ré Sol",
       "notes": [
@@ -339,7 +339,7 @@
     "ukulele": {
       "label": "Accordeur ukulélé",
       "title": "Accordeur ukulélé : Sol Do Mi La et Sol grave - Afinora",
-      "description": "Accordez un ukulélé soprano, concert, ténor ou baryton avec le téléphone : Sol Do Mi La avec Sol aigu ou grave, baryton et accordage en Ré. Sans pub.",
+      "description": "Accordez un ukulélé soprano, concert, ténor ou baryton avec le téléphone, gratuitement en Sol Do Mi La standard. Sol grave, baryton et Ré avec Pro.",
       "lead": "L'accordage standard du ukulélé est Sol Do Mi La, avec la corde de Sol plus aiguë que le Do d'à côté. Le soprano, le concert et le ténor s'accordent de la même façon. Afinora le sait, et propose aussi le Sol grave, le baryton et l'accordage en Ré.",
       "standardHeading": "Accordage standard du ukulélé : Sol Do Mi La",
       "notes": [
@@ -371,7 +371,7 @@
     "violin": {
       "label": "Accordeur violon",
       "title": "Accordeur violon : Sol Ré La Mi, La à 440-442 - Afinora",
-      "description": "Accordez votre violon avec le téléphone : Sol Ré La Mi en quintes, avec le La à 440, 441 ou 442 Hz selon votre orchestre. Aussi AEAE et GDGD pour le trad.",
+      "description": "Accordez votre violon avec le téléphone, gratuitement en Sol Ré La Mi, La à 440 Hz. Avec Pro, 441 ou 442 Hz selon votre orchestre, plus AEAE et GDGD.",
       "lead": "Le violon s'accorde en quintes, Sol Ré La Mi, et c'est le La qui donne le ton aux autres. Dans Afinora, vous placez ce La à 440, 441 ou 442 Hz, ou sur n'importe laquelle de ses six références, pour être au diapason de ceux avec qui vous jouez. Le violon 4/4 et les petites tailles, 3/4 ou 1/2, s'accordent de la même façon.",
       "standardHeading": "Accordage standard du violon : Sol Ré La Mi",
       "notes": [
@@ -403,7 +403,7 @@
     "cuatro": {
       "label": "Accordeur cuatro vénézuélien",
       "title": "Accordeur cuatro vénézuélien : La Ré Fa♯ Si - Afinora",
-      "description": "Accordez un cuatro vénézuélien avec le téléphone : La Ré Fa♯ Si, le « cam-bur-pin-tón », avec la première corde une octave plus bas. Au cent près.",
+      "description": "Accordez gratuitement un cuatro vénézuélien avec le téléphone : La Ré Fa♯ Si, le « cam-bur-pin-tón », avec la première corde une octave plus bas.",
       "lead": "Le cuatro vénézuélien s'accorde La Ré Fa♯ Si, les notes que tant de musiciens ont apprises en chantant « cam-bur-pin-tón ». La première corde, le Si, sonne plus grave que le Fa♯ voisin, et c'est là qu'Afinora l'attend.",
       "standardHeading": "Accordage du cuatro vénézuélien : La Ré Fa♯ Si",
       "notes": [
@@ -435,7 +435,7 @@
     "sevenString": {
       "label": "Accordeur guitare 7 cordes",
       "title": "Accordeur guitare 7 cordes : Si standard et Drop A - Afinora",
-      "description": "Accordez une guitare sept cordes avec le téléphone : Si Mi La Ré Sol Si Mi, ou Drop A pour les riffs graves. Chaque corde au cent près. Sans compte ni pub.",
+      "description": "Accordez une guitare sept cordes avec le téléphone, gratuitement en Si Mi La Ré Sol Si Mi standard. Drop A pour les riffs graves avec Pro. Sans pub.",
       "lead": "Une sept cordes est une guitare standard à laquelle on a ajouté un Si grave en dessous, à 62 Hz. Afinora sait que cette septième corde est là et jusqu'où elle descend, en Si standard comme en Drop A.",
       "standardHeading": "Accordage standard sept cordes : Si Mi La Ré Sol Si Mi",
       "notes": [
@@ -467,7 +467,7 @@
     "viola": {
       "label": "Accordeur alto",
       "title": "Accordeur alto : Do Sol Ré La, La à 440-442 Hz - Afinora",
-      "description": "Accordez votre alto avec le téléphone : Do Sol Ré La en quintes, La à 440, 441 ou 442 Hz selon votre orchestre, et un demi-ton plus bas pour le diapason baroque.",
+      "description": "Accordez votre alto avec le téléphone, gratuitement en Do Sol Ré La, La à 440 Hz. Avec Pro, 441 ou 442 Hz selon votre orchestre et un demi-ton plus bas.",
       "lead": "L'alto s'accorde en quintes, Do Sol Ré La : les trois cordes graves du violon, avec un Do ajouté en dessous. Dans Afinora, vous placez le La à 440, 441 ou 442 Hz, ou sur n'importe laquelle de ses six références, pour être au diapason de ceux avec qui vous jouez.",
       "standardHeading": "Accordage standard de l'alto : Do Sol Ré La",
       "notes": [
@@ -499,7 +499,7 @@
     "cello": {
       "label": "Accordeur violoncelle",
       "title": "Accordeur violoncelle : Do Sol Ré La en quintes - Afinora",
-      "description": "Accordez votre violoncelle avec le téléphone : Do Sol Ré La en quintes, depuis le Do grave à 65 Hz, La à 440, 441 ou 442 Hz. Aussi un demi-ton plus bas.",
+      "description": "Accordez votre violoncelle avec le téléphone, gratuitement en Do Sol Ré La à 440 Hz. Avec Pro, 441 ou 442 Hz et un demi-ton plus bas.",
       "lead": "Le violoncelle s'accorde Do Sol Ré La, les mêmes notes que l'alto une octave plus bas, avec le Do grave à 65 Hz. Afinora descend jusqu'à cette fondamentale, et vous laisse placer le La à 440, 441 ou 442 Hz selon votre orchestre.",
       "standardHeading": "Accordage standard du violoncelle : Do Sol Ré La",
       "notes": [
@@ -531,7 +531,7 @@
     "mandolin": {
       "label": "Accordeur mandoline",
       "title": "Accordeur mandoline : Sol Ré La Mi par paires - Afinora",
-      "description": "Accordez une mandoline avec le téléphone : Sol Ré La Mi, quatre paires de cordes à l'unisson, plus l'Open G et l'accordage cajun, un ton plus bas. Au cent près.",
+      "description": "Accordez une mandoline avec le téléphone, gratuitement en Sol Ré La Mi standard, quatre paires à l'unisson. Open G et l'accordage cajun avec Pro.",
       "lead": "Une mandoline a huit cordes et quatre notes : Sol Ré La Mi, celles du violon, chacune doublée par une seconde corde à l'unisson. Afinora lit une corde de la paire à la fois et vous indique à combien de cents elle est de la note.",
       "standardHeading": "Accordage standard de la mandoline : Sol Ré La Mi",
       "notes": [
@@ -563,7 +563,7 @@
     "banjo": {
       "label": "Accordeur banjo",
       "title": "Accordeur banjo 5 cordes : Open G et Double C - Afinora",
-      "description": "Accordez un banjo cinq cordes avec le téléphone : Open G, Sol Ré Sol Si Ré, avec la cinquième corde courte à l'aigu, et Double C. Chaque corde au cent près.",
+      "description": "Accordez un banjo cinq cordes avec le téléphone, gratuitement en Open G, Sol Ré Sol Si Ré, avec la cinquième corde courte à l'aigu. Double C avec Pro.",
       "lead": "Un banjo cinq cordes en Open G s'accorde Sol Ré Sol Si Ré, et la cinquième corde, la courte, est la plus aiguë des cinq : un Sol au-dessus de toutes les autres. C'est là qu'Afinora l'attend, et il propose aussi le Double C.",
       "standardHeading": "Accordage Open G du banjo : Sol Ré Sol Si Ré",
       "notes": [

@@ -307,7 +307,7 @@
     "bass": {
       "label": "Afinador de baixo",
       "title": "Afinador de baixo de 4 e 5 cordas, com Si grave - Afinora",
-      "description": "Afina um baixo de 4 ou 5 cordas com o telemóvel: Mi Lá Ré Sol, Si grave, Drop D, Mi♭ e Ré padrão. O Afinora lê a fundamental, não um harmónico.",
+      "description": "Afina um baixo de 4 ou 5 cordas com o telemóvel, grátis em Mi Lá Ré Sol padrão. Si grave, Drop D, Mi♭ e Ré padrão com o Pro. Lê a fundamental.",
       "lead": "O Mi grave de um baixo está nos 41 Hz, e o Si grave de um de cinco cordas nos 31 Hz. O Afinora desce até essas fundamentais em vez de as deduzir de um harmónico, que numa corda tão rígida como a de um baixo sai um pouco alto.",
       "standardHeading": "Afinação padrão do baixo: Mi Lá Ré Sol",
       "notes": [
@@ -339,7 +339,7 @@
     "ukulele": {
       "label": "Afinador de ukulele",
       "title": "Afinador de ukulele: Sol Dó Mi Lá e Sol grave - Afinora",
-      "description": "Afina um ukulele soprano, concerto, tenor ou barítono com o telemóvel: Sol Dó Mi Lá com Sol agudo ou grave, barítono e afinação em Ré. Sem anúncios.",
+      "description": "Afina um ukulele soprano, concerto, tenor ou barítono com o telemóvel, grátis em Sol Dó Mi Lá padrão. Sol grave, barítono e afinação em Ré com o Pro.",
       "lead": "A afinação padrão do ukulele é Sol Dó Mi Lá, com a corda de Sol mais aguda do que o Dó ao lado. O soprano, o concerto e o tenor afinam-se da mesma forma. O Afinora sabe disso, e tem também o Sol grave, o barítono e a afinação em Ré.",
       "standardHeading": "Afinação padrão do ukulele: Sol Dó Mi Lá",
       "notes": [
@@ -371,7 +371,7 @@
     "violin": {
       "label": "Afinador de violino",
       "title": "Afinador de violino: Sol Ré Lá Mi, Lá a 440-442 - Afinora",
-      "description": "Afina o violino com o telemóvel: Sol Ré Lá Mi por quintas, com o Lá a 440, 441 ou 442 Hz conforme a tua orquestra. Também AEAE e GDGD para música tradicional.",
+      "description": "Afina o violino com o telemóvel, grátis em Sol Ré Lá Mi com o Lá a 440 Hz. Com o Pro, 441 ou 442 Hz conforme a tua orquestra, e AEAE e GDGD.",
       "lead": "O violino afina-se por quintas, Sol Ré Lá Mi, e é o Lá que manda nas outras. No Afinora podes pôr esse Lá a 440, 441 ou 442 Hz, ou em qualquer uma das suas seis referências, para ficares certo com quem toca contigo. O violino 4/4 e os tamanhos pequenos, 3/4 ou 1/2, afinam-se da mesma forma.",
       "standardHeading": "Afinação padrão do violino: Sol Ré Lá Mi",
       "notes": [
@@ -403,7 +403,7 @@
     "cuatro": {
       "label": "Afinador de cuatro venezuelano",
       "title": "Afinador de cuatro venezuelano: Lá Ré Fá♯ Si - Afinora",
-      "description": "Afina o cuatro venezuelano com o telemóvel: Lá Ré Fá♯ Si, o «cam-bur-pin-tón», com a primeira corda uma oitava abaixo. O Afinora lê cada corda ao cent.",
+      "description": "Afina o cuatro venezuelano grátis com o telemóvel: Lá Ré Fá♯ Si, o «cam-bur-pin-tón», com a primeira corda uma oitava abaixo. Cada corda ao cent.",
       "lead": "O cuatro venezuelano afina-se Lá Ré Fá♯ Si, as notas que tanta gente aprendeu a cantar «cam-bur-pin-tón». A primeira corda, o Si, soa mais grave do que o Fá♯ ao lado, e é aí que o Afinora a espera.",
       "standardHeading": "Afinação do cuatro venezuelano: Lá Ré Fá♯ Si",
       "notes": [
@@ -435,7 +435,7 @@
     "sevenString": {
       "label": "Afinador de violão e guitarra de 7 cordas",
       "title": "Afinador de violão e guitarra de 7 cordas - Afinora",
-      "description": "Afina um violão ou uma guitarra de sete cordas com o telemóvel: Si Mi Lá Ré Sol Si Mi, ou Drop A. Lê cada corda ao cent. Sem conta nem anúncios.",
+      "description": "Afina um violão ou uma guitarra de sete cordas com o telemóvel, grátis em Si Mi Lá Ré Sol Si Mi padrão. Drop A com o Pro. Sem conta nem anúncios.",
       "lead": "Um violão ou uma guitarra de sete cordas é um instrumento de seis com um Si grave acrescentado por baixo, nos 62 Hz. O Afinora sabe que essa sétima corda existe e até onde desce, em Si padrão e em Drop A.",
       "standardHeading": "Afinação padrão de sete cordas: Si Mi Lá Ré Sol Si Mi",
       "notes": [
@@ -467,7 +467,7 @@
     "viola": {
       "label": "Afinador de viola de arco",
       "title": "Afinador de viola de arco: Dó Sol Ré Lá a 440-442 - Afinora",
-      "description": "Afina a viola de arco com o telemóvel: Dó Sol Ré Lá por quintas, com o Lá a 440, 441 ou 442 Hz conforme a tua orquestra, e meio-tom abaixo para o diapasão barroco.",
+      "description": "Afina a viola de arco com o telemóvel, grátis em Dó Sol Ré Lá com o Lá a 440 Hz. Com o Pro, 441 ou 442 Hz conforme a tua orquestra e meio-tom abaixo.",
       "lead": "A viola de arco afina-se por quintas, Dó Sol Ré Lá: as três cordas graves do violino com um Dó acrescentado por baixo. No Afinora podes pôr o Lá a 440, 441 ou 442 Hz, ou em qualquer uma das suas seis referências, para ficares certo com quem toca contigo.",
       "standardHeading": "Afinação padrão da viola de arco: Dó Sol Ré Lá",
       "notes": [
@@ -499,7 +499,7 @@
     "cello": {
       "label": "Afinador de violoncelo",
       "title": "Afinador de violoncelo: Dó Sol Ré Lá por quintas - Afinora",
-      "description": "Afina o violoncelo com o telemóvel: Dó Sol Ré Lá por quintas, desde o Dó grave nos 65 Hz, com o Lá a 440, 441 ou 442 Hz. Também meio-tom abaixo.",
+      "description": "Afina o violoncelo com o telemóvel, grátis em Dó Sol Ré Lá a 440 Hz, desde o Dó grave nos 65 Hz. Com o Pro, 441 ou 442 Hz e meio-tom abaixo para o barroco.",
       "lead": "O violoncelo afina-se Dó Sol Ré Lá, as mesmas notas da viola de arco uma oitava abaixo, com o Dó grave nos 65 Hz. O Afinora desce até essa fundamental, e deixa-te pôr o Lá a 440, 441 ou 442 Hz conforme a tua orquestra.",
       "standardHeading": "Afinação padrão do violoncelo: Dó Sol Ré Lá",
       "notes": [
@@ -531,7 +531,7 @@
     "mandolin": {
       "label": "Afinador de bandolim",
       "title": "Afinador de bandolim: Sol Ré Lá Mi aos pares - Afinora",
-      "description": "Afina um bandolim com o telemóvel: Sol Ré Lá Mi, quatro pares de cordas em uníssono, mais Open G e a afinação cajun, um tom abaixo. Cada corda ao cent.",
+      "description": "Afina um bandolim com o telemóvel, grátis em Sol Ré Lá Mi padrão, quatro pares em uníssono. Open G e a afinação cajun, um tom abaixo, com o Pro.",
       "lead": "Um bandolim tem oito cordas e quatro notas: Sol Ré Lá Mi, as do violino, cada uma dobrada por uma segunda corda em uníssono. O Afinora lê uma corda do par de cada vez e mostra a quantos cents ela está da nota.",
       "standardHeading": "Afinação padrão do bandolim: Sol Ré Lá Mi",
       "notes": [
@@ -563,7 +563,7 @@
     "banjo": {
       "label": "Afinador de banjo",
       "title": "Afinador de banjo de 5 cordas: Open G e Double C - Afinora",
-      "description": "Afina um banjo de cinco cordas com o telemóvel: Open G, Sol Ré Sol Si Ré, com a quinta corda curta lá em cima, e Double C. O Afinora lê cada corda ao cent.",
+      "description": "Afina um banjo de cinco cordas com o telemóvel, grátis em Open G, Sol Ré Sol Si Ré, com a quinta corda curta lá em cima. Double C com o Pro. Ao cent.",
       "lead": "Um banjo de cinco cordas em Open G afina-se Sol Ré Sol Si Ré, e a quinta corda, a curta, é a mais aguda das cinco: um Sol acima de todas as outras. É aí que o Afinora a espera, e tem também o Double C.",
       "standardHeading": "Afinação Open G do banjo: Sol Ré Sol Si Ré",
       "notes": [

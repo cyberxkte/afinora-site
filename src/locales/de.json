@@ -307,7 +307,7 @@
     "bass": {
       "label": "Stimmgerät Bass",
       "title": "Stimmgerät Bass: 4- und 5-Saiter bis zum tiefen H - Afinora",
-      "description": "Bass stimmen mit dem Telefon, 4- oder 5-Saiter: E A D G, tiefes H, Drop D, Es- und D-Standard. Afinora liest den Grundton selbst, keinen Oberton.",
+      "description": "Bass stimmen mit dem Telefon, 4- oder 5-Saiter, kostenlos in E A D G Standard. Tiefes H, Drop D, Es- und D-Standard mit Pro. Liest den Grundton.",
       "lead": "Das tiefe E eines Basses liegt bei 41 Hz, das tiefe H eines Fünfsaiters bei 31 Hz. Afinora reicht bis zu diesen Grundtönen hinunter, statt sie aus einem Oberton abzuleiten, der bei einer so steifen Saite wie der eines Basses etwas zu hoch ausfällt.",
       "standardHeading": "Standardstimmung des Basses: E A D G",
       "notes": [
@@ -339,7 +339,7 @@
     "ukulele": {
       "label": "Stimmgerät Ukulele",
       "title": "Ukulele stimmen: Stimmgerät, G C E A, tiefes G, Bariton - Afinora",
-      "description": "Sopran-, Konzert-, Tenor- oder Bariton-Ukulele mit dem Telefon stimmen: G C E A mit hohem oder tiefem G, Bariton und D-Stimmung. Ohne Konto, ohne Werbung.",
+      "description": "Sopran-, Konzert-, Tenor- oder Bariton-Ukulele mit dem Telefon stimmen, kostenlos in G C E A Standard. Tiefes G, Bariton und D-Stimmung mit Pro.",
       "lead": "Die Standardstimmung der Ukulele ist G C E A, und die G-Saite klingt höher als das C daneben. Sopran-, Konzert- und Tenor-Ukulele werden gleich gestimmt. Afinora weiß das und bringt außerdem das tiefe G, die Bariton-Stimmung und die D-Stimmung mit.",
       "standardHeading": "Standardstimmung der Ukulele: G C E A",
       "notes": [
@@ -371,7 +371,7 @@
     "violin": {
       "label": "Stimmgerät Geige",
       "title": "Geige stimmen: G D A E, A auf 440–442 Hz - Afinora",
-      "description": "Geige stimmen mit dem Telefon: G D A E in Quinten, das A auf 440, 441 oder 442 Hz, passend zu deinem Orchester. Dazu AEAE und GDGD für Fiddle-Stücke.",
+      "description": "Geige stimmen mit dem Telefon, kostenlos in G D A E mit dem A auf 440 Hz. Mit Pro 441 oder 442 Hz passend zu deinem Orchester, dazu AEAE und GDGD.",
       "lead": "Die Geige wird in Quinten gestimmt, G D A E, und das A gibt den Rest vor. In Afinora stellst du dieses A auf 440, 441 oder 442 Hz oder auf eine der sechs Referenzen, damit du zu den Leuten passt, mit denen du spielst. Die 4/4-Geige und die kleineren Größen, 3/4 oder 1/2, werden gleich gestimmt.",
       "standardHeading": "Standardstimmung der Geige: G D A E",
       "notes": [
@@ -403,7 +403,7 @@
     "cuatro": {
       "label": "Stimmgerät venezolanischer Cuatro",
       "title": "Stimmgerät venezolanischer Cuatro: A D Fis H - Afinora",
-      "description": "Venezolanischen Cuatro mit dem Telefon stimmen: A D Fis H, das „cam-bur-pin-tón“, mit der ersten Saite eine Oktave tiefer. Jede Saite auf den Cent genau.",
+      "description": "Venezolanischen Cuatro kostenlos mit dem Telefon stimmen: A D Fis H, das „cam-bur-pin-tón“, mit der ersten Saite eine Oktave tiefer. Auf den Cent genau.",
       "lead": "Der venezolanische Cuatro wird A D Fis H gestimmt, die Töne, die so viele mit dem gesungenen „cam-bur-pin-tón“ gelernt haben. Die erste Saite, das H, klingt tiefer als das Fis daneben, und genau dort erwartet Afinora sie.",
       "standardHeading": "Stimmung des venezolanischen Cuatro: A D Fis H",
       "notes": [
@@ -435,7 +435,7 @@
     "sevenString": {
       "label": "Stimmgerät 7-Saiter-Gitarre",
       "title": "Stimmgerät 7-Saiter-Gitarre: H-Standard, Drop A - Afinora",
-      "description": "7-saitige Gitarre mit dem Telefon stimmen: H E A D G H E oder Drop A für tiefe Riffs. Jede Saite auf den Cent genau. Ohne Konto, ohne Werbung.",
+      "description": "7-saitige Gitarre mit dem Telefon stimmen, kostenlos in H E A D G H E Standard. Drop A für tiefe Riffs mit Pro. Jede Saite auf den Cent genau. Ohne Werbung.",
       "lead": "Ein Siebensaiter ist eine normale Gitarre mit einem tiefen H darunter, bei 62 Hz. Afinora weiß, dass es diese siebte Saite gibt und wie tief sie reicht, in H-Standard und in Drop A.",
       "standardHeading": "Standardstimmung der 7-saitigen Gitarre: H E A D G H E",
       "notes": [
@@ -467,7 +467,7 @@
     "viola": {
       "label": "Stimmgerät Bratsche",
       "title": "Stimmgerät Bratsche: C G D A, A auf 440–442 Hz - Afinora",
-      "description": "Bratsche stimmen mit dem Telefon: C G D A in Quinten, das A auf 440, 441 oder 442 Hz, passend zu deinem Orchester. Dazu einen Halbton tiefer für den Barock-Stimmton.",
+      "description": "Bratsche stimmen mit dem Telefon, kostenlos in C G D A mit dem A auf 440 Hz. Mit Pro 441 oder 442 Hz passend zu deinem Orchester und einen Halbton tiefer.",
       "lead": "Die Bratsche wird in Quinten gestimmt, C G D A: die drei tiefen Saiten der Geige und darunter ein C. In Afinora stellst du das A auf 440, 441 oder 442 Hz oder auf eine der sechs Referenzen, damit du zu den Leuten passt, mit denen du spielst.",
       "standardHeading": "Standardstimmung der Bratsche: C G D A",
       "notes": [
@@ -499,7 +499,7 @@
     "cello": {
       "label": "Stimmgerät Cello",
       "title": "Stimmgerät Cello: C G D A, bis zum tiefen C - Afinora",
-      "description": "Cello stimmen mit dem Telefon: C G D A in Quinten, ab dem tiefen C bei 65 Hz, das A auf 440, 441 oder 442 Hz. Dazu einen Halbton tiefer für den Barock-Stimmton.",
+      "description": "Cello stimmen mit dem Telefon, kostenlos in C G D A auf 440 Hz, ab dem tiefen C bei 65 Hz. Mit Pro 441 oder 442 Hz und einen Halbton tiefer für Barock.",
       "lead": "Das Cello wird C G D A gestimmt, dieselben Töne wie die Bratsche, eine Oktave tiefer, mit dem tiefen C bei 65 Hz. Afinora reicht bis zu diesem Grundton hinunter, und das A stellst du auf 440, 441 oder 442 Hz, passend zu deinem Orchester.",
       "standardHeading": "Standardstimmung des Cellos: C G D A",
       "notes": [
@@ -531,7 +531,7 @@
     "mandolin": {
       "label": "Stimmgerät Mandoline",
       "title": "Stimmgerät Mandoline: G D A E, Saite für Saite - Afinora",
-      "description": "Mandoline stimmen mit dem Telefon: G D A E, vier Saitenpaare im Einklang, dazu Open G und die Cajun-Stimmung einen Ganzton tiefer. Jede Saite auf den Cent genau.",
+      "description": "Mandoline stimmen mit dem Telefon, kostenlos in G D A E Standard, vier Saitenpaare im Einklang. Open G und die Cajun-Stimmung mit Pro. Auf den Cent genau.",
       "lead": "Eine Mandoline hat acht Saiten und vier Töne: G D A E, die Töne der Geige, jeder von einer zweiten Saite im Einklang verdoppelt. Afinora liest immer eine Saite des Paars und zeigt dir, wie viele Cent sie vom Ton entfernt ist.",
       "standardHeading": "Standardstimmung der Mandoline: G D A E",
       "notes": [
@@ -563,7 +563,7 @@
     "banjo": {
       "label": "Stimmgerät Banjo",
       "title": "Stimmgerät Banjo (5-Saiter): Open G und Double C - Afinora",
-      "description": "5-saitiges Banjo mit dem Telefon stimmen: Open G, G D G H D, mit der kurzen fünften Saite ganz oben, und Double C. Jede Saite auf den Cent genau.",
+      "description": "5-saitiges Banjo mit dem Telefon stimmen, kostenlos in Open G, G D G H D, mit der kurzen fünften Saite ganz oben. Double C mit Pro. Auf den Cent genau.",
       "lead": "Ein fünfsaitiges Banjo in Open G wird G D G H D gestimmt, und die kurze fünfte Saite ist die höchste der fünf: ein G über allen anderen. Genau dort erwartet Afinora sie, und Double C ist auch dabei.",
       "standardHeading": "Open-G-Stimmung des Banjos: G D G H D",
       "notes": [

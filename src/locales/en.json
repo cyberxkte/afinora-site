@@ -307,7 +307,7 @@
     "bass": {
       "label": "Bass tuner",
       "title": "Bass tuner for 4 and 5 strings, down to low B - Afinora",
-      "description": "Tune a 4 or 5-string bass with your phone: E A D G, low B, Drop D, E♭ and D standard. Afinora reads the fundamental itself, not a harmonic.",
+      "description": "Tune a 4 or 5-string bass with your phone, free in standard E A D G. Low B, Drop D, E♭ and D standard come with Pro. Reads the fundamental, not a harmonic.",
       "lead": "A bass's low E is at 41 Hz, and the low B of a five-string at 31 Hz. Afinora reaches down to those fundamentals instead of working them out from a harmonic, which on a string as stiff as a bass string comes out a little sharp.",
       "standardHeading": "Standard bass tuning: E A D G",
       "notes": [
@@ -339,7 +339,7 @@
     "ukulele": {
       "label": "Ukulele tuner",
       "title": "Ukulele tuner: G C E A, low G and baritone - Afinora",
-      "description": "Tune a soprano, concert, tenor or baritone ukulele with your phone: G C E A with high or low G, baritone, and D tuning. No account, no ads.",
+      "description": "Tune a soprano, concert, tenor or baritone ukulele with your phone, free in standard G C E A. Low G, baritone and D tuning come with Pro. No ads.",
       "lead": "Standard ukulele tuning is G C E A, with the G string higher than the C next to it. Soprano, concert and tenor ukuleles all share it. Afinora knows that, and it also has low G, baritone and D tuning.",
       "standardHeading": "Standard ukulele tuning: G C E A",
       "notes": [
@@ -371,7 +371,7 @@
     "violin": {
       "label": "Violin tuner",
       "title": "Violin tuner: G D A E, with A at 440 to 442 Hz - Afinora",
-      "description": "Tune your violin with your phone: G D A E in fifths, with A at 440, 441 or 442 Hz to match your orchestra. Also AEAE and GDGD for fiddle tunes.",
+      "description": "Tune your violin with your phone, free in G D A E with A at 440 Hz. With Pro, A at 441 or 442 Hz to match your orchestra, plus AEAE and GDGD for fiddle.",
       "lead": "A violin is tuned in fifths, G D A E, and the A sets the rest. In Afinora you can put that A at 440, 441 or 442 Hz, or at any of its six references, to match the people you play with. A full-size 4/4 violin and the smaller 3/4 and 1/2 sizes all tune the same.",
       "standardHeading": "Standard violin tuning: G D A E",
       "notes": [
@@ -403,7 +403,7 @@
     "cuatro": {
       "label": "Venezuelan cuatro tuner",
       "title": "Venezuelan cuatro tuner: A D F♯ B - Afinora",
-      "description": "Tune a Venezuelan cuatro with your phone: A D F♯ B, the “cam-bur-pin-tón”, with the first string an octave down. Afinora reads every string to the cent.",
+      "description": "Tune a Venezuelan cuatro with your phone, free: A D F♯ B, the “cam-bur-pin-tón”, with the first string an octave down. Every string read to the cent.",
       "lead": "The Venezuelan cuatro is tuned A D F♯ B, the notes so many players learned by singing “cam-bur-pin-tón”. The first string, the B, sounds lower than the F♯ beside it, and Afinora expects it there.",
       "standardHeading": "Venezuelan cuatro tuning: A D F♯ B",
       "notes": [
@@ -435,7 +435,7 @@
     "sevenString": {
       "label": "7-string guitar tuner",
       "title": "7-string guitar tuner: B standard and Drop A - Afinora",
-      "description": "Tune a seven-string guitar with your phone: B E A D G B E, or Drop A for the low riffs. Afinora reads each string to the cent. No account, no ads.",
+      "description": "Tune a seven-string guitar with your phone, free in standard B E A D G B E. Drop A for low riffs comes with Pro. Each string read to the cent. No ads.",
       "lead": "A seven-string is a standard guitar with a low B added underneath, at 62 Hz. Afinora knows that seventh string is there and how low it sits, in B standard and in Drop A.",
       "standardHeading": "Seven-string standard tuning: B E A D G B E",
       "notes": [
@@ -467,7 +467,7 @@
     "viola": {
       "label": "Viola tuner",
       "title": "Viola tuner: C G D A, with A at 440-442 Hz - Afinora",
-      "description": "Tune your viola with your phone: C G D A in fifths, with A at 440, 441 or 442 Hz to match your orchestra, and a half-step-down tuning for baroque pitch.",
+      "description": "Tune your viola with your phone, free in C G D A with A at 440 Hz. With Pro, A at 441 or 442 Hz to match your orchestra, and a half step down for baroque.",
       "lead": "The viola is tuned in fifths, C G D A: a violin's three lower strings with a C added below them. In Afinora you can set the A to 440, 441 or 442 Hz, or any of its six references, to match the people you play with.",
       "standardHeading": "Viola standard tuning: C G D A",
       "notes": [
@@ -499,7 +499,7 @@
     "cello": {
       "label": "Cello tuner",
       "title": "Cello tuner: C G D A, down to the low C - Afinora",
-      "description": "Tune your cello with your phone: C G D A in fifths, from the low C at 65 Hz up, with A at 440, 441 or 442 Hz. Also a half-step-down tuning for baroque pitch.",
+      "description": "Tune your cello with your phone, free in C G D A at 440 Hz, from the low C at 65 Hz up. With Pro, A at 441 or 442 Hz and a half step down for baroque.",
       "lead": "The cello is tuned C G D A, the same notes as a viola an octave lower, with the bottom C at 65 Hz. Afinora reads down to that fundamental, and lets you set the A to 440, 441 or 442 Hz to match your orchestra.",
       "standardHeading": "Cello standard tuning: C G D A",
       "notes": [
@@ -531,7 +531,7 @@
     "mandolin": {
       "label": "Mandolin tuner",
       "title": "Mandolin tuner: G D A E in pairs, and Open G - Afinora",
-      "description": "Tune a mandolin with your phone: G D A E, four pairs of strings in unison, plus Open G and the Cajun tuning a whole step down. Each string read to the cent.",
+      "description": "Tune a mandolin with your phone, free in standard G D A E, four pairs of strings in unison. Open G and the Cajun tuning a whole step down come with Pro.",
       "lead": "A mandolin has eight strings and four notes: G D A E, the notes of a violin, each one doubled by a second string in unison. Afinora reads one string of the pair at a time and tells you how many cents it is from the note.",
       "standardHeading": "Mandolin standard tuning: G D A E",
       "notes": [
@@ -563,7 +563,7 @@
     "banjo": {
       "label": "Banjo tuner",
       "title": "Banjo tuner: Open G and Double C for 5-string - Afinora",
-      "description": "Tune a five-string banjo with your phone: Open G, g D G B D, with the short fifth string up high, and Double C. Afinora reads each string to the cent.",
+      "description": "Tune a five-string banjo with your phone, free in Open G, g D G B D, with the short fifth string up high. Double C comes with Pro. Each string to the cent.",
       "lead": "A five-string banjo in Open G is tuned g D G B D, and the short fifth string is the highest of the five, a G above all the others. Afinora expects it there, and carries Double C as well.",
       "standardHeading": "Banjo Open G tuning: g D G B D",
       "notes": [
