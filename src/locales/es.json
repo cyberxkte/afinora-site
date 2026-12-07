@@ -805,8 +805,8 @@
     "tonic": "Tónica",
     "colourIsString": "Color = cuerda",
     "screenStudio": "Estudio",
-    "audioChip": "AUDIO",
-    "videoChip": "VIDEO",
+    "audioChip": "Audio",
+    "videoChip": "Vídeo",
     "inputLevel": "Nivel de entrada",
     "backingTrack": "Pista de fondo",
     "loopChip": "Loop",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Ritmo",
     "miniHistoryBest": "Nueva marca",
     "miniHistoryCaption": "Última sesión",
-    "miniTempoNext": "Prueba a 100"
+    "miniTempoNext": "Prueba a 100",
+    "tunerTuneUp": "Sube la afinación",
+    "tunerTuneDown": "Baja la afinación",
+    "metroTap": "Marcar",
+    "metroTapHint": "Ritmo",
+    "scalesRoot": "Raíz",
+    "scaleNotesTitle": "Notas de la escala",
+    "studioChange": "Cambiar",
+    "studioSection": "Sección",
+    "studioSpeedRamp": "Subida por vuelta"
   },
   "instruments": {
     "heading": "Diez instrumentos, cada uno con sus afinaciones",

@@ -805,8 +805,8 @@
     "tonic": "Tonic",
     "colourIsString": "Colour = string",
     "screenStudio": "Studio",
-    "audioChip": "AUDIO",
-    "videoChip": "VIDEO",
+    "audioChip": "Audio",
+    "videoChip": "Video",
     "inputLevel": "Input level",
     "backingTrack": "Backing track",
     "loopChip": "Loop",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Timing",
     "miniHistoryBest": "New best",
     "miniHistoryCaption": "Latest session",
-    "miniTempoNext": "Try 100 next"
+    "miniTempoNext": "Try 100 next",
+    "tunerTuneUp": "Tune up",
+    "tunerTuneDown": "Tune down",
+    "metroTap": "Tap",
+    "metroTapHint": "Rhythm",
+    "scalesRoot": "Root",
+    "scaleNotesTitle": "Notes of the scale",
+    "studioChange": "Change",
+    "studioSection": "Section",
+    "studioSpeedRamp": "Speed-up per loop"
   },
   "instruments": {
     "heading": "Ten instruments, each with its own tunings",

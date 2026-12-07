@@ -821,7 +821,16 @@
     "miniHistoryTiming": "节奏",
     "miniHistoryBest": "新纪录",
     "miniHistoryCaption": "最近一次",
-    "miniTempoNext": "下次试试 100"
+    "miniTempoNext": "下次试试 100",
+    "tunerTuneUp": "调高",
+    "tunerTuneDown": "调低",
+    "metroTap": "点击定速",
+    "metroTapHint": "节奏",
+    "scalesRoot": "根音",
+    "scaleNotesTitle": "音阶的音",
+    "studioChange": "更换",
+    "studioSection": "片段",
+    "studioSpeedRamp": "每圈加速"
   },
   "instruments": {
     "heading": "十种乐器，各有各的调弦",

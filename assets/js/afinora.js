@@ -81,41 +81,216 @@
   var reduced = !!(window.matchMedia
     && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
+  // ------------------------------------------------------ the app palette
+  //
+  // The 2.1.0 look, "Cuerda viva": the default dark theme (tunerSettings.ts),
+  // the state colours (semanticColors.ts) and the surface recipes
+  // (livingSurfaces.ts). The recipes themselves live in site.css as the
+  // .lv-* classes, because a recipe is a border, a fill and a light together
+  // and three inline properties per node would drift apart.
+
+  var ACCENT = '#2dd4bf';
+  var ON_ACCENT = '#04211d';
+  var INK = '#fafaf9';
+  var INK_DIM = '#a8a29e';
+  var NEUTRAL_LABEL = '#6b6560';
+  var FAINT_INK = 'rgba(255,255,255,.17)';
+  var STRONG_INK = 'rgba(255,255,255,.75)';
+  var IN_TUNE = '#34d399';
+  var CLOSE = '#fbbf24';
+  var FAR = '#fb7185';
+  var PRO = '#fbbf24';
+  var STEEL_WIRE = 'linear-gradient(90deg,#6f7480 0%,#e9ecf2 45%,#8c919c 100%)';
+  var WOUND_WIRE = 'linear-gradient(90deg,#8a5f26 0%,#f1c98a 45%,#9a6a2b 100%)';
+  var SERIF = "'Instrument Serif', Georgia, serif";
+
+  /**
+   * The app's speaking voice: Instrument Serif in italic, for the one line on
+   * a screen that talks to the player. It has no letters for Japanese,
+   * Russian or Chinese, and the app sets those in the body face instead
+   * (typography.ts getVoiceFontFamily) — so does this.
+   */
+  var pageLanguage = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2).toLowerCase();
+  var voiceHasSerif = ['ja', 'ru', 'zh'].indexOf(pageLanguage) === -1;
+  function voiceFont(sizePx) {
+    return voiceHasSerif
+      ? 'italic 400 ' + sizePx + 'px/1.05 ' + SERIF
+      : '600 ' + Math.round(sizePx * 0.72) + 'px/1.2 ' + SANS;
+  }
+
+  /** livingSurfaces.ts withAlpha: a six-digit hex colour at a given strength. */
+  function withAlpha(hexColor, opacity) {
+    var red = parseInt(hexColor.slice(1, 3), 16);
+    var green = parseInt(hexColor.slice(3, 5), 16);
+    var blue = parseInt(hexColor.slice(5, 7), 16);
+    return 'rgba(' + red + ',' + green + ',' + blue + ',' + opacity + ')';
+  }
+
+  /** Dresses a node in one of the app's surface recipes (site.css .lv-*). */
+  function surface(node, recipe) {
+    node.className = 'lv-' + recipe;
+    return node;
+  }
+
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  function svgEl(tag, attributes) {
+    var node = document.createElementNS(SVG_NS, tag);
+    Object.keys(attributes || {}).forEach(function (attributeName) {
+      node.setAttribute(attributeName, attributes[attributeName]);
+    });
+    return node;
+  }
+  var svgIdCount = 0;
+  /** Gradient ids are document-wide, and a page can carry several phones. */
+  function uniqueSvgId(prefix) {
+    svgIdCount += 1;
+    return 'afinora-' + prefix + '-' + svgIdCount;
+  }
+
+  /**
+   * The app's icons, on its 22-unit grid (TabIcon.tsx): one line weight and
+   * one colour, drawn rather than picked from whatever the system font has.
+   * Static markup only — nothing here comes from the page or the locale.
+   */
+  var ICON_MARKUP = {
+    tuner: '<path d="M7 2.5v6a4 4 0 0 0 8 0v-6"/><path d="M11 12.5v8"/>',
+    metronome: '<path d="M8.7 3 5.5 19M13.3 3l3.2 16M3.8 19.5h14.4M9.6 17.2l5.6-11.4"/>'
+      + '<circle cx="15" cy="7.6" r="2" fill="currentColor" stroke="none"/>',
+    scales: '<path d="M2 6.2h18M2 11.2h18M2 16.2h18"/>'
+      + '<circle cx="15" cy="6.2" r="2.4" fill="currentColor" stroke="none"/>'
+      + '<circle cx="7" cy="11.2" r="2.4" fill="currentColor" stroke="none"/>'
+      + '<circle cx="12" cy="16.2" r="2.4" fill="currentColor" stroke="none"/>',
+    training: '<path d="M8.4 16.4V4.6l9-1.8v11.8" /><path d="M8.4 4.6l9-1.8" stroke-width="3"/>'
+      + '<ellipse cx="6" cy="16.6" rx="2.7" ry="2.2" fill="currentColor" stroke="none"/>'
+      + '<ellipse cx="15" cy="14.8" rx="2.7" ry="2.2" fill="currentColor" stroke="none"/>',
+    studio: '<circle cx="11" cy="11" r="8.2"/><circle cx="11" cy="11" r="3.9" fill="currentColor" stroke="none"/>',
+    settings: '<path d="M3 5.5h16M3 11h16M3 16.5h16"/>'
+      + '<circle cx="14.5" cy="5.5" r="2.6" fill="currentColor" stroke="none"/>'
+      + '<circle cx="7.5" cy="11" r="2.6" fill="currentColor" stroke="none"/>'
+      + '<circle cx="12.5" cy="16.5" r="2.6" fill="currentColor" stroke="none"/>',
+    chevron: '<path d="M8.5 4.5l6.5 6.5-6.5 6.5"/>',
+    check: '<path d="M5.5 11.4l3.6 3.6 7.4-8"/>',
+    play: '<path d="M7 4.2v13.6L18.4 11z" fill="currentColor" stroke="none"/>',
+    pause: '<path d="M7.5 5v12M14.5 5v12" stroke-width="3.4"/>',
+    stop: '<rect x="5.5" y="5.5" width="11" height="11" rx="1.6" fill="currentColor" stroke="none"/>',
+    rewind: '<path d="M4.5 5.5v11"/><path d="M5.6 11l6.4-5.2v10.4zM11.6 11l6.4-5.2v10.4z" fill="currentColor" stroke="none"/>',
+    expand: '<path d="M3.5 8V3.5H8M14 3.5h4.5V8M18.5 14v4.5H14M8 18.5H3.5V14"/>'
+  };
+  function icon(name, sizePx, color, strokeWidth) {
+    var holder = el('span', 'display:inline-flex;flex:0 0 auto;width:' + sizePx + 'px;height:'
+      + sizePx + 'px;color:' + color);
+    holder.innerHTML = '<svg viewBox="0 0 22 22" width="100%" height="100%" fill="none" '
+      + 'stroke="currentColor" stroke-width="' + (strokeWidth || 2) + '" stroke-linecap="round" '
+      + 'stroke-linejoin="round" aria-hidden="true">' + ICON_MARKUP[name] + '</svg>';
+    return holder;
+  }
+
   // -------------------------------------------------- shared app chrome
 
-  /** The app's bottom tab bar — RootNavigator.tsx's glyphs, order and labels. */
-  function tabBar(active) {
+  /**
+   * A screen's column. Every app screen holds the same rule: one row takes
+   * the slack and the rest keep their height, and the column is clipped
+   * rather than allowed to grow past the glass.
+   */
+  function screenRoot(rowGap, glow) {
+    return el('div', 'position:relative;padding:14px 14px 0;display:flex;flex-direction:column;'
+      + 'gap:' + rowGap + 'px;height:100%;box-sizing:border-box;overflow:hidden'
+      + (glow ? ';background:' + glow : ''));
+  }
+
+  /** The glass button in every header: three sliders, set somewhere different. */
+  function settingsButton() {
+    var button = surface(el('div', 'flex:0 0 auto;width:28px;height:28px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'glass');
+    add(button, icon('settings', 15, INK, 1.9));
+    return button;
+  }
+
+  function screenHead(title) {
+    var head = el('div', 'flex:0 0 auto;display:flex;align-items:center;'
+      + 'justify-content:space-between;gap:10px');
+    add(head, el('div', 'min-width:0;font:700 19px/1.1 ' + DISPLAY + ';letter-spacing:-.015em;'
+      + 'color:' + INK + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis', title));
+    add(head, settingsButton());
+    return head;
+  }
+
+  /**
+   * The bottom bar — RootNavigator.tsx MainTabBar: no box round the tabs, a
+   * string across the foot of the screen that fades out before both edges,
+   * and a small lit marker riding on it over the tab the player is on.
+   * Glyphs, order and labels are the app's; sizes are its dp at the 0.72 the
+   * phone is drawn at (2dp string 7dp down, 28 x 12 marker, labels in body
+   * semibold 10.5).
+   */
+  function tabBar(activeRoute) {
     var TABS = [
-      ['Tuner', '◉', t('tabTune', 'Tune')],
-      ['Metronome', '◷', t('tabMetronome', 'Metronome')],
-      ['ChordsAndScales', '≡', t('tabScales', 'Scales')],
-      ['Training', '♪', t('tabTraining', 'Training')],
-      ['Studio', '●', t('tabStudio', 'Studio')]
+      ['Tuner', 'tuner', t('tabTune', 'Tune')],
+      ['Metronome', 'metronome', t('tabMetronome', 'Metronome')],
+      ['ChordsAndScales', 'scales', t('tabScales', 'Scales')],
+      ['Training', 'training', t('tabTraining', 'Training')],
+      ['Studio', 'studio', t('tabStudio', 'Studio')]
     ];
-    var bar = el('div', 'margin-top:auto;display:flex;background:#101114;'
-      + 'border-top:1px solid #1c1d22;margin:auto -16px -12px;padding-bottom:10px');
-    TABS.forEach(function (tab) {
-      var on = tab[0] === active;
-      var cell = add(bar, el('div', 'flex:1 1 0;min-width:0;display:flex;'
-        + 'flex-direction:column;align-items:center;gap:4px;padding:9px 0 3px;'
-        + 'color:' + (on ? '#2dd4bf' : '#a8a29e')));
-      add(cell, el('span', 'font:12px/1 sans-serif', tab[1]));
-      add(cell, el('span', 'font:400 9px/1 ' + MONO + ';letter-spacing:.02em;'
-        + 'white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis', tab[2]));
+    var activeTabIndex = 0;
+    TABS.forEach(function (tab, tabIndex) { if (tab[0] === activeRoute) activeTabIndex = tabIndex; });
+
+    var bar = el('div', 'position:relative;flex:0 0 auto;margin:auto -14px 0;padding:12px 4px 9px');
+    add(bar, el('div', 'position:absolute;left:0;right:0;top:5px;height:1.5px;border-radius:1px;'
+      + 'background:linear-gradient(90deg,rgba(217,221,228,0) 0%,rgba(217,221,228,.55) 10%,'
+      + 'rgba(217,221,228,.55) 90%,rgba(217,221,228,0) 100%)'));
+    // Centred on the string, so the string runs through the middle of it.
+    add(bar, el('div', 'position:absolute;top:1.25px;width:20px;height:9px;border-radius:4.5px;'
+      + 'left:calc(4px + (100% - 8px) * ' + ((activeTabIndex + 0.5) / TABS.length) + ' - 10px);'
+      + 'background:linear-gradient(180deg,rgba(255,255,255,.42) 0%,rgba(255,255,255,0) 100%),' + ACCENT + ';'
+      + 'box-shadow:0 0 10px 1px ' + withAlpha(ACCENT, 0.7) + ',inset 0 1px 0 rgba(255,255,255,.55)'));
+
+    var tabRow = add(bar, el('div', 'display:flex'));
+    TABS.forEach(function (tab, tabIndex) {
+      var tabColor = tabIndex === activeTabIndex ? ACCENT : NEUTRAL_LABEL;
+      var cell = add(tabRow, el('div', 'flex:1 1 0;min-width:0;display:flex;flex-direction:column;'
+        + 'align-items:center;gap:4px;padding:0 1px'));
+      add(cell, icon(tab[1], 16, tabColor, 2));
+      add(cell, el('span', 'font:600 ' + fittedFontSize(tab[2], 8.5, 46) + 'px/1 ' + SANS + ';color:' + tabColor + ';white-space:nowrap;'
+        + 'max-width:100%;overflow:hidden;text-overflow:ellipsis', tab[2]));
     });
     return bar;
   }
 
-  function screenHead(title, sub) {
-    var head = el('div', 'display:flex;align-items:flex-start;'
-      + 'justify-content:space-between;gap:10px');
-    var left = add(head, el('div', 'display:flex;flex-direction:column;gap:2px'));
-    add(left, el('div', 'font:700 20px/1 ' + DISPLAY + ';letter-spacing:-.01em;color:#fafaf9', title));
-    if (sub) add(left, el('div', 'font:600 12px/1 ' + SANS + ';color:#a8a29e', sub));
-    add(head, el('div', 'width:30px;height:30px;border-radius:9px;background:#101114;'
-      + 'border:1px solid #1c1d22;display:flex;align-items:center;justify-content:center;'
-      + 'color:#2dd4bf;font:600 13px/1 ' + MONO, '≡'));
-    return head;
+  /**
+   * A font size that lets a label fit its width, never below 0.85 of the
+   * size asked for — the app's adjustsFontSizeToFit with minimumFontScale
+   * 0.85, estimated from the characters instead of measured, so building a
+   * screen never has to wait for a layout. A CJK character is about one em
+   * wide, anything else about 0.56 of one.
+   */
+  function fittedFontSize(label, sizePx, widthPx) {
+    var widthInEms = 0;
+    for (var charIndex = 0; charIndex < label.length; charIndex++) {
+      widthInEms += /[\u3000-\u9fff\uff00-\uffef]/.test(label.charAt(charIndex)) ? 1 : 0.56;
+    }
+    var fittingSize = widthPx / Math.max(widthInEms, 1);
+    return Math.max(sizePx * 0.85, Math.min(sizePx, Math.floor(fittingSize * 10) / 10));
+  }
+
+  /** A segmented control: a recess, and the selected segment raised out of it. */
+  function segmented(parent, labels, selectedIndex, font, extraStyle) {
+    var track = add(parent, surface(el('div', 'display:flex;border-radius:10px;padding:2px;'
+      + 'min-width:0' + (extraStyle ? ';' + extraStyle : '')), 'well'));
+    labels.forEach(function (label, labelIndex) {
+      var segment = add(track, el('div', 'flex:1 1 auto;min-width:0;text-align:center;border-radius:8px;'
+        + 'padding:5px 6px;font:' + font + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'
+        + 'color:' + (labelIndex === selectedIndex ? ACCENT : INK_DIM)
+        + (labelIndex === selectedIndex ? '' : ';border:1px solid transparent'), label));
+      if (labelIndex === selectedIndex) surface(segment, 'key');
+    });
+    return track;
+  }
+
+  /** A small mono caption: the tracked uppercase labels the app sets in IBM Plex Mono. */
+  function caption(text, extraStyle) {
+    return el('div', 'font:400 7.5px/1 ' + MONO + ';letter-spacing:.2em;text-transform:uppercase;'
+      + 'color:' + INK_DIM + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis'
+      + (extraStyle ? ';' + extraStyle : ''), text);
   }
 
   // ------------------------------------------------------------- mockups
@@ -130,6 +305,12 @@
    * 4.5 cents reads as in tune, 19 as close). The residual wobble is what makes
    * it read as a live measurement rather than a slider — wide when the string is
    * far out, calm once it settles.
+   *
+   * Drawn as the 2.1.0 screen: the note on a disc inside a strobe that turns
+   * towards the error and stands still on the note (TunerDial.tsx), the
+   * reading as a marker riding a string that swings while it is out and goes
+   * still in tune (TunerLivingString.tsx), and the strings as pegs, each under
+   * its own wire, wound below 170 Hz (TuningStringRail.tsx, stringGauge.ts).
    */
   function buildTuner(kind) {
     var INSTRUMENTS = {
@@ -223,104 +404,216 @@
      */
     var CYCLE = 3.6;
     var RELEASE = 0.8;      // where the string is let go and the next is picked
+    // Whole cycles, so the string changes exactly when the release ends. The
+    // violin starts two strings in, on its A, so it does not open on the same
+    // string as a guitar beside it.
+    var START_CYCLES = kind === 'violin' ? 2 : 0;
+    // A string is confirmed once it has held in tune for a moment; its peg
+    // keeps the mark for the rest of the round, as the app's rail does.
+    var CONFIRMED_AT = 0.5;
 
-    var root = el('div', 'position:relative;background:#0a0a0a;padding:18px 16px 12px;'
-      + 'display:flex;flex-direction:column;gap:14px;height:100%;box-sizing:border-box;'
-      + 'overflow:hidden');
+    // TunerDial.tsx geometry, in its own 340-unit design square.
+    var DISC_RADIUS = 116;
+    var OUTER_STROBE_RADIUS = 160;
+    var OUTER_STROBE_TICKS = 72;
+    var INNER_STROBE_RADIUS = 136;
+    var INNER_STROBE_TICKS = 60;
+    var INNER_STROBE_TURN_RATIO = -0.6;
+    var STROBE_DEGREES_PER_SECOND_PER_CENT = 1.5;
 
-    // Header
-    var head = add(root, el('div', 'display:flex;align-items:flex-start;'
+    // TunerLivingString.tsx: the scale spans 0.42 of the width each side.
+    var GAUGE_WIDTH = 240;
+    var GAUGE_STRING_Y = 15;
+    var GAUGE_MARGIN = 6;
+    var SCALE_HALF_SPAN = 0.42 * GAUGE_WIDTH;
+
+    var ZONE_TONES = [IN_TUNE, CLOSE, FAR];
+
+    var root = screenRoot(9);
+
+    // Header: the wordmark with its lit dot, the instrument, Pro and settings.
+    var head = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:flex-start;'
       + 'justify-content:space-between;gap:10px'));
-    var hl = add(head, el('div', 'display:flex;flex-direction:column;gap:2px'));
-    add(hl, el('div', 'font:700 21px/1 ' + DISPLAY + ';letter-spacing:-.01em;color:#fafaf9', 'Afinora'));
-    add(hl, el('div', 'font:600 12px/1 ' + SANS + ';color:#a8a29e', inst.label));
-    var hr = add(head, el('div', 'display:flex;align-items:center;gap:8px'));
-    add(hr, el('span', 'font:600 12px/1 ' + MONO + ';color:#fbbf24', 'Pro'));
-    add(hr, el('div', 'width:30px;height:30px;border-radius:9px;background:#101114;'
-      + 'border:1px solid #1c1d22;display:flex;align-items:center;justify-content:center;'
-      + 'color:#2dd4bf;font:600 13px/1 ' + MONO, '≡'));
+    var brand = add(head, el('div', 'display:flex;flex-direction:column;gap:4px;min-width:0'));
+    var wordmark = add(brand, el('div', 'display:flex;align-items:flex-end;gap:2px;'
+      + 'font:700 21px/1 ' + DISPLAY + ';letter-spacing:-.025em;color:' + INK, 'Afinora'));
+    add(wordmark, el('span', 'width:5px;height:5px;border-radius:50%;margin:0 0 3px 1px;'
+      + 'background:' + ACCENT + ';box-shadow:0 0 6px ' + ACCENT));
+    add(brand, el('div', 'font:600 11px/1 ' + SANS + ';color:' + INK_DIM, inst.label));
+    var headRight = add(head, el('div', 'display:flex;align-items:center;gap:9px'));
+    add(headRight, el('span', 'font:600 11px/1 ' + MONO + ';color:' + PRO, 'Pro'));
+    add(headRight, settingsButton());
 
-    // Tuning selector
-    var sel = add(root, el('div', 'background:#0e0f12;border:1px solid #1c1d22;'
-      + 'border-radius:10px;padding:9px 12px;display:flex;align-items:center;'
-      + 'justify-content:space-between;gap:10px'));
-    var sl = add(sel, el('div', 'display:flex;flex-direction:column;gap:4px'));
-    add(sl, el('div', 'font:500 9px/1 ' + MONO + ';letter-spacing:.14em;'
-      + 'text-transform:uppercase;color:#a8a29e', t('tunerStandard', 'Standard')));
-    add(sl, el('div', 'font:600 14px/1 ' + MONO + ';letter-spacing:.22em;color:#fafaf9', inst.tuning));
-    add(sel, el('span', 'color:#a8a29e;font:400 14px/1 ' + MONO, '›'));
+    // The tuning, on a pill of glass.
+    var tuningPill = add(root, surface(el('div', 'flex:0 0 auto;border-radius:99px;'
+      + 'padding:4px 4px 4px 13px;display:flex;align-items:center;gap:9px'), 'glass'));
+    add(tuningPill, caption(t('tunerStandard', 'Standard'), 'flex:0 1 auto;min-width:0'));
+    add(tuningPill, el('span', 'flex:1 1 auto;min-width:0;font:600 12px/1 ' + MONO
+      + ';letter-spacing:.32em;color:' + INK + ';white-space:nowrap;overflow:hidden', inst.tuning));
+    var tuningButton = add(tuningPill, el('span', 'flex:0 0 auto;width:22px;height:22px;'
+      + 'border-radius:50%;background:' + withAlpha(ACCENT, 0.16) + ';display:flex;'
+      + 'align-items:center;justify-content:center'));
+    add(tuningButton, icon('chevron', 12, ACCENT, 2.6));
 
-    // The note, in a disc tinted by the state
-    var discWrap = add(root, el('div', 'display:flex;justify-content:center'));
-    var disc = add(discWrap, el('div', 'width:min(150px,52%);aspect-ratio:1;border-radius:50%;'
-      + 'background:#0c2018;transition:background .35s linear;display:flex;'
-      + 'flex-direction:column;align-items:center;justify-content:center;gap:2px'));
-    var status = add(disc, el('div', 'font:500 10px/1 ' + MONO + ';letter-spacing:.2em;'
-      + 'text-transform:uppercase;color:#34d399'));
-    var noteRow = add(disc, el('div', 'display:flex;align-items:flex-start'));
-    var noteName = add(noteRow, el('span', 'font:700 58px/.9 ' + DISPLAY
-      + ';letter-spacing:-.03em;color:#fafaf9'));
-    var noteOct = add(noteRow, el('span', 'font:700 26px/1 ' + DISPLAY
-      + ';color:#34d399;margin-top:2px'));
-
-    // Flat / cents / sharp
-    var row = add(root, el('div', 'display:flex;align-items:center;'
-      + 'justify-content:space-between;gap:8px'));
-    add(row, el('span', 'font:600 10px/1 ' + MONO + ';letter-spacing:.12em;'
-      + 'text-transform:uppercase;color:#a8a29e', '♭ ' + t('tunerFlat', 'Flat')));
-    var centsPill = add(row, el('span', 'font:500 12px/1 ' + MONO
-      + ';color:#34d399;border:1px solid #34d399;border-radius:99px;padding:5px 12px'));
-    add(row, el('span', 'font:600 10px/1 ' + MONO + ';letter-spacing:.12em;'
-      + 'text-transform:uppercase;color:#a8a29e', t('tunerSharp', 'Sharp') + ' ♯'));
-
-    // Meter: five zones and one needle
-    var meter = add(root, el('div', 'position:relative;height:10px'));
-    var zones = add(meter, el('div', 'position:absolute;inset:0;display:flex;'
-      + 'border-radius:5px;overflow:hidden'));
-    ['#2a1418', '#2a2416', '#0f2a1e', '#2a2416', '#2a1418'].forEach(function (c, i) {
-      add(zones, el('span', 'flex:' + (i === 2 ? '1.2' : '1') + ';background:' + c));
-    });
-    var needle = add(meter, el('div', 'position:absolute;top:-5px;height:20px;width:3px;'
-      + 'border-radius:2px;background:#34d399;box-shadow:0 0 10px #34d399;left:calc(50% - 1.5px)'));
-
-    var scale = add(root, el('div', 'display:flex;align-items:center;justify-content:space-between'));
-    add(scale, el('span', 'font:400 10px/1 ' + MONO + ';color:#a8a29e', '–50'));
-    var centered = add(scale, el('span', 'font:500 10px/1 ' + MONO + ';letter-spacing:.16em;'
-      + 'text-transform:uppercase;color:#a8a29e'));
-    add(scale, el('span', 'font:400 10px/1 ' + MONO + ';color:#a8a29e', '+50'));
-
-    // Readouts
-    var boxes = add(root, el('div', 'display:flex;gap:8px'));
-    function readout(caption) {
-      var b = add(boxes, el('div', 'flex:1 1 0;min-width:0;background:#0e0f12;'
-        + 'border:1px solid #1c1d22;border-radius:8px;padding:8px 9px;display:flex;'
-        + 'flex-direction:column;gap:5px'));
-      add(b, el('div', 'font:500 9px/1 ' + MONO + ';letter-spacing:.14em;'
-        + 'text-transform:uppercase;color:#a8a29e;white-space:nowrap;overflow:hidden;'
-        + 'text-overflow:ellipsis', caption));
-      return add(b, el('div', 'font:500 14px/1 ' + MONO + ';color:#fafaf9;white-space:nowrap'));
+    // The dial: aurora, two strobe rings, the disc, and the face on top.
+    var dialArea = add(root, el('div', 'position:relative;flex:1 1 0;min-height:120px'));
+    var aurora = add(dialArea, el('div', 'position:absolute;top:-12%;bottom:-12%;left:-14px;right:-14px'));
+    var discLightId = uniqueSvgId('disc-light');
+    var dialSvg = add(dialArea, svgEl('svg', {
+      viewBox: '-170 -170 340 340', 'aria-hidden': 'true',
+      style: 'position:absolute;inset:0;width:100%;height:100%;overflow:visible'
+    }));
+    var dialDefs = add(dialSvg, svgEl('defs'));
+    var discLight = add(dialDefs, svgEl('radialGradient', { id: discLightId, cx: '50%', cy: '30%', r: '70%' }));
+    add(discLight, svgEl('stop', { offset: '0%', 'stop-color': '#ffffff', 'stop-opacity': '0.11' }));
+    add(discLight, svgEl('stop', { offset: '55%', 'stop-color': '#ffffff', 'stop-opacity': '0.035' }));
+    add(discLight, svgEl('stop', { offset: '100%', 'stop-color': '#ffffff', 'stop-opacity': '0.01' }));
+    function strobeRing(radius, tickCount, tickArc, tickLength, opacity) {
+      var circumference = 2 * Math.PI * radius;
+      var spacing = circumference / tickCount;
+      return add(dialSvg, svgEl('circle', {
+        r: String(radius), fill: 'none', 'stroke-width': String(tickLength), opacity: String(opacity),
+        'stroke-dasharray': tickArc + ' ' + (spacing - tickArc)
+      }));
     }
-    var outDetected = readout(t('tunerDetected', 'Detected'));
-    var outTarget = readout(t('tunerTarget', 'Target'));
-    var outCents = readout(t('tunerCents', 'Cents'));
+    var outerStrobe = strobeRing(OUTER_STROBE_RADIUS, OUTER_STROBE_TICKS, 3.4, 10, 0.85);
+    var innerStrobe = strobeRing(INNER_STROBE_RADIUS, INNER_STROBE_TICKS, 1.8, 6, 0.45);
+    var discTint = add(dialSvg, svgEl('circle', { r: String(DISC_RADIUS), 'fill-opacity': '0.12' }));
+    var discFace = add(dialSvg, svgEl('circle', {
+      r: String(DISC_RADIUS), fill: 'url(#' + discLightId + ')', 'stroke-width': '3'
+    }));
 
-    // The strings, the live one ringed
-    var strip = add(root, el('div', 'display:flex;gap:6px'));
-    var cells = STRINGS.map(function (st) {
-      var c = add(strip, el('div', 'flex:1 1 0;min-width:0;border-radius:9px;padding:8px 2px;'
-        + 'text-align:center;background:#0e0f12;border:1px solid #1c1d22;display:flex;'
-        + 'flex-direction:column;gap:3px'));
-      var n = add(c, el('div', 'font:700 15px/1 ' + DISPLAY + ';color:#fafaf9', st.name));
-      add(c, el('div', 'font:400 9px/1 ' + MONO + ';color:#a8a29e', String(Math.round(st.hz))));
-      return { box: c, name: n };
+    var face = add(dialArea, el('div', 'position:absolute;inset:0;display:flex;flex-direction:column;'
+      + 'align-items:center;justify-content:center;pointer-events:none'));
+    var noteRow = add(face, el('div', 'display:flex;align-items:flex-end;margin-top:8px'));
+    var noteName = add(noteRow, el('span', 'font:700 64px/.92 ' + DISPLAY + ';letter-spacing:-.03em'));
+    var noteOctave = add(noteRow, el('span', 'font:700 20px/1 ' + DISPLAY + ';margin:0 0 3px 2px'));
+    var centsText = add(face, el('div', 'font:600 12px/1 ' + MONO + ';margin-top:5px;white-space:nowrap'));
+    var verdictRow = add(face, el('div', 'display:flex;align-items:center;gap:5px;margin-top:5px;'
+      + 'max-width:116px'));
+    var verdictText = add(verdictRow, el('span', 'min-width:0;white-space:nowrap;overflow:hidden;'
+      + 'text-overflow:ellipsis'));
+    var verdictCheck = add(verdictRow, el('span', 'flex:0 0 auto;width:15px;height:15px;'
+      + 'border-radius:50%;display:flex;align-items:center;justify-content:center;background:' + IN_TUNE));
+    add(verdictCheck, icon('check', 12, ON_ACCENT, 3));
+
+    // The string the reading rides on, under its two ends' names.
+    var gaugeEnds = add(root, el('div', 'flex:0 0 auto;display:flex;justify-content:space-between;gap:8px'));
+    add(gaugeEnds, caption('♭ ' + t('tunerFlat', 'Flat')));
+    add(gaugeEnds, caption(t('tunerSharp', 'Sharp') + ' ♯'));
+    var gauge = add(root, el('div', 'position:relative;flex:0 0 auto;height:34px;margin:-4px -6px 0'));
+    var stringTintId = uniqueSvgId('string-tint');
+    var gaugeSvg = add(gauge, svgEl('svg', {
+      viewBox: '0 0 ' + GAUGE_WIDTH + ' 34', preserveAspectRatio: 'none', 'aria-hidden': 'true',
+      style: 'position:absolute;inset:0;width:100%;height:100%;overflow:visible'
+    }));
+    var stringTint = add(add(gaugeSvg, svgEl('defs')), svgEl('linearGradient', {
+      id: stringTintId, x1: '0', x2: '1', y1: '0', y2: '0'
+    }));
+    // Closest to the note in the middle, amber towards the ends, fading out
+    // before the edges like every string in the app.
+    [['0%', '#5c4a20', 0], ['7%', '#5c4a20', 0.7], ['24%', '#c9a24a', 0.85], ['42%', IN_TUNE, 0.75],
+      ['50%', IN_TUNE, 0.9], ['58%', IN_TUNE, 0.75], ['76%', '#c9a24a', 0.85], ['93%', '#5c4a20', 0.7],
+      ['100%', '#5c4a20', 0]].forEach(function (stop) {
+      add(stringTint, svgEl('stop', { offset: stop[0], 'stop-color': stop[1], 'stop-opacity': String(stop[2]) }));
+    });
+    var stringPath = add(gaugeSvg, svgEl('path', {
+      fill: 'none', stroke: 'url(#' + stringTintId + ')', 'stroke-width': '2',
+      'vector-effect': 'non-scaling-stroke', 'stroke-linecap': 'round'
+    }));
+    var centreTick = null;
+    for (var tickCents = -50; tickCents <= 50; tickCents += 10) {
+      var isCentre = tickCents === 0;
+      var isEnd = Math.abs(tickCents) === 50;
+      var tickX = GAUGE_WIDTH / 2 + (tickCents / 50) * SCALE_HALF_SPAN;
+      var tickTop = GAUGE_STRING_Y + 9;
+      var tickLine = add(gaugeSvg, svgEl('line', {
+        x1: String(tickX), x2: String(tickX), y1: String(tickTop),
+        y2: String(tickTop + (isCentre ? 8 : isEnd ? 6 : 4)),
+        stroke: isCentre ? STRONG_INK : FAINT_INK, 'stroke-width': isCentre ? '2' : '1.3',
+        'vector-effect': 'non-scaling-stroke', 'stroke-linecap': 'round'
+      }));
+      if (isCentre) centreTick = tickLine;
+    }
+    var marker = add(gauge, el('div', 'position:absolute;left:50%;top:' + GAUGE_STRING_Y + 'px;'
+      + 'width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;'
+      + 'border:1px solid rgba(255,255,255,.45)'));
+
+    // Detected and target, read on one line.
+    var readout = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:baseline;'
+      + 'justify-content:center;gap:5px;white-space:nowrap;overflow:hidden;margin-top:-2px'));
+    function readoutPair(label) {
+      add(readout, caption(label, 'font-size:7px;letter-spacing:.16em;flex:0 1 auto;min-width:0'));
+      return add(readout, el('span', 'flex:0 0 auto;font:600 10.5px/1 ' + MONO + ';color:' + INK));
+    }
+    var detectedValue = readoutPair(t('tunerDetected', 'Detected'));
+    add(readout, el('span', 'flex:0 0 auto;font:400 8px/1 ' + MONO + ';color:#3b3b3b;margin:0 2px', '•'));
+    var targetValue = readoutPair(t('tunerTarget', 'Target'));
+
+    // The pegs, each under its own wire.
+    var rail = add(root, el('div', 'flex:0 0 auto;display:flex;gap:4px'));
+    var pegs = STRINGS.map(function (tuningString) {
+      var column = add(rail, el('div', 'flex:1 1 0;min-width:0;display:flex;flex-direction:column;'
+        + 'align-items:center'));
+      // stringGauge.ts: thickness falls with the log of the pitch, 4.4dp at
+      // 41.2 Hz to 1.1dp at 329.6 Hz.
+      var pitchPosition = Math.max(0, Math.min(1, Math.log(tuningString.hz / 41.2) / Math.log(329.6 / 41.2)));
+      var wireWidth = Math.max(1, (4.4 - pitchPosition * 3.3) * 0.72);
+      add(column, el('div', 'width:' + wireWidth.toFixed(2) + 'px;height:12px;'
+        + 'background:' + (tuningString.hz < 170 ? WOUND_WIRE : STEEL_WIRE) + ';opacity:.8'));
+      var knob = add(column, surface(el('div', 'position:relative;width:min(30px,100%);aspect-ratio:1;'
+        + 'border-radius:50%;display:flex;align-items:center;justify-content:center;'
+        + 'font:700 13px/1 ' + DISPLAY + ';color:' + INK), 'knob'));
+      knob.textContent = tuningString.name;
+      var badge = add(knob, el('span', 'position:absolute;top:-4px;right:-5px;width:12px;height:12px;'
+        + 'border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;'
+        + 'background:' + IN_TUNE + ';box-shadow:0 0 0 2px #050505'));
+      add(badge, icon('check', 10, ON_ACCENT, 3.2));
+      var hzLabel = add(column, el('div', 'margin-top:5px;font:400 8.5px/1 ' + MONO + ';color:' + INK_DIM,
+        String(Math.round(tuningString.hz))));
+      return { knob: knob, badge: badge, hzLabel: hzLabel };
     });
 
     add(root, tabBar('Tuner'));
 
+    function formatCents(cents) {
+      var rounded = Math.round(cents);
+      if (rounded > 0) return '+' + rounded;
+      if (rounded < 0) return '−' + Math.abs(rounded);
+      return '0';
+    }
+
+    var strobeAngle = 0;
+    var previousSecs = null;
+    var paintedZone = -1;
+    var paintedVerdict = '';
+    var paintedStringIndex = -1;
+    var paintedRail = '';
+
+    function paintZone(tone) {
+      aurora.style.background = 'radial-gradient(closest-side at 50% 50%,' + withAlpha(tone, 0.2)
+        + ' 0%,' + withAlpha(tone, 0.07) + ' 55%,' + withAlpha(tone, 0) + ' 100%)';
+      outerStrobe.setAttribute('stroke', tone);
+      innerStrobe.setAttribute('stroke', tone);
+      discTint.setAttribute('fill', tone);
+      discFace.setAttribute('stroke', tone);
+      discFace.style.filter = 'drop-shadow(0 0 9px ' + withAlpha(tone, 0.75) + ')';
+      noteName.style.color = tone;
+      noteName.style.textShadow = '0 0 18px ' + withAlpha(tone, 0.55);
+      noteOctave.style.color = tone;
+      centsText.style.color = tone;
+      verdictText.style.color = tone;
+      marker.style.background = 'radial-gradient(circle at 38% 30%,rgba(255,255,255,.55) 0%,'
+        + 'rgba(255,255,255,0) 60%),' + tone;
+      marker.style.boxShadow = '0 0 10px ' + withAlpha(tone, 0.8)
+        + ',inset 0 -2px 3px rgba(0,0,0,.28)';
+    }
+
     function frame(secs) {
-      var idx = wrap(secs / CYCLE + (kind === 'violin' ? 2.4 : 0), STRINGS.length);
+      var cyclesElapsed = Math.floor(secs / CYCLE) + START_CYCLES;
+      var stringIndex = wrap(cyclesElapsed, STRINGS.length);
       var p = (secs % CYCLE) / CYCLE;
-      var s = STRINGS[idx];
+      var s = STRINGS[stringIndex];
 
       var ease = p < 0.62 ? 1 - Math.pow(1 - p / 0.62, 2.4) : 1;
       var cents = -38 * (1 - ease) + Math.sin(secs * 7.5) * (2.4 + 5 * (1 - ease));
@@ -331,41 +624,65 @@
       var abs = Math.abs(cents);
 
       var zone = abs <= 4.5 ? 0 : abs <= 19 ? 1 : 2;
-      var TONE = ['#34d399', '#fbbf24', '#fb7185'][zone];
-      var SURFACE = ['#0c2018', '#241c07', '#2a1418'][zone];
-      var label = zone === 0 ? t('tunerInTune', 'In tune')
-        : cents < 0 ? t('tunerFlat', 'Flat') : t('tunerSharp', 'Sharp');
+      var TONE = ZONE_TONES[zone];
       var detected = s.hz * Math.pow(2, cents / 1200);
-      var signed = (cents > 0 ? '+' : '') + cents.toFixed(0);
 
-      disc.style.background = SURFACE;
-      status.textContent = label;
-      status.style.color = TONE;
-      noteName.textContent = s.name;
-      noteOct.textContent = String(s.oct);
-      noteOct.style.color = TONE;
+      if (zone !== paintedZone) {
+        paintedZone = zone;
+        paintZone(TONE);
+        verdictCheck.style.display = zone === 0 ? 'flex' : 'none';
+        centreTick.setAttribute('stroke', zone === 0 ? TONE : STRONG_INK);
+      }
+      var verdict = zone === 0 ? t('tunerInTune', 'In tune')
+        : cents < 0 ? t('tunerTuneUp', 'Tune up') + ' ↑' : t('tunerTuneDown', 'Tune down') + ' ↓';
+      if (verdict !== paintedVerdict) {
+        paintedVerdict = verdict;
+        verdictText.textContent = verdict;
+        // adjustsFontSizeToFit, by length: the long ones are the sentences.
+        verdictText.style.font = voiceFont(verdict.length > 14 ? 13 : verdict.length > 10 ? 16 : 19);
+      }
+      if (stringIndex !== paintedStringIndex) {
+        paintedStringIndex = stringIndex;
+        noteName.textContent = s.name;
+        noteOctave.textContent = String(s.oct);
+        targetValue.textContent = s.hz.toFixed(1) + ' Hz';
+      }
+      centsText.textContent = formatCents(cents) + ' ¢';
+      detectedValue.textContent = detected.toFixed(1) + ' Hz';
 
-      centsPill.textContent = signed;
-      centsPill.style.color = TONE;
-      centsPill.style.borderColor = TONE;
+      // The strobe turns towards the error, faster the further off, and
+      // stands still on the note.
+      var stepSecs = previousSecs === null ? 0 : Math.max(0, Math.min(0.1, secs - previousSecs));
+      previousSecs = secs;
+      if (zone !== 0) strobeAngle = (strobeAngle + cents * STROBE_DEGREES_PER_SECOND_PER_CENT * stepSecs) % 360;
+      outerStrobe.setAttribute('transform', 'rotate(' + strobeAngle.toFixed(2) + ')');
+      innerStrobe.setAttribute('transform', 'rotate(' + (strobeAngle * INNER_STROBE_TURN_RATIO).toFixed(2) + ')');
 
-      needle.style.background = TONE;
-      needle.style.boxShadow = '0 0 10px ' + TONE;
-      needle.style.left = 'calc(' + Math.max(2, Math.min(98, 50 + cents)) + '% - 1.5px)';
+      // The string swings wide while it is out and goes still in tune; the
+      // marker rides it, left of the middle while flat.
+      var swing = (0.3 + 4.2 * Math.min(1, abs / 30)) * Math.sin(secs * Math.PI * 2 * 6.5);
+      stringPath.setAttribute('d', 'M' + GAUGE_MARGIN + ' ' + GAUGE_STRING_Y + ' Q' + (GAUGE_WIDTH / 2) + ' '
+        + (GAUGE_STRING_Y + 2 * swing).toFixed(2) + ' ' + (GAUGE_WIDTH - GAUGE_MARGIN) + ' ' + GAUGE_STRING_Y);
+      var markerX = GAUGE_WIDTH / 2 + (Math.max(-50, Math.min(50, cents)) / 50) * SCALE_HALF_SPAN;
+      var alongString = (markerX - GAUGE_MARGIN) / (GAUGE_WIDTH - 2 * GAUGE_MARGIN);
+      marker.style.left = (markerX / GAUGE_WIDTH) * 100 + '%';
+      marker.style.top = (GAUGE_STRING_Y + 4 * swing * alongString * (1 - alongString)).toFixed(2) + 'px';
 
-      centered.textContent = zone === 0 ? t('tunerCentered', 'Centered') : '·';
-      centered.style.color = zone === 0 ? TONE : '#a8a29e';
-
-      outDetected.textContent = detected.toFixed(1) + ' Hz';
-      outTarget.textContent = s.hz.toFixed(1) + ' Hz';
-      outCents.textContent = signed;
-      outCents.style.color = TONE;
-
-      cells.forEach(function (c, i) {
-        var on = i === idx;
-        c.box.style.borderColor = on ? '#2dd4bf' : '#1c1d22';
-        c.name.style.color = on ? '#2dd4bf' : '#fafaf9';
-      });
+      // The pegs: the live one ringed in the reading's colour, the ones
+      // already tuned this round marked.
+      var liveConfirmed = p >= CONFIRMED_AT;
+      var railKey = stringIndex + ':' + zone + ':' + liveConfirmed;
+      if (railKey !== paintedRail) {
+        paintedRail = railKey;
+        pegs.forEach(function (peg, pegIndex) {
+          var isLive = pegIndex === stringIndex;
+          var isConfirmed = pegIndex < stringIndex || (isLive && liveConfirmed);
+          peg.knob.style.border = isLive ? '2px solid ' + TONE : '';
+          peg.knob.style.boxShadow = isLive ? '0 0 12px ' + withAlpha(TONE, 0.35) : '';
+          peg.badge.style.opacity = isConfirmed ? '1' : '0';
+          peg.hzLabel.style.color = isLive ? INK : INK_DIM;
+        });
+      }
     }
 
     return { node: root, frame: frame };
@@ -374,119 +691,130 @@
   /**
    * The metronome: four beats of 4/4 at 100 BPM.
    *
-   * The geometry is TempoDial.tsx's, expressed as ratios of its 278px wrapper —
-   * the dial ring at 87.8%, the readout core at 69.1%, and the beat dots
-   * orbiting at 44.2%, which is on the ring itself and clear of the tempo name
-   * inside. Eyeballing these is what makes a reproduction look almost right.
+   * The 2.1.0 dial (TempoDial.tsx): a disc inside a lit ring, the beats as
+   * knobs on the diagonals just outside it, the tempo marking in the accent
+   * over the number. Ratios measured off the app's capture: the beats at
+   * 44.2% of the wrapper from the centre, the ring at 72.5% of it.
    */
   function buildMetronome() {
     var beats = 4;
+    var TEMPO = 100;
     var DIAL_R = 44.2;
-    var DOT = 10.1;
+    var DOT = 11;
 
-    // Same rule as Studio: the dial is the only row that flexes, everything
-    // else keeps its height, and the column is clipped rather than allowed to
-    // grow past the frame.
-    var root = el('div', 'position:relative;background:#0a0a0a;padding:16px 16px 12px;'
-      + 'display:flex;flex-direction:column;gap:11px;height:100%;box-sizing:border-box;'
-      + 'overflow:hidden');
+    var root = screenRoot(10, 'radial-gradient(90% 38% at 50% 96%,' + withAlpha(ACCENT, 0.08)
+      + ' 0%,' + withAlpha(ACCENT, 0) + ' 100%)');
     add(root, screenHead(t('screenMetronome', 'Metronome')));
 
     // The dial must be the flexible child: sized by width instead, every child
     // is intrinsic and the column overflows the frame.
-    var dialWrap = add(root, el('div', 'flex:1 1 0;min-height:72px;display:flex;'
+    var dialArea = add(root, el('div', 'flex:1 1 0;min-height:96px;display:flex;'
       + 'align-items:center;justify-content:center'));
-    var dial = add(dialWrap, el('div', 'position:relative;height:100%;max-width:96%;aspect-ratio:1'));
-    add(dial, el('div', 'position:absolute;inset:6.1%;border-radius:50%;background:#0e0f12'));
-    var core = add(dial, el('div', 'position:absolute;inset:15.5%;border-radius:50%;'
-      + 'background:#101114;display:flex;flex-direction:column;align-items:center;'
-      + 'justify-content:center;gap:1px;overflow:hidden'));
-    add(core, el('div', 'font:500 8px/1 ' + MONO + ';letter-spacing:.16em;color:#a8a29e;'
-      + 'white-space:nowrap', tempoMarking(100).toUpperCase()));
-    add(core, el('div', 'font:700 36px/1 ' + DISPLAY + ';letter-spacing:-.03em;color:#fafaf9', '100'));
-    add(core, el('div', 'font:400 8px/1 ' + MONO + ';letter-spacing:.06em;color:#a8a29e;'
-      + 'white-space:nowrap', 'BPM · ♪ = 100'));
+    var dial = add(dialArea, el('div', 'position:relative;height:100%;max-height:200px;max-width:100%;aspect-ratio:1'));
+    var ring = add(dial, surface(el('div', 'position:absolute;inset:13.75%;border-radius:50%;'
+      + 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;'
+      + 'overflow:hidden'), 'card'));
+    ring.style.border = '2.5px solid ' + ACCENT;
+    ring.style.background = 'radial-gradient(circle at 50% 30%,rgba(255,255,255,.08) 0%,'
+      + 'rgba(255,255,255,.025) 60%,rgba(255,255,255,.01) 100%),#0d0d0d';
+    add(ring, el('div', 'font:500 7.5px/1 ' + MONO + ';letter-spacing:.3em;color:' + ACCENT + ';'
+      + 'white-space:nowrap;margin-left:.3em', tempoMarking(TEMPO).toUpperCase()));
+    add(ring, el('div', 'font:700 40px/.95 ' + DISPLAY + ';letter-spacing:-.03em;color:' + INK, String(TEMPO)));
+    add(ring, el('div', 'font:400 7.5px/1 ' + MONO + ';letter-spacing:.14em;color:' + INK_DIM + ';'
+      + 'white-space:nowrap', 'BPM · ♪ = ' + TEMPO));
 
     var dots = [];
-    for (var i = 0; i < beats; i++) {
-      var a = ((i * 360) / beats - 180 / beats) * (Math.PI / 180);
-      var dot = add(dial, el('div', 'position:absolute;width:' + DOT + '%;height:' + DOT + '%;'
-        + 'left:' + (50 + DIAL_R * Math.sin(a)) + '%;top:' + (50 - DIAL_R * Math.cos(a)) + '%;'
+    for (var beatIndex = 0; beatIndex < beats; beatIndex++) {
+      var angle = ((beatIndex * 360) / beats - 180 / beats) * (Math.PI / 180);
+      dots.push(add(dial, el('div', 'position:absolute;width:' + DOT + '%;height:' + DOT + '%;'
+        + 'left:' + (50 + DIAL_R * Math.sin(angle)) + '%;top:' + (50 - DIAL_R * Math.cos(angle)) + '%;'
         + 'border-radius:50%;display:flex;align-items:center;justify-content:center;'
-        + 'font:700 12px/1 ' + DISPLAY + ';transform:translate(-50%,-50%)', String(i + 1)));
-      dots.push(dot);
+        + 'font:700 11px/1 ' + DISPLAY + ';transform:translate(-50%,-50%)', String(beatIndex + 1))));
     }
 
-    add(root, el('div', 'flex:0 0 auto;font:400 9px/1.35 ' + MONO + ';letter-spacing:.1em;'
-      + 'text-transform:uppercase;color:#a8a29e;text-align:center',
-      t('metroHint', 'Tap a beat to accent or silence it')));
+    add(root, caption(t('metroHint', 'Tap a beat to accent or silence it'),
+      'flex:0 0 auto;text-align:center;font-size:7px;line-height:1.45;white-space:normal'));
 
-    var steps = add(root, el('div', 'flex:0 0 auto;display:flex;gap:5px'));
-    [['−5', false], ['−1', false], ['TAP', true], ['+1', false], ['+5', false]]
-      .forEach(function (s) {
-        add(steps, el('div', 'flex:1 1 0;min-width:0;border-radius:9px;padding:8px 2px;'
-          + 'text-align:center;background:' + (s[1] ? '#0c2018' : '#0e0f12')
-          + ';border:1px solid ' + (s[1] ? '#2dd4bf' : '#1c1d22')
-          + ';color:' + (s[1] ? '#2dd4bf' : '#fafaf9') + ';font:500 12px/1 ' + MONO, s[0]));
-      });
+    var steps = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:6px'));
+    function stepKnob(label) {
+      add(steps, surface(el('div', 'flex:0 0 auto;width:29px;height:29px;border-radius:50%;'
+        + 'display:flex;align-items:center;justify-content:center;font:600 10.5px/1 ' + DISPLAY
+        + ';color:' + INK, label), 'knob'));
+    }
+    stepKnob('−5');
+    stepKnob('−1');
+    var tapKey = add(steps, surface(el('div', 'flex:0 1 auto;min-width:54px;max-width:76px;height:31px;'
+      + 'border-radius:11px;padding:0 6px;display:flex;flex-direction:column;align-items:center;'
+      + 'justify-content:center;gap:3px;overflow:hidden'), 'tint'));
+    tapKey.style.background = 'linear-gradient(180deg,' + withAlpha(ACCENT, 0.14) + ',' + withAlpha(ACCENT, 0.06) + '),#08110f';
+    add(tapKey, el('div', 'font:700 11px/1 ' + DISPLAY + ';color:' + ACCENT + ';text-transform:uppercase;'
+      + 'white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis', t('metroTap', 'Tap')));
+    add(tapKey, el('div', 'font:400 6px/1 ' + MONO + ';letter-spacing:.18em;text-transform:uppercase;'
+      + 'color:' + withAlpha(ACCENT, 0.75) + ';white-space:nowrap', t('metroTapHint', 'Rhythm')));
+    stepKnob('+1');
+    stepKnob('+5');
 
-    var play = add(root, el('div', 'flex:0 0 auto;display:flex;justify-content:center'));
-    // It is running, so it shows pause.
-    var transport = add(play, el('div', 'width:46px;height:46px;border-radius:50%;'
-      + 'background:#2dd4bf;display:flex;align-items:center;justify-content:center;gap:4px'));
-    add(transport, el('span', 'width:5px;height:16px;border-radius:2px;background:#04211d'));
-    add(transport, el('span', 'width:5px;height:16px;border-radius:2px;background:#04211d'));
+    // It is running, so it shows stop.
+    var transportRow = add(root, el('div', 'flex:0 0 auto;display:flex;justify-content:center'));
+    var transport = add(transportRow, surface(el('div', 'width:44px;height:44px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'tint-rose'));
+    transport.style.background = 'radial-gradient(circle at 50% 35%,#3a1a20 0%,#26130f 100%)';
+    add(transport, icon('stop', 18, FAR));
 
-    var panel = add(root, el('div', 'flex:0 0 auto;background:#0e0f12;'
-      + 'border:1px solid #1c1d22;border-radius:12px;padding:7px;display:flex;'
-      + 'flex-direction:column;gap:6px'));
-    var sigRow = add(panel, el('div', 'display:flex;gap:3px'));
-    SIGNATURES.forEach(function (s) {
-      var on = s === '4/4';
-      add(sigRow, el('div', 'flex:1 1 0;min-width:0;text-align:center;border-radius:7px;'
-        + 'padding:7px 0;font:600 11px/1 ' + DISPLAY + ';background:' + (on ? '#0c2018' : 'transparent')
-        + ';border:1px solid ' + (on ? '#2dd4bf' : 'transparent')
-        + ';color:' + (on ? '#2dd4bf' : '#a8a29e'), s));
+    var panel = add(root, surface(el('div', 'flex:0 0 auto;border-radius:14px;padding:7px;display:flex;'
+      + 'flex-direction:column;gap:7px'), 'card'));
+    var signatureTrack = add(panel, surface(el('div', 'display:flex;border-radius:10px;padding:2px'), 'well'));
+    SIGNATURES.forEach(function (signature) {
+      var isSelected = signature === '4/4';
+      var cell = add(signatureTrack, el('div', 'flex:1 1 0;min-width:0;text-align:center;border-radius:8px;'
+        + 'padding:6px 0;font:600 10px/1 ' + SANS + ';color:' + (isSelected ? ACCENT : INK_DIM)
+        + (isSelected ? '' : ';border:1px solid transparent'), signature));
+      if (isSelected) surface(cell, 'key');
     });
     // Row labels sit above their chips: a side label steals enough width that
     // the last chip gets clipped.
-    function labelledRow(caption, items, font) {
+    function labelledRow(label, chips, font) {
       var group = add(panel, el('div', 'display:flex;flex-direction:column;gap:4px'));
-      add(group, el('span', 'font:400 8px/1 ' + MONO + ';letter-spacing:.14em;'
-        + 'text-transform:uppercase;color:#a8a29e', caption));
-      var r = add(group, el('div', 'display:flex;gap:4px'));
-      items.forEach(function (s, i) {
-        var on = i === 0;
-        add(r, el('div', 'flex:1 1 0;min-width:0;text-align:center;border-radius:7px;'
-          + 'padding:6px 0;font:' + font + ';background:' + (on ? '#0c2018' : 'transparent')
-          + ';border:1px solid ' + (on ? '#2dd4bf' : '#1c1d22')
-          + ';color:' + (on ? '#2dd4bf' : '#a8a29e') + ';white-space:nowrap', s));
+      add(group, caption(label, 'font-size:7px'));
+      var chipRow = add(group, el('div', 'display:flex;gap:4px'));
+      chips.forEach(function (chipLabel, chipIndex) {
+        var chip = add(chipRow, el('div', 'flex:1 1 0;min-width:0;text-align:center;border-radius:99px;'
+          + 'padding:5px 0;font:' + font + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'
+          + 'color:' + (chipIndex === 0 ? ACCENT : INK_DIM), chipLabel));
+        surface(chip, chipIndex === 0 ? 'tint' : 'glass');
       });
     }
-    labelledRow(t('metroSubdivision', 'Subdivision'), SUBDIVISIONS, '13px/1 serif');
-    labelledRow(t('metroSound', 'Sound'), CLICK_SOUNDS, '600 10px/1 ' + DISPLAY);
+    labelledRow(t('metroSubdivision', 'Subdivision'), SUBDIVISIONS, '12px/1 serif');
+    labelledRow(t('metroSound', 'Sound'), CLICK_SOUNDS, '600 9.5px/1 ' + SANS);
 
     add(root, tabBar('Metronome'));
 
+    var paintedBeat = -1;
     function frame(secs) {
-      var bTime = secs * (100 / 60);          // the screen runs at 100 BPM
+      var bTime = secs * (TEMPO / 60);         // the screen runs at 100 BPM
       var active = Math.floor(bTime) % beats;
       var pulse = 1 - (bTime % 1);            // 1 on the click, 0 just before the next
 
-      core.style.boxShadow = '0 0 ' + (10 + pulse * 26) + 'px rgba(45,212,191,'
-        + (0.05 + pulse * 0.18) + ')';
-      core.style.transform = 'scale(' + (1 + pulse * 0.018) + ')';
-      transport.style.boxShadow = '0 0 ' + (14 + pulse * 22) + 'px rgba(45,212,191,'
-        + (0.4 + pulse * 0.4) + ')';
+      ring.style.boxShadow = '0 0 ' + (8 + pulse * 22) + 'px ' + withAlpha(ACCENT, 0.12 + pulse * 0.3)
+        + ',inset 0 0 0 1px rgba(255,255,255,.06)';
 
-      dots.forEach(function (dot, i) {
-        var on = i === active;
-        var accent = i === 0;               // beat one is the accented one
-        dot.style.background = on && accent ? '#2dd4bf' : '#101114';
-        dot.style.color = on && accent ? '#04211d' : on ? '#2dd4bf' : '#fafaf9';
-        dot.style.border = '1.5px solid ' + (on ? '#2dd4bf' : accent ? '#245447' : '#1c1d22');
-        dot.style.transform = 'translate(-50%,-50%) scale(' + (on ? 1 + pulse * 0.12 : 1) + ')';
-        dot.style.boxShadow = on ? '0 0 16px rgba(45,212,191,.5)' : 'none';
+      if (active !== paintedBeat) {
+        paintedBeat = active;
+        dots.forEach(function (dot, dotIndex) {
+          var on = dotIndex === active;
+          var accent = dotIndex === 0;          // beat one is the accented one
+          surface(dot, on && accent ? 'solid' : 'knob');
+          dot.style.color = on && accent ? ON_ACCENT : on ? ACCENT : INK;
+          dot.style.borderColor = on && !accent ? ACCENT : '';
+        });
+      }
+      var activeDot = dots[active];
+      activeDot.style.transform = 'translate(-50%,-50%) scale(' + (1 + pulse * 0.12) + ')';
+      activeDot.style.boxShadow = '0 0 ' + (8 + pulse * 12) + 'px ' + withAlpha(ACCENT, 0.35 + pulse * 0.35);
+      dots.forEach(function (dot, dotIndex) {
+        if (dotIndex === active) return;
+        dot.style.transform = 'translate(-50%,-50%)';
+        dot.style.boxShadow = '';
       });
     }
 
@@ -502,76 +830,99 @@
    */
   function buildFretboard() {
     var ROWS = [
-      { lane: 5, notes: [[1, 'F'], [3, 'G'], [4, 'A♭'], [6, 'B♭']] },
-      { lane: 4, notes: [[1, 'C'], [2, 'D♭'], [4, 'E♭'], [6, 'F']] },
-      { lane: 3, notes: [[0, 'G'], [1, 'A♭'], [3, 'B♭'], [5, 'C'], [6, 'D♭']] },
-      { lane: 2, notes: [[1, 'E♭'], [3, 'F'], [5, 'G'], [6, 'A♭']] },
-      { lane: 1, notes: [[1, 'B♭'], [3, 'C'], [4, 'D♭'], [6, 'E♭']] },
-      { lane: 0, notes: [[1, 'F'], [3, 'G'], [4, 'A♭'], [6, 'B♭']] }
+      { lane: 5, pitch: 'E4', notes: [[1, 'F'], [3, 'G'], [4, 'A♭'], [6, 'B♭']] },
+      { lane: 4, pitch: 'B3', notes: [[1, 'C'], [2, 'D♭'], [4, 'E♭'], [6, 'F']] },
+      { lane: 3, pitch: 'G3', notes: [[0, 'G'], [1, 'A♭'], [3, 'B♭'], [5, 'C'], [6, 'D♭']] },
+      { lane: 2, pitch: 'D3', notes: [[1, 'E♭'], [3, 'F'], [5, 'G'], [6, 'A♭']] },
+      { lane: 1, pitch: 'A2', notes: [[1, 'B♭'], [3, 'C'], [4, 'D♭'], [6, 'E♭']] },
+      { lane: 0, pitch: 'E2', notes: [[1, 'F'], [3, 'G'], [4, 'A♭'], [6, 'B♭']] }
     ];
     var FRETS = 7;
+    var NOTE_SURFACE = '#1b1e25';           // fretboardNoteSurface
     var SEQ = [];
     for (var r = ROWS.length - 1; r >= 0; r--) {
       for (var n = 0; n < ROWS[r].notes.length; n++) SEQ.push([r, n]);
     }
 
-    var root = el('div', 'position:relative;background:#0a0a0a;padding:18px 16px 12px;'
-      + 'display:flex;flex-direction:column;gap:14px;height:100%;box-sizing:border-box;'
-      + 'overflow:hidden');
+    var root = screenRoot(9);
     add(root, screenHead(t('screenScales', 'Chords & Scales')));
 
-    var mode = add(root, el('div', 'display:flex;gap:6px'));
-    [[t('scalesTab', 'Scales'), true], [t('chordsTab', 'Chords'), false]].forEach(function (m) {
-      add(mode, el('div', 'flex:1 1 0;text-align:center;border-radius:10px;padding:9px 0;'
-        + 'font:600 13px/1 ' + DISPLAY + ';background:' + (m[1] ? '#0c2018' : '#0e0f12')
-        + ';border:1px solid ' + (m[1] ? '#2dd4bf' : '#1c1d22')
-        + ';color:' + (m[1] ? '#2dd4bf' : '#a8a29e'), m[0]));
-    });
+    // Scales or chords, and the instrument and tuning they are drawn for.
+    var modeRow = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;gap:5px'));
+    segmented(modeRow, [t('scalesTab', 'Scales'), t('chordsTab', 'Chords')], 0,
+      '600 10px/1 ' + SANS, 'flex:1 1 auto');
+    function dropdown(label) {
+      var pill = add(modeRow, surface(el('div', 'flex:0 1 auto;min-width:0;border-radius:99px;'
+        + 'padding:6px 6px;display:flex;align-items:center;justify-content:center;gap:3px'), 'glass'));
+      add(pill, el('span', 'min-width:0;font:600 9px/1 ' + SANS + ';color:' + INK + ';white-space:nowrap;'
+        + 'overflow:hidden;text-overflow:ellipsis', label));
+      add(pill, el('span', 'flex:0 0 auto;font:5px/1 ' + SANS + ';color:' + INK_DIM, '▼'));
+    }
+    // The app has a tuning dropdown beside this one; at the size the phone is
+    // drawn, three controls on the row leave none of them readable.
+    dropdown(t('instGuitar', 'Guitar'));
 
-    var card = add(root, el('div', 'display:flex;align-items:center;gap:10px;'
-      + 'background:#0c2018;border:1px solid #2dd4bf;border-radius:12px;padding:11px 12px'));
-    add(card, el('div', 'font:700 22px/1 ' + DISPLAY + ';color:#fafaf9', 'C'));
-    var cardMid = add(card, el('div', 'flex:1;min-width:0;display:flex;flex-direction:column;gap:4px'));
-    add(cardMid, el('div', 'font:600 15px/1 ' + DISPLAY + ';color:#fafaf9', 'Phrygian'));
-    add(cardMid, el('div', 'font:400 10px/1 ' + MONO + ';color:#a8a29e;white-space:nowrap;'
+    // The selection, on a card lit in the accent.
+    var card = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;gap:10px;'
+      + 'border-radius:12px;padding:8px 8px 8px 12px;border:1px solid ' + withAlpha(ACCENT, 0.42) + ';'
+      + 'background:linear-gradient(120deg,' + withAlpha(ACCENT, 0.2) + ' 0%,' + withAlpha(ACCENT, 0.07) + ' 100%);'
+      + 'box-shadow:inset 0 1px 0 rgba(255,255,255,.1)'));
+    add(card, el('div', 'font:700 21px/1 ' + DISPLAY + ';color:' + INK, 'C'));
+    add(card, el('div', 'align-self:stretch;width:1px;background:rgba(255,255,255,.12)'));
+    var cardMid = add(card, el('div', 'flex:1;min-width:0;display:flex;flex-direction:column;gap:5px'));
+    add(cardMid, el('div', 'font:700 12.5px/1 ' + DISPLAY + ';color:' + INK, 'Phrygian'));
+    add(cardMid, el('div', 'font:400 8px/1 ' + MONO + ';color:' + INK_DIM + ';white-space:nowrap;'
       + 'overflow:hidden;text-overflow:ellipsis',
       t('scaleDegrees', '7 notes') + ' · R ♭2 ♭3 4 5 ♭6 ♭7'));
-    add(card, el('div', 'width:34px;height:34px;border-radius:9px;background:#2dd4bf;'
-      + 'color:#04211d;display:flex;align-items:center;justify-content:center;'
-      + 'font:11px/1 sans-serif', '▶'));
+    var playButton = add(card, surface(el('div', 'flex:0 0 auto;width:28px;height:28px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'solid'));
+    add(playButton, icon('play', 13, ON_ACCENT));
 
-    var fbRow = add(root, el('div', 'display:flex;align-items:center;'
-      + 'justify-content:space-between;gap:8px'));
-    add(fbRow, el('span', 'font:400 8.5px/1 ' + MONO + ';letter-spacing:.14em;'
-      + 'text-transform:uppercase;color:#6b6560', t('fretboard', 'Fretboard')));
-    var fbRight = add(fbRow, el('div', 'display:flex;align-items:center;gap:5px'));
-    var toggle = add(fbRight, el('div', 'display:flex;background:#0e0f12;'
-      + 'border:1px solid #1c1d22;border-radius:8px;overflow:hidden'));
-    [[t('notesTab', 'Notes'), true], [t('degreesTab', 'Degrees'), false]].forEach(function (s) {
-      add(toggle, el('span', 'padding:6px 10px;font:600 10.5px/1 ' + DISPLAY
-        + ';background:' + (s[1] ? '#0c2018' : 'transparent')
-        + ';color:' + (s[1] ? '#2dd4bf' : '#a8a29e') + ';white-space:nowrap', s[0]));
+    // The root, as a row of knobs running off both edges.
+    add(root, caption(t('scalesRoot', 'Root'), 'flex:0 0 auto;margin-bottom:-4px'));
+    var rootRow = add(root, el('div', 'flex:0 0 auto;display:flex;gap:5px;margin:0 -14px;padding:0 0 0 6px;'
+      + 'overflow:hidden'));
+    ['G', 'A♭', 'A', 'B♭', 'B', 'C', 'D♭', 'D', 'E♭'].forEach(function (rootName) {
+      var isSelected = rootName === 'C';
+      var knob = add(rootRow, el('div', 'flex:0 0 auto;width:26px;height:26px;border-radius:50%;'
+        + 'display:flex;align-items:center;justify-content:center;font:600 10px/1 ' + DISPLAY
+        + ';color:' + (isSelected ? ACCENT : INK), rootName));
+      surface(knob, isSelected ? 'tint' : 'knob');
     });
-    add(fbRight, el('div', 'width:26px;height:26px;border-radius:7px;border:1px solid #2dd4bf;'
-      + 'color:#2dd4bf;display:flex;align-items:center;justify-content:center;'
-      + 'font:10px/1 ' + MONO, '⛶'));
 
-    var board = add(root, el('div', 'flex:1;min-height:0;background:#151110;'
-      + 'border:1px solid #2b2620;border-radius:10px;padding:10px 8px;display:flex;'
-      + 'flex-direction:column;gap:8px'));
-    add(board, el('div', 'font:500 9px/1 ' + MONO + ';letter-spacing:.14em;'
-      + 'text-transform:uppercase;color:#a8a29e',
-      'C Phrygian · 24 ' + t('frets', 'frets')));
-    var grid = add(board, el('div', 'position:relative;flex:1;min-height:0'));
+    var fbRow = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;'
+      + 'justify-content:space-between;gap:8px'));
+    add(fbRow, caption(t('fretboard', 'Fretboard'), 'min-width:0'));
+    var fbRight = add(fbRow, el('div', 'flex:0 0 auto;display:flex;align-items:center;gap:5px'));
+    segmented(fbRight, [t('notesTab', 'Notes'), t('degreesTab', 'Degrees')], 0, '600 9.5px/1 ' + SANS, 'flex:0 0 auto');
+    var expandKnob = add(fbRight, surface(el('div', 'flex:0 0 auto;width:24px;height:24px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'knob'));
+    add(expandKnob, icon('expand', 12, INK, 2.2));
+
+    // The board: the one elastic row on the screen.
+    var board = add(root, surface(el('div', 'flex:1 1 0;min-height:0;border-radius:12px;padding:8px;'
+      + 'display:flex;flex-direction:column;gap:6px'), 'card'));
+    var boardHead = add(board, el('div', 'display:flex;align-items:baseline;justify-content:space-between;gap:8px'));
+    add(boardHead, el('div', 'flex:0 0 auto;font:700 10px/1 ' + DISPLAY + ';color:' + INK,
+      t('scaleNotesTitle', 'Notes of the scale')));
+    add(boardHead, caption('C Phrygian · 24 ' + t('frets', 'frets'), 'font-size:6px;letter-spacing:.14em;min-width:0'));
+    var neck = add(board, surface(el('div', 'position:relative;flex:1;min-height:0;border-radius:9px;'
+      + 'padding:6px 8px 4px 4px;display:flex;gap:4px'), 'well'));
+    neck.style.background = '#151110';      // fretboardSurface
+    var pitchColumn = add(neck, el('div', 'position:relative;flex:0 0 13px;margin-bottom:12px'));
+    var grid = add(neck, el('div', 'position:relative;flex:1;min-width:0'));
 
     for (var fr = 0; fr < FRETS; fr++) {
-      add(grid, el('div', 'position:absolute;top:0;bottom:14px;left:'
-        + ((fr + 1) / FRETS) * 100 + '%;width:' + (fr === 0 ? '3px' : '1px')
+      add(grid, el('div', 'position:absolute;top:0;bottom:12px;left:'
+        + ((fr + 1) / FRETS) * 100 + '%;width:' + (fr === 0 ? '2.5px' : '1px')
         + ';background:' + (fr === 0 ? '#e8e2d4' : '#4a4238')));
     }
-    ROWS.forEach(function (row, i) {
-      add(grid, el('div', 'position:absolute;left:0;right:0;top:'
-        + ((i + 0.5) / ROWS.length) * 86 + '%;height:2px;background:#b8a678;opacity:.7'));
+    ROWS.forEach(function (row, rowIndex) {
+      var rowTop = ((rowIndex + 0.5) / ROWS.length) * 86 + '%';
+      add(grid, el('div', 'position:absolute;left:0;right:0;top:' + rowTop + ';height:1.5px;'
+        + 'background:#b8a678;opacity:.75'));
+      add(pitchColumn, el('div', 'position:absolute;left:0;top:' + rowTop + ';transform:translateY(-50%);'
+        + 'font:400 7px/1 ' + MONO + ';color:' + LANE_INK[row.lane], row.pitch));
     });
 
     var noteNodes = [];
@@ -581,10 +932,10 @@
         var tonic = note[1] === 'C';
         var node = add(grid, el('div', 'position:absolute;left:'
           + ((note[0] + 0.5) / FRETS) * 100 + '%;top:' + ((ri + 0.5) / ROWS.length) * 86 + '%;'
-          + 'transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;'
-          + 'border:2px solid ' + col + ';background:' + (tonic ? col : '#151110')
+          + 'transform:translate(-50%,-50%);width:17px;height:17px;border-radius:50%;'
+          + 'border:1.5px solid ' + col + ';background:' + (tonic ? col : NOTE_SURFACE)
           + ';color:' + (tonic ? '#141110' : col) + ';display:flex;align-items:center;'
-          + 'justify-content:center;font:600 9px/1 ' + MONO + ';transition:transform .12s ease',
+          + 'justify-content:center;font:600 7.5px/1 ' + MONO + ';transition:transform .12s ease',
           note[1]));
         noteNodes.push({ node: node, ri: ri, ni: ni, col: col, tonic: tonic });
       });
@@ -592,19 +943,18 @@
 
     var numbers = add(grid, el('div', 'position:absolute;left:0;right:0;bottom:0;display:flex'));
     for (var f2 = 0; f2 < FRETS; f2++) {
-      add(numbers, el('div', 'flex:1 1 0;text-align:center;font:400 9px/1 ' + MONO
+      add(numbers, el('div', 'flex:1 1 0;text-align:center;font:400 7.5px/1 ' + MONO
         + ';color:#6b6d75', String(f2)));
     }
 
-    var legend = add(board, el('div', 'display:flex;gap:14px;flex-wrap:wrap'));
+    var legend = add(board, el('div', 'display:flex;gap:12px;flex-wrap:nowrap;overflow:hidden'));
     function legendItem(swatch, text) {
-      var item = add(legend, el('div', 'display:flex;align-items:center;gap:5px;'
-        + 'font:400 8.5px/1 ' + MONO + ';letter-spacing:.1em;text-transform:uppercase;color:#a8a29e'));
-      add(item, el('span', swatch));
-      item.appendChild(document.createTextNode(text));
+      var item = add(legend, el('div', 'display:flex;align-items:center;gap:5px;min-width:0'));
+      add(item, el('span', 'flex:0 0 auto;' + swatch));
+      add(item, caption(text, 'font-size:6.5px;letter-spacing:.14em'));
     }
-    legendItem('width:9px;height:9px;border-radius:50%;background:#8fbf5a', t('tonic', 'Tonic'));
-    legendItem('width:9px;height:9px;border-radius:50%;border:2px solid #a682d8',
+    legendItem('width:8px;height:8px;border-radius:50%;background:#8fbf5a', t('tonic', 'Tonic'));
+    legendItem('width:8px;height:8px;border-radius:50%;border:1.5px solid #a682d8',
       t('colourIsString', 'Colour = string'));
 
     add(root, tabBar('ChordsAndScales'));
@@ -618,7 +968,7 @@
       noteNodes.forEach(function (n) {
         var on = n.ri === playing[0] && n.ni === playing[1];
         n.node.style.transform = 'translate(-50%,-50%) scale(' + (on ? 1.28 : 1) + ')';
-        n.node.style.background = on ? '#fafaf9' : n.tonic ? n.col : '#151110';
+        n.node.style.background = on ? '#fafaf9' : n.tonic ? n.col : NOTE_SURFACE;
         n.node.style.color = on || n.tonic ? '#141110' : n.col;
         n.node.style.boxShadow = on ? '0 0 14px ' + n.col : 'none';
       });
@@ -637,8 +987,9 @@
   function buildStudio() {
     var A = 0.27, B = 0.74;
     var BARS = 54;
+    var TRACK_SECONDS = 470;
     function clock(m) {
-      var total = Math.round(470 * m);
+      var total = Math.round(TRACK_SECONDS * m);
       return Math.floor(total / 60) + ':' + String(total % 60).padStart(2, '0');
     }
 
@@ -647,95 +998,119 @@
     // rows, or a row of chips allowed to wrap, and the column grows past the
     // frame — which on a page reads as the whole screen printed on top of
     // itself.
-    var root = el('div', 'position:relative;background:#0a0a0a;padding:18px 16px 12px;'
-      + 'display:flex;flex-direction:column;gap:12px;height:100%;box-sizing:border-box;'
-      + 'overflow:hidden');
+    var root = screenRoot(9, 'radial-gradient(90% 34% at 50% 86%,' + withAlpha(ACCENT, 0.07)
+      + ' 0%,' + withAlpha(ACCENT, 0) + ' 100%)');
     add(root, screenHead(t('screenStudio', 'Studio')));
 
-    function chip(parent, text, on) {
-      return add(parent, el('div', 'flex:0 1 auto;min-width:0;border-radius:99px;'
-        + 'padding:7px 9px;font:500 10px/1 ' + MONO
-        + ';background:' + (on ? '#0c2018' : '#0e0f12')
-        + ';border:1px solid ' + (on ? '#2dd4bf' : '#1c1d22')
-        + ';color:' + (on ? '#2dd4bf' : '#a8a29e')
-        + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis', text));
-    }
-
-    var lvl = add(root, el('div', 'flex:0 0 auto;background:#0e0f12;'
-      + 'border:1px solid #1c1d22;border-radius:12px;padding:11px;display:flex;'
-      + 'flex-direction:column;gap:9px'));
-    var modes = add(lvl, el('div', 'display:flex;gap:5px'));
-    chip(modes, t('audioChip', 'AUDIO'), true);
-    chip(modes, t('videoChip', 'VIDEO'), false);
-    var meterRow = add(lvl, el('div', 'display:flex;align-items:center;'
-      + 'justify-content:center;gap:4px;height:30px'));
+    // The capture card, and the one elastic row on the screen.
+    var captureCard = add(root, surface(el('div', 'flex:1 1 0;min-height:66px;border-radius:14px;'
+      + 'padding:7px;display:flex;flex-direction:column'), 'card'));
+    segmented(captureCard, [t('audioChip', 'Audio'), t('videoChip', 'Video')], 0,
+      '600 10px/1 ' + SANS, 'align-self:flex-start;width:52%');
+    var meterArea = add(captureCard, el('div', 'flex:1;display:flex;flex-direction:column;'
+      + 'align-items:center;justify-content:center;gap:9px'));
+    var meterRow = add(meterArea, el('div', 'display:flex;align-items:center;gap:4px;height:8px'));
     var levelBars = [];
-    for (var i = 0; i < 11; i++) {
-      levelBars.push(add(meterRow, el('span', 'width:18px;height:8px;border-radius:3px;'
-        + 'background:#2dd4bf')));
+    for (var levelIndex = 0; levelIndex < 9; levelIndex++) {
+      levelBars.push(add(meterRow, el('span', 'width:14px;height:3px;border-radius:2px;background:' + ACCENT)));
     }
-    add(lvl, el('div', 'font:400 9px/1 ' + MONO + ';letter-spacing:.18em;'
-      + 'text-transform:uppercase;color:#a8a29e;text-align:center',
-      t('inputLevel', 'Input level')));
+    add(meterArea, caption(t('inputLevel', 'Input level'), 'font-size:7px;letter-spacing:.24em'));
 
-    // The one elastic row on the screen.
-    var trk = add(root, el('div', 'flex:1 1 0;min-height:0;background:#0e0f12;'
-      + 'border:1px solid #1c1d22;border-radius:12px;padding:11px;display:flex;'
-      + 'flex-direction:column;gap:9px;overflow:hidden'));
-    var trkHead = add(trk, el('div', 'display:flex;align-items:center;gap:9px'));
-    add(trkHead, el('div', 'width:30px;height:30px;border-radius:9px;border:1px solid #2dd4bf;'
-      + 'color:#2dd4bf;display:flex;align-items:center;justify-content:center;'
-      + 'font:10px/1 sans-serif;flex:0 0 auto', '▶'));
-    var trkMid = add(trkHead, el('div', 'flex:1;min-width:0;display:flex;'
-      + 'flex-direction:column;gap:3px'));
-    add(trkMid, el('div', 'font:700 13px/1 ' + DISPLAY + ';color:#fafaf9;white-space:nowrap;'
-      + 'overflow:hidden;text-overflow:ellipsis', 'Rock Pop Backing Track'));
-    add(trkMid, el('div', 'font:400 9px/1 ' + MONO + ';letter-spacing:.14em;'
-      + 'text-transform:uppercase;color:#a8a29e', t('backingTrack', 'Backing track')));
+    // The backing track, its section marked.
+    var trackCard = add(root, surface(el('div', 'flex:0 0 auto;border-radius:14px;padding:8px 8px 7px;'
+      + 'display:flex;flex-direction:column;gap:7px'), 'card'));
+    var trackHead = add(trackCard, el('div', 'display:flex;align-items:center;gap:6px'));
+    var pauseKnob = add(trackHead, surface(el('div', 'flex:0 0 auto;width:23px;height:23px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'tint'));
+    add(pauseKnob, icon('pause', 11, ACCENT));
+    var stopKnob = add(trackHead, surface(el('div', 'flex:0 0 auto;width:23px;height:23px;border-radius:50%;'
+      + 'display:flex;align-items:center;justify-content:center'), 'knob'));
+    add(stopKnob, icon('stop', 10, INK));
+    var trackTitle = add(trackHead, el('div', 'flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;'
+      + 'margin-left:2px'));
+    add(trackTitle, el('div', 'font:700 11px/1 ' + DISPLAY + ';color:' + INK + ';white-space:nowrap;'
+      + 'overflow:hidden;text-overflow:ellipsis', 'Slow Blues in A'));
+    add(trackTitle, caption(t('backingTrack', 'Backing track'), 'font-size:6px;letter-spacing:.14em'));
+    add(trackHead, el('div', 'flex:0 0 auto;font:600 9.5px/1 ' + SANS + ';color:' + ACCENT,
+      t('studioChange', 'Change')));
 
     // Low floor on purpose, the same reasoning as the app's viewer: the limit
     // is not how small a waveform is still useful, but how small it has to get
     // before it pushes a control off the screen.
-    var wave = add(trk, el('div', 'position:relative;flex:1 1 0;min-height:34px'));
-    var barRow = add(wave, el('div', 'position:absolute;inset:0;display:flex;'
-      + 'align-items:center;gap:2px'));
+    var wave = add(trackCard, el('div', 'position:relative;height:46px;margin:4px 0 2px'));
+    add(wave, el('div', 'position:absolute;top:2px;bottom:0;left:' + A * 100 + '%;width:' + (B - A) * 100 + '%;'
+      + 'border-top:1px solid ' + withAlpha(ACCENT, 0.4) + ';border-bottom:1px solid ' + withAlpha(ACCENT, 0.4)));
+    var barRow = add(wave, el('div', 'position:absolute;top:5px;bottom:1px;left:0;right:0;display:flex;'
+      + 'align-items:flex-end;gap:1.5px'));
     var bars = [];
-    for (var b = 0; b < BARS; b++) {
-      var f = b / BARS;
-      var amp = 0.3 + Math.abs(Math.sin(b * 1.7)) * 0.5 + Math.abs(Math.sin(b * 0.41)) * 0.2;
-      var node = add(barRow, el('span', 'flex:1 1 0;height:' + Math.round(amp * 100)
-        + '%;border-radius:1px;background:#1c1d22'));
-      bars.push({ node: node, f: f, inSection: f >= A && f <= B });
+    for (var barIndex = 0; barIndex < BARS; barIndex++) {
+      var along = barIndex / BARS;
+      var amp = 0.3 + Math.abs(Math.sin(barIndex * 1.7)) * 0.5 + Math.abs(Math.sin(barIndex * 0.41)) * 0.2;
+      var barNode = add(barRow, el('span', 'flex:1 1 0;height:' + Math.round(amp * 100)
+        + '%;border-radius:1px;background:#14171b'));
+      bars.push({ node: barNode, f: along, inSection: along >= A && along <= B });
     }
-    add(wave, el('div', 'position:absolute;top:0;bottom:0;left:' + A * 100 + '%;width:2px;background:#34d399'));
-    add(wave, el('div', 'position:absolute;top:-4px;left:' + A * 100 + '%;transform:translateX(-2px);'
-      + 'background:#34d399;color:#141110;border-radius:4px;padding:2px 5px;font:600 9px/1 ' + MONO, 'A'));
-    add(wave, el('div', 'position:absolute;top:0;bottom:0;left:' + B * 100 + '%;width:2px;background:#fb7185'));
-    add(wave, el('div', 'position:absolute;bottom:-4px;left:' + B * 100 + '%;transform:translateX(-2px);'
-      + 'background:#fb7185;color:#141110;border-radius:4px;padding:2px 5px;font:600 9px/1 ' + MONO, 'B'));
-    var playhead = add(wave, el('div', 'position:absolute;top:-3px;bottom:-3px;left:0;width:2px;'
-      + 'background:#fafaf9;box-shadow:0 0 8px rgba(250,250,249,.7)'));
+    add(wave, el('div', 'position:absolute;top:-2px;bottom:-6px;left:' + A * 100 + '%;width:1.5px;background:' + IN_TUNE));
+    add(wave, el('div', 'position:absolute;top:-7px;left:' + A * 100 + '%;transform:translateX(-50%);'
+      + 'background:' + IN_TUNE + ';color:#141110;border-radius:4px;padding:2px 4px;font:700 7.5px/1 ' + MONO, 'A'));
+    add(wave, el('div', 'position:absolute;top:-7px;bottom:0;left:' + B * 100 + '%;width:1.5px;background:' + FAR));
+    add(wave, el('div', 'position:absolute;bottom:-6px;left:' + B * 100 + '%;transform:translateX(-50%);'
+      + 'background:' + FAR + ';color:#141110;border-radius:4px;padding:2px 4px;font:700 7.5px/1 ' + MONO, 'B'));
+    var playhead = add(wave, el('div', 'position:absolute;top:3px;bottom:-1px;left:0;width:1.5px;'
+      + 'margin-left:-.75px;background:' + INK));
+    add(playhead, el('div', 'position:absolute;top:50%;left:50%;width:8px;height:15px;'
+      + 'transform:translate(-50%,-50%);border-radius:5px;background:' + INK + ';'
+      + 'box-shadow:0 0 0 1.5px #0d0d0d,0 0 8px rgba(250,250,249,.45)'));
 
-    var times = add(trk, el('div', 'display:flex;align-items:baseline;'
-      + 'justify-content:space-between;gap:8px'));
-    add(times, el('span', 'font:400 10px/1 ' + MONO + ';color:#34d399', 'A ' + clock(A)));
-    var now = add(times, el('span', 'font:500 13px/1 ' + MONO + ';color:#fafaf9'));
-    add(times, el('span', 'font:400 10px/1 ' + MONO + ';color:#fb7185', 'B ' + clock(B)));
+    var times = add(trackCard, el('div', 'display:flex;align-items:flex-end;justify-content:space-between;gap:6px'));
+    function sectionEnd(letter, position, color) {
+      var end = add(times, el('div', 'flex:0 0 auto;display:flex;align-items:center;gap:4px;'
+        + 'font:400 8.5px/1 ' + MONO + ';color:' + color));
+      add(end, el('span', 'width:6px;height:6px;border-radius:2px;background:' + color));
+      end.appendChild(document.createTextNode(letter + ' ' + clock(position)));
+    }
+    sectionEnd('A', A, IN_TUNE);
+    var timesMid = add(times, el('div', 'flex:0 1 auto;min-width:0;display:flex;flex-direction:column;'
+      + 'align-items:center;gap:4px'));
+    var now = add(timesMid, el('span', 'font:600 11.5px/1 ' + MONO + ';color:' + INK + ';white-space:nowrap'));
+    add(timesMid, el('span', 'font:600 7.5px/1 ' + MONO + ';letter-spacing:.06em;text-transform:uppercase;'
+      + 'color:' + ACCENT + ';white-space:nowrap', t('studioSection', 'Section') + ' ' + clock(B - A)));
+    sectionEnd('B', B, FAR);
 
-    // One row, no wrap. Four chips wrapped onto three lines on a 280px frame
-    // and took the height the waveform needed, and a long label arrived cut to
-    // "Auto-s...", which reads as a bug rather than as a screenshot. These
-    // three are short enough to sit together, and they are the three the
-    // paragraph beside this screen talks about.
-    var ctl = add(root, el('div', 'flex:0 0 auto;display:flex;gap:5px;overflow:hidden'));
-    chip(ctl, '100%', false);
-    chip(ctl, t('loopChip', 'Loop'), true);
-    chip(ctl, t('speedUpChip', '+5% / lap'), true);
+    // The practice controls: speed, loop and auto-save on one row that never
+    // wraps, and the speed-up per lap under them.
+    function stepper(parent, valueText) {
+      var pill = add(parent, surface(el('div', 'flex:0 0 auto;border-radius:99px;padding:5px 7px;'
+        + 'display:flex;align-items:center;gap:6px;font:600 9.5px/1 ' + SANS), 'tint'));
+      add(pill, el('span', 'color:' + ACCENT, '−'));
+      add(pill, el('span', 'color:' + ACCENT + ';min-width:24px;text-align:center', valueText));
+      add(pill, el('span', 'color:' + ACCENT, '+'));
+      return pill;
+    }
+    var practiceRow = add(root, el('div', 'flex:0 0 auto;display:flex;gap:5px;overflow:hidden'));
+    stepper(practiceRow, '100%');
+    add(practiceRow, surface(el('div', 'flex:0 0 auto;border-radius:99px;padding:5px 8px;'
+      + 'font:600 9.5px/1 ' + SANS + ';color:' + ACCENT + ';white-space:nowrap', t('loopChip', 'Loop')), 'tint'));
+    add(practiceRow, surface(el('div', 'flex:1 1 auto;min-width:0;border-radius:99px;padding:5px 6px;'
+      + 'text-align:center;font:600 9.5px/1 ' + SANS + ';color:' + INK_DIM + ';white-space:nowrap;'
+      + 'overflow:hidden;text-overflow:ellipsis', t('autosaveChip', 'Auto-save')), 'glass'));
+    var rampRow = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;gap:8px;overflow:hidden'));
+    stepper(rampRow, '+5%');
+    add(rampRow, el('span', 'min-width:0;font:400 8.5px/1 ' + MONO + ';color:' + INK_DIM + ';white-space:nowrap;'
+      + 'overflow:hidden;text-overflow:ellipsis', t('studioSpeedRamp', 'Speed-up per loop')));
 
-    var recWrap = add(root, el('div', 'flex:0 0 auto;display:flex;justify-content:center'));
-    var recOuter = add(recWrap, el('div', 'width:58px;height:58px;border-radius:50%;'
-      + 'background:#101114;display:flex;align-items:center;justify-content:center'));
-    var rec = add(recOuter, el('div', 'width:34px;height:34px;border-radius:50%;background:#fb7185'));
+    // Back to A, record, full screen.
+    var transport = add(root, el('div', 'flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:20px'));
+    var rewindKnob = add(transport, surface(el('div', 'width:30px;height:30px;border-radius:50%;display:flex;'
+      + 'align-items:center;justify-content:center'), 'knob'));
+    add(rewindKnob, icon('rewind', 13, INK));
+    var recOuter = add(transport, surface(el('div', 'width:46px;height:46px;border-radius:50%;display:flex;'
+      + 'align-items:center;justify-content:center'), 'knob'));
+    var rec = add(recOuter, el('div', 'width:24px;height:24px;border-radius:50%;background:' + FAR));
+    var fullKnob = add(transport, surface(el('div', 'width:30px;height:30px;border-radius:50%;display:flex;'
+      + 'align-items:center;justify-content:center'), 'knob'));
+    fullKnob.style.borderColor = withAlpha(ACCENT, 0.25);
+    add(fullKnob, icon('expand', 12, withAlpha(ACCENT, 0.8), 2.2));
 
     add(root, tabBar('Studio'));
 
@@ -743,18 +1118,19 @@
       var pos = A + ((secs / 9) % 1) * (B - A);
       bars.forEach(function (bar) {
         var played = bar.inSection && bar.f <= pos;
-        bar.node.style.background = played ? '#34d399' : bar.inSection ? '#164e3a' : '#1c1d22';
+        bar.node.style.background = played ? ACCENT : bar.inSection ? '#103a31' : '#14171b';
       });
       playhead.style.left = pos * 100 + '%';
-      now.textContent = clock(pos) + ' / 7:50';
-      levelBars.forEach(function (bar, i) {
-        var amp = Math.abs(Math.sin(secs * 3.1 + i * 0.55)) * 0.75 + 0.25;
-        bar.style.height = Math.round(4 + amp * 16) + 'px';
-        bar.style.opacity = String(0.35 + amp * 0.6);
+      now.textContent = clock(pos) + ' / ' + clock(1);
+      levelBars.forEach(function (bar, barPosition) {
+        var level = Math.abs(Math.sin(secs * 3.1 + barPosition * 0.55)) * 0.75 + 0.25;
+        var centreWeight = 1 - Math.abs(barPosition - 4) / 6;
+        bar.style.height = (2 + level * centreWeight * 4).toFixed(1) + 'px';
+        bar.style.opacity = String(0.4 + level * 0.6);
       });
       var breath = Math.abs(Math.sin(secs * 1.6));
       rec.style.transform = 'scale(' + (1 + breath * 0.08) + ')';
-      rec.style.boxShadow = '0 0 ' + (10 + breath * 18) + 'px rgba(251,113,133,.55)';
+      rec.style.boxShadow = '0 0 ' + (8 + breath * 14) + 'px ' + withAlpha(FAR, 0.55);
     }
 
     return { node: root, frame: frame };

@@ -482,13 +482,81 @@ p { margin: 0; text-wrap: pretty; }
 }
 .phone-violin { height: clamp(500px, 132vw, 560px); }
 
+/* The screen is the app's background and nothing else: each drawn screen
+   carries its own padding, the way each app screen does, so the tab bar's
+   string can run from one edge of the glass to the other. The light falling
+   from the top is the app's: a near-black that brightens towards the status
+   bar rather than a flat fill. */
 .screen {
   position: relative;
-  background: #0a0a0a;
-  padding: 18px 16px 12px;
+  background:
+    radial-gradient(140% 48% at 50% 0%, #1a1a1a 0%, #0c0c0c 55%, rgba(5, 5, 5, 0) 100%),
+    #050505;
+  padding: 0;
   display: flex;
   flex-direction: column;
   height: 100%;
+  overflow: hidden;
+}
+
+/* The "living string" surfaces — livingSurfaces.ts, dark recipe, with the
+   drop shadows scaled to a phone drawn at about 0.72 of its real size. A
+   recipe rather than a colour: what makes a surface read as glass or as a
+   turned knob is the fill, the rim and the light on the top edge together. */
+.screen .lv-glass {
+  border: 1px solid rgba(255, 255, 255, .08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .085) 0%, rgba(255, 255, 255, .025) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 9px 17px -12px rgba(0, 0, 0, .9);
+}
+.screen .lv-card {
+  border: 1px solid rgba(255, 255, 255, .075);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .065) 0%, rgba(255, 255, 255, .022) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 13px 22px -16px #000;
+}
+.screen .lv-well {
+  border: 1px solid rgba(255, 255, 255, .055);
+  background: rgba(0, 0, 0, .32);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, .7);
+}
+.screen .lv-key {
+  border: 1px solid rgba(255, 255, 255, .13);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .07) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 4px 9px -4px #000;
+}
+.screen .lv-knob {
+  border: 1px solid rgba(255, 255, 255, .08);
+  background:
+    radial-gradient(circle at 35% 28%, rgba(255, 255, 255, .2) 0%, rgba(255, 255, 255, .04) 55%, rgba(0, 0, 0, .25) 100%),
+    #101114;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), inset 0 -2px 4px rgba(0, 0, 0, .6), 0 7px 13px -6px rgba(0, 0, 0, .95);
+}
+/* A control tinted by what it means: the accent for the selected one. */
+.screen .lv-tint {
+  border: 1px solid rgba(45, 212, 191, .42);
+  background: rgba(45, 212, 191, .15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1);
+  color: #2dd4bf;
+}
+.screen .lv-tint-rose {
+  border: 1px solid rgba(251, 113, 133, .42);
+  background: rgba(251, 113, 133, .15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1);
+}
+/* A control filled with its colour, lit from above (getSolidControlSurface). */
+.screen .lv-solid {
+  border: 1px solid rgba(255, 255, 255, .34);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .28) 0%, rgba(255, 255, 255, 0) 58%, rgba(0, 0, 0, .12) 100%),
+    #2dd4bf;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 -2px 0 rgba(0, 0, 0, .16), 0 7px 16px -7px rgba(45, 212, 191, .85);
+  color: #04211d;
+}
+.screen .lv-solid-rose {
+  border: 1px solid rgba(255, 255, 255, .34);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .28) 0%, rgba(255, 255, 255, 0) 58%, rgba(0, 0, 0, .12) 100%),
+    #fb7185;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 -2px 0 rgba(0, 0, 0, .16), 0 7px 16px -7px rgba(251, 113, 133, .85);
 }
 
 /* -------------------------------------------------------------- sections */

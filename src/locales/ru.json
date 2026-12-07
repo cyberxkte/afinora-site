@@ -805,8 +805,8 @@
     "tonic": "Тоника",
     "colourIsString": "Цвет = струна",
     "screenStudio": "Студия",
-    "audioChip": "АУДИО",
-    "videoChip": "ВИДЕО",
+    "audioChip": "Аудио",
+    "videoChip": "Видео",
     "inputLevel": "Уровень входа",
     "backingTrack": "Минусовка",
     "loopChip": "Луп",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Ритм",
     "miniHistoryBest": "Новый рекорд",
     "miniHistoryCaption": "Последняя сессия",
-    "miniTempoNext": "Дальше 100"
+    "miniTempoNext": "Дальше 100",
+    "tunerTuneUp": "Поднять строй",
+    "tunerTuneDown": "Опустить строй",
+    "metroTap": "Отбить",
+    "metroTapHint": "Ритм",
+    "scalesRoot": "Тоника",
+    "scaleNotesTitle": "Ноты гаммы",
+    "studioChange": "Сменить",
+    "studioSection": "Отрезок",
+    "studioSpeedRamp": "Ускорение за круг"
   },
   "instruments": {
     "heading": "Десять инструментов, у каждого свои строи",

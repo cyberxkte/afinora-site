@@ -821,7 +821,16 @@
     "miniHistoryTiming": "タイミング",
     "miniHistoryBest": "自己ベスト",
     "miniHistoryCaption": "直近のセッション",
-    "miniTempoNext": "次は100で"
+    "miniTempoNext": "次は100で",
+    "tunerTuneUp": "ピッチを上げる",
+    "tunerTuneDown": "ピッチを下げる",
+    "metroTap": "タップ",
+    "metroTapHint": "リズム",
+    "scalesRoot": "ルート",
+    "scaleNotesTitle": "スケールの音",
+    "studioChange": "変更",
+    "studioSection": "区間",
+    "studioSpeedRamp": "1周ごとに加速"
   },
   "instruments": {
     "heading": "十種類の楽器、それぞれの調弦で",

@@ -805,8 +805,8 @@
     "tonic": "Tonica",
     "colourIsString": "Colore = corda",
     "screenStudio": "Studio",
-    "audioChip": "AUDIO",
-    "videoChip": "VIDEO",
+    "audioChip": "Audio",
+    "videoChip": "Video",
     "inputLevel": "Livello d'ingresso",
     "backingTrack": "Base musicale",
     "loopChip": "Loop",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Ritmo",
     "miniHistoryBest": "Nuovo record",
     "miniHistoryCaption": "Ultima sessione",
-    "miniTempoNext": "Prova a 100"
+    "miniTempoNext": "Prova a 100",
+    "tunerTuneUp": "Alza l'accordatura",
+    "tunerTuneDown": "Abbassa l'accordatura",
+    "metroTap": "Batti",
+    "metroTapHint": "Ritmo",
+    "scalesRoot": "Tonica",
+    "scaleNotesTitle": "Note della scala",
+    "studioChange": "Cambia",
+    "studioSection": "Sezione",
+    "studioSpeedRamp": "Aumento per giro"
   },
   "instruments": {
     "heading": "Dieci strumenti, ognuno con le sue accordature",

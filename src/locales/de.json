@@ -805,8 +805,8 @@
     "tonic": "Grundton",
     "colourIsString": "Farbe = Saite",
     "screenStudio": "Studio",
-    "audioChip": "AUDIO",
-    "videoChip": "VIDEO",
+    "audioChip": "Audio",
+    "videoChip": "Video",
     "inputLevel": "Eingangspegel",
     "backingTrack": "Backing-Track",
     "loopChip": "Loop",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Timing",
     "miniHistoryBest": "Neue Bestmarke",
     "miniHistoryCaption": "Letzte Sitzung",
-    "miniTempoNext": "Versuch 100"
+    "miniTempoNext": "Versuch 100",
+    "tunerTuneUp": "Höher stimmen",
+    "tunerTuneDown": "Tiefer stimmen",
+    "metroTap": "Tippen",
+    "metroTapHint": "Rhythmus",
+    "scalesRoot": "Grundton",
+    "scaleNotesTitle": "Töne der Tonleiter",
+    "studioChange": "Wechseln",
+    "studioSection": "Abschnitt",
+    "studioSpeedRamp": "Tempo pro Runde"
   },
   "instruments": {
     "heading": "Zehn Instrumente, jedes mit seinen eigenen Stimmungen",

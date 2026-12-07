@@ -805,8 +805,8 @@
     "tonic": "Tonique",
     "colourIsString": "Couleur = corde",
     "screenStudio": "Studio",
-    "audioChip": "AUDIO",
-    "videoChip": "VIDÉO",
+    "audioChip": "Audio",
+    "videoChip": "Vidéo",
     "inputLevel": "Niveau d'entrée",
     "backingTrack": "Piste d'accompagnement",
     "loopChip": "Boucle",
@@ -821,7 +821,16 @@
     "miniHistoryTiming": "Placement",
     "miniHistoryBest": "Nouveau record",
     "miniHistoryCaption": "Dernière session",
-    "miniTempoNext": "Essayez à 100"
+    "miniTempoNext": "Essayez à 100",
+    "tunerTuneUp": "Monte l'accordage",
+    "tunerTuneDown": "Baisse l'accordage",
+    "metroTap": "Taper",
+    "metroTapHint": "Rythme",
+    "scalesRoot": "Tonique",
+    "scaleNotesTitle": "Notes de la gamme",
+    "studioChange": "Changer",
+    "studioSection": "Section",
+    "studioSpeedRamp": "Hausse par boucle"
   },
   "instruments": {
     "heading": "Dix instruments, chacun avec ses accordages",
